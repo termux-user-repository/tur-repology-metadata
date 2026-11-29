@@ -1651,7 +1651,7 @@
   },
   {
     "name": "deckcraft",
-    "version": "0.19.1",
+    "version": "0.20.0",
     "description": "An open-source, clean-room presentation app in pure Rust",
     "homepage": "https://getartcraft.com/apps/deckcraft",
     "depends": [
@@ -1666,24 +1666,22 @@
       "alsa-lib",
       "alsa-plugins"
     ],
-    "srcurl": "https://github.com/storytold/deckcraft/archive/refs/tags/v0.19.1.tar.gz",
+    "srcurl": "https://github.com/storytold/deckcraft/archive/refs/tags/v0.20.0.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/5f405cb8/tur/deckcraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/5f405cb8/tur/deckcraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/5f405cb8/tur/deckcraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/6374b8bf/tur/deckcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/6374b8bf/tur/deckcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/6374b8bf/tur/deckcraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/5f405cb8/tur/deckcraft/0001-point-hardcoded-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/5f405cb8/tur/deckcraft/0002-unify-git-dependencies-for-cargo-vendor.patch",
-      "https://github.com/termux-user-repository/tur/blob/5f405cb8/tur/deckcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/5f405cb8/tur/deckcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/5f405cb8/tur/deckcraft/wayland-cursor-no-shm.diff"
+      "https://github.com/termux-user-repository/tur/blob/6374b8bf/tur/deckcraft/0001-point-hardcoded-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/6374b8bf/tur/deckcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/6374b8bf/tur/deckcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/6374b8bf/tur/deckcraft/wayland-cursor-no-shm.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/5f405cb8/tur/deckcraft/0001-point-hardcoded-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/5f405cb8/tur/deckcraft/0002-unify-git-dependencies-for-cargo-vendor.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/5f405cb8/tur/deckcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/5f405cb8/tur/deckcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/5f405cb8/tur/deckcraft/wayland-cursor-no-shm.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6374b8bf/tur/deckcraft/0001-point-hardcoded-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6374b8bf/tur/deckcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6374b8bf/tur/deckcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6374b8bf/tur/deckcraft/wayland-cursor-no-shm.diff"
     ],
     "auto_updated": true
   },
@@ -2851,7 +2849,7 @@
   },
   {
     "name": "filmcraft",
-    "version": "0.20.1",
+    "version": "0.21.0",
     "description": "Native open-source video editor in pure Rust (eframe/wgpu)",
     "homepage": "https://github.com/storytold/filmcraft",
     "depends": [
@@ -2866,22 +2864,22 @@
       "alsa-lib",
       "alsa-plugins"
     ],
-    "srcurl": "https://github.com/storytold/filmcraft/archive/refs/tags/v0.20.1.tar.gz",
+    "srcurl": "https://github.com/storytold/filmcraft/archive/refs/tags/v0.21.0.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/88e2b0cc/tur/filmcraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/88e2b0cc/tur/filmcraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/88e2b0cc/tur/filmcraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/dc8dba93/tur/filmcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/dc8dba93/tur/filmcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/dc8dba93/tur/filmcraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/88e2b0cc/tur/filmcraft/0001-point-system-font-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/88e2b0cc/tur/filmcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/88e2b0cc/tur/filmcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/88e2b0cc/tur/filmcraft/wayland-cursor-no-shm.diff"
+      "https://github.com/termux-user-repository/tur/blob/dc8dba93/tur/filmcraft/0001-point-system-font-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/dc8dba93/tur/filmcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/dc8dba93/tur/filmcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/dc8dba93/tur/filmcraft/wayland-cursor-no-shm.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/88e2b0cc/tur/filmcraft/0001-point-system-font-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/88e2b0cc/tur/filmcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/88e2b0cc/tur/filmcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/88e2b0cc/tur/filmcraft/wayland-cursor-no-shm.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/dc8dba93/tur/filmcraft/0001-point-system-font-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/dc8dba93/tur/filmcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/dc8dba93/tur/filmcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/dc8dba93/tur/filmcraft/wayland-cursor-no-shm.diff"
     ],
     "auto_updated": true
   },
@@ -3441,7 +3439,7 @@
   },
   {
     "name": "gridcraft",
-    "version": "0.19.1",
+    "version": "0.20.0",
     "description": "An open-source, clean-room spreadsheet in pure Rust",
     "homepage": "https://getartcraft.com/apps/gridcraft",
     "depends": [
@@ -3454,22 +3452,22 @@
       "vulkan-loader-android",
       "hicolor-icon-theme"
     ],
-    "srcurl": "https://github.com/storytold/gridcraft/archive/refs/tags/v0.19.1.tar.gz",
+    "srcurl": "https://github.com/storytold/gridcraft/archive/refs/tags/v0.20.0.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c52c427b/tur/gridcraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c52c427b/tur/gridcraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c52c427b/tur/gridcraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c57169eb/tur/gridcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c57169eb/tur/gridcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c57169eb/tur/gridcraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/c52c427b/tur/gridcraft/0001-point-system-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/c52c427b/tur/gridcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/c52c427b/tur/gridcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/c52c427b/tur/gridcraft/wayland-cursor-no-shm.diff"
+      "https://github.com/termux-user-repository/tur/blob/c57169eb/tur/gridcraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/c57169eb/tur/gridcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/c57169eb/tur/gridcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/c57169eb/tur/gridcraft/wayland-cursor-no-shm.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c52c427b/tur/gridcraft/0001-point-system-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c52c427b/tur/gridcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c52c427b/tur/gridcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c52c427b/tur/gridcraft/wayland-cursor-no-shm.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c57169eb/tur/gridcraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c57169eb/tur/gridcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c57169eb/tur/gridcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c57169eb/tur/gridcraft/wayland-cursor-no-shm.diff"
     ],
     "auto_updated": true
   },
