@@ -2045,7 +2045,7 @@
   },
   {
     "name": "effectcraft",
-    "version": "0.25.1",
+    "version": "0.26.0",
     "description": "Native open-source motion-graphics and effects editor in pure Rust (eframe/wgpu)",
     "homepage": "https://github.com/storytold/effectcraft",
     "depends": [
@@ -2060,24 +2060,24 @@
       "alsa-lib",
       "alsa-plugins"
     ],
-    "srcurl": "https://github.com/storytold/effectcraft/archive/refs/tags/v0.25.1.tar.gz",
+    "srcurl": "https://github.com/storytold/effectcraft/archive/refs/tags/v0.26.0.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c50b25f1/tur/effectcraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c50b25f1/tur/effectcraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c50b25f1/tur/effectcraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/585eb4c6/tur/effectcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/585eb4c6/tur/effectcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/585eb4c6/tur/effectcraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/c50b25f1/tur/effectcraft/0001-point-system-font-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/c50b25f1/tur/effectcraft/0002-unify-git-dependencies-for-cargo-vendor.patch",
-      "https://github.com/termux-user-repository/tur/blob/c50b25f1/tur/effectcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/c50b25f1/tur/effectcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/c50b25f1/tur/effectcraft/wayland-cursor-no-shm.diff"
+      "https://github.com/termux-user-repository/tur/blob/585eb4c6/tur/effectcraft/0001-point-system-font-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/585eb4c6/tur/effectcraft/0002-unify-git-dependencies-for-cargo-vendor.patch",
+      "https://github.com/termux-user-repository/tur/blob/585eb4c6/tur/effectcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/585eb4c6/tur/effectcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/585eb4c6/tur/effectcraft/wayland-cursor-no-shm.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c50b25f1/tur/effectcraft/0001-point-system-font-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c50b25f1/tur/effectcraft/0002-unify-git-dependencies-for-cargo-vendor.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c50b25f1/tur/effectcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c50b25f1/tur/effectcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c50b25f1/tur/effectcraft/wayland-cursor-no-shm.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/585eb4c6/tur/effectcraft/0001-point-system-font-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/585eb4c6/tur/effectcraft/0002-unify-git-dependencies-for-cargo-vendor.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/585eb4c6/tur/effectcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/585eb4c6/tur/effectcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/585eb4c6/tur/effectcraft/wayland-cursor-no-shm.diff"
     ],
     "auto_updated": true
   },
@@ -6759,6 +6759,45 @@
     ],
     "package_patch_raw_urls": [
       "https://raw.githubusercontent.com/termux-user-repository/tur/400c3718/tur/playit/run-path.patch"
+    ],
+    "auto_updated": true
+  },
+  {
+    "name": "ppsspp",
+    "version": "1.20.4",
+    "description": "PlayStation Portable emulator",
+    "homepage": "https://www.ppsspp.org/",
+    "depends": [
+      "ffmpeg",
+      "fontconfig",
+      "glew",
+      "libcpufeatures",
+      "libcurl",
+      "libpng",
+      "libsnappy",
+      "libzip",
+      "miniupnpc",
+      "rapidjson",
+      "sdl2",
+      "sdl2-ttf",
+      "spirv-tools",
+      "zlib",
+      "zstd"
+    ],
+    "srcurl": "git+https://github.com/hrydgard/ppsspp",
+    "maintainer": "@CosmyBeyondStars",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/6915e67c/tur/ppsspp",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/6915e67c/tur/ppsspp/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/6915e67c/tur/ppsspp/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/6915e67c/tur/ppsspp/fix-on-device.patch",
+      "https://github.com/termux-user-repository/tur/blob/6915e67c/tur/ppsspp/lower-libpng-req.patch",
+      "https://github.com/termux-user-repository/tur/blob/6915e67c/tur/ppsspp/shm_open-and-shm_unlink.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6915e67c/tur/ppsspp/fix-on-device.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6915e67c/tur/ppsspp/lower-libpng-req.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6915e67c/tur/ppsspp/shm_open-and-shm_unlink.patch"
     ],
     "auto_updated": true
   },
