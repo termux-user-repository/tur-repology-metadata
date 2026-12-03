@@ -4646,6 +4646,23 @@
     "auto_updated": false
   },
   {
+    "name": "librequake",
+    "version": "0.09~beta",
+    "description": "Complete, free content replacement for Quake 1",
+    "homepage": "https://librequake.queer.sh/",
+    "depends": [
+      "quakespasm"
+    ],
+    "srcurl": "https://github.com/lavenderdotpet/LibreQuake/releases/download/v0.09-beta/full.zip",
+    "maintainer": "@IntinteDAO",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/4518037f/tur/librequake",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/4518037f/tur/librequake/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/4518037f/tur/librequake/build.sh",
+    "package_patch_urls": [],
+    "package_patch_raw_urls": [],
+    "auto_updated": false
+  },
+  {
     "name": "librime-with-lua",
     "version": "1.17.0",
     "description": "Rime input method engine with the Lua plugin built in",
@@ -4970,6 +4987,67 @@
     "auto_updated": false
   },
   {
+    "name": "mfac-mesa",
+    "version": "27.0.0-devel-20261129",
+    "description": "A Mesa fork that adds the Freedreno KGSL backend and Anland support",
+    "homepage": "https://github.com/lfdevs/mesa-for-android-container",
+    "depends": [
+      "libandroid-shmem",
+      "libc++",
+      "libdrm",
+      "libglvnd",
+      "libllvm",
+      "libwayland",
+      "libx11",
+      "libxext",
+      "libxfixes",
+      "libxshmfence",
+      "libxxf86vm",
+      "ncurses",
+      "vulkan-loader",
+      "zlib",
+      "zstd"
+    ],
+    "srcurl": "https://github.com/lfdevs/mesa-for-android-container/archive/refs/tags/mesa-27.0.0-devel-20261129.tar.gz",
+    "maintainer": "@lfdevs",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/aea5e368/tur/mfac-mesa",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/0000-disable-android-detection.patch",
+      "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/0001-disable-multithreading-for-llvmpipe.patch",
+      "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/0002-fix-for-getprogname.patch",
+      "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/0003-fix-for-anon-file.patch",
+      "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/0004-do-not-check-xlocale.patch",
+      "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/0005-virgl-socket-path.patch",
+      "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/0006-wsi-no-pthread_cancel.patch",
+      "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/0007-use-mtx_t-operations-in-turnip.patch",
+      "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/0008-workaround-fortify-check.patch",
+      "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/0009-disable-resource_create_front-for-vtest.patch",
+      "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/0011-lld-undefined-version.diff",
+      "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/0012-always-use-software-for-swrast.patch",
+      "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/0019-enforce-memfd-create-syscall.patch",
+      "https://github.com/termux-user-repository/tur/blob/aea5e368/tur/mfac-mesa/0022-fix-epoll-header-inclusion.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/0000-disable-android-detection.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/0001-disable-multithreading-for-llvmpipe.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/0002-fix-for-getprogname.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/0003-fix-for-anon-file.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/0004-do-not-check-xlocale.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/0005-virgl-socket-path.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/0006-wsi-no-pthread_cancel.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/0007-use-mtx_t-operations-in-turnip.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/0008-workaround-fortify-check.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/0009-disable-resource_create_front-for-vtest.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/0011-lld-undefined-version.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/0012-always-use-software-for-swrast.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/0019-enforce-memfd-create-syscall.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aea5e368/tur/mfac-mesa/0022-fix-epoll-header-inclusion.patch"
+    ],
+    "auto_updated": true
+  },
+  {
     "name": "moarvm",
     "version": "2026.08",
     "description": "Virtual machine for Rakudo Perl 6 and NQP",
@@ -5048,7 +5126,7 @@
   },
   {
     "name": "mongodb-compass",
-    "version": "1.53.3",
+    "version": "1.53.4",
     "description": "The GUI for MongoDB",
     "homepage": "https://www.mongodb.com/products/tools/compass",
     "depends": [
@@ -5056,11 +5134,11 @@
       "krb5",
       "libx11"
     ],
-    "srcurl": "https://github.com/mongodb-js/compass/archive/refs/tags/v1.53.3.tar.gz",
+    "srcurl": "https://github.com/mongodb-js/compass/archive/refs/tags/v1.53.4.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/3720e160/tur/mongodb-compass",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/3720e160/tur/mongodb-compass/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/3720e160/tur/mongodb-compass/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c1ba4e9d/tur/mongodb-compass",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c1ba4e9d/tur/mongodb-compass/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c1ba4e9d/tur/mongodb-compass/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -6500,7 +6578,7 @@
   },
   {
     "name": "pdfcraft",
-    "version": "0.22.0",
+    "version": "0.23.1",
     "description": "PDF reader, editor and toolkit; an open-source clean-room PDF application in pure Rust",
     "homepage": "https://getartcraft.com/apps/pdfcraft",
     "depends": [
@@ -6513,26 +6591,28 @@
       "vulkan-loader-android",
       "hicolor-icon-theme"
     ],
-    "srcurl": "https://github.com/storytold/pdfcraft/archive/refs/tags/v0.22.0.tar.gz",
+    "srcurl": "https://github.com/storytold/pdfcraft/archive/refs/tags/v0.23.1.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/3b0446da/tur/pdfcraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/3b0446da/tur/pdfcraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/3b0446da/tur/pdfcraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/56d732ce/tur/pdfcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/56d732ce/tur/pdfcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/56d732ce/tur/pdfcraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/3b0446da/tur/pdfcraft/0001-point-hardcoded-system-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/3b0446da/tur/pdfcraft/0002-termux-drop-eframe-glow-opengl-backend.patch",
-      "https://github.com/termux-user-repository/tur/blob/3b0446da/tur/pdfcraft/0003-unify-git-dependencies-for-cargo-vendor.patch",
-      "https://github.com/termux-user-repository/tur/blob/3b0446da/tur/pdfcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/3b0446da/tur/pdfcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/3b0446da/tur/pdfcraft/wayland-cursor-no-shm.diff"
+      "https://github.com/termux-user-repository/tur/blob/56d732ce/tur/pdfcraft/0001-point-hardcoded-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/56d732ce/tur/pdfcraft/0002-termux-drop-eframe-glow-opengl-backend.patch",
+      "https://github.com/termux-user-repository/tur/blob/56d732ce/tur/pdfcraft/0003-unify-git-dependencies-for-cargo-vendor.patch",
+      "https://github.com/termux-user-repository/tur/blob/56d732ce/tur/pdfcraft/craft-system-paths.diff",
+      "https://github.com/termux-user-repository/tur/blob/56d732ce/tur/pdfcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/56d732ce/tur/pdfcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/56d732ce/tur/pdfcraft/wayland-cursor-no-shm.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3b0446da/tur/pdfcraft/0001-point-hardcoded-system-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3b0446da/tur/pdfcraft/0002-termux-drop-eframe-glow-opengl-backend.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3b0446da/tur/pdfcraft/0003-unify-git-dependencies-for-cargo-vendor.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3b0446da/tur/pdfcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3b0446da/tur/pdfcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3b0446da/tur/pdfcraft/wayland-cursor-no-shm.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/56d732ce/tur/pdfcraft/0001-point-hardcoded-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/56d732ce/tur/pdfcraft/0002-termux-drop-eframe-glow-opengl-backend.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/56d732ce/tur/pdfcraft/0003-unify-git-dependencies-for-cargo-vendor.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/56d732ce/tur/pdfcraft/craft-system-paths.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/56d732ce/tur/pdfcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/56d732ce/tur/pdfcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/56d732ce/tur/pdfcraft/wayland-cursor-no-shm.diff"
     ],
     "auto_updated": true
   },
@@ -7592,52 +7672,54 @@
     ],
     "srcurl": "https://download.qemu.org/qemu-10.2.1.tar.xz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/e3945714/tur/qemu-system-i386-10",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/85c7b583/tur/qemu-system-i386-10",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0000-android-config-support.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0001-fix-hardcoded-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0002-fix-soundcard.h-location.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0003-fix-time_nsec-defs.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0004-add-missing-telldir-seekdir.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0005-add-missing-sigorset.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0006-fix-sem.h-location.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0007-fix-syscalls.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0008-fix-struct-member-conflicts.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0009-disable-glob.h-include.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0010-add-missing-arch_prctl.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0011-mmap_min_addr-fallback.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0012-force-ucs2-little-endian.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0013-9pfs-dont-chmod-mapfile.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0014-disable-signalfd.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0015-workaround-android-ndk-patch.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0016-Add-workaround-for-tagged-pointers-on-Android-12.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0017-shm_open.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0018-libnfs-fix.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3945714/tur/qemu-system-i386-10/0019-no-timespec_get.patch"
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0000-android-config-support.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0001-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0002-fix-soundcard.h-location.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0003-fix-time_nsec-defs.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0004-add-missing-telldir-seekdir.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0005-add-missing-sigorset.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0006-fix-sem.h-location.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0007-fix-syscalls.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0008-fix-struct-member-conflicts.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0009-disable-glob.h-include.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0010-add-missing-arch_prctl.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0011-mmap_min_addr-fallback.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0012-force-ucs2-little-endian.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0013-9pfs-dont-chmod-mapfile.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0014-disable-signalfd.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0015-workaround-android-ndk-patch.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0016-Add-workaround-for-tagged-pointers-on-Android-12.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0017-shm_open.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0018-libnfs-fix.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0019-no-timespec_get.patch",
+      "https://github.com/termux-user-repository/tur/blob/85c7b583/tur/qemu-system-i386-10/0020-tcg-arm-fix-insn-msri-cpsr.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0000-android-config-support.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0001-fix-hardcoded-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0002-fix-soundcard.h-location.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0003-fix-time_nsec-defs.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0004-add-missing-telldir-seekdir.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0005-add-missing-sigorset.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0006-fix-sem.h-location.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0007-fix-syscalls.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0008-fix-struct-member-conflicts.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0009-disable-glob.h-include.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0010-add-missing-arch_prctl.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0011-mmap_min_addr-fallback.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0012-force-ucs2-little-endian.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0013-9pfs-dont-chmod-mapfile.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0014-disable-signalfd.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0015-workaround-android-ndk-patch.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0016-Add-workaround-for-tagged-pointers-on-Android-12.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0017-shm_open.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0018-libnfs-fix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3945714/tur/qemu-system-i386-10/0019-no-timespec_get.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0000-android-config-support.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0001-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0002-fix-soundcard.h-location.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0003-fix-time_nsec-defs.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0004-add-missing-telldir-seekdir.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0005-add-missing-sigorset.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0006-fix-sem.h-location.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0007-fix-syscalls.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0008-fix-struct-member-conflicts.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0009-disable-glob.h-include.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0010-add-missing-arch_prctl.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0011-mmap_min_addr-fallback.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0012-force-ucs2-little-endian.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0013-9pfs-dont-chmod-mapfile.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0014-disable-signalfd.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0015-workaround-android-ndk-patch.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0016-Add-workaround-for-tagged-pointers-on-Android-12.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0017-shm_open.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0018-libnfs-fix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0019-no-timespec_get.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/85c7b583/tur/qemu-system-i386-10/0020-tcg-arm-fix-insn-msri-cpsr.patch"
     ],
     "auto_updated": false
   },
@@ -7783,6 +7865,34 @@
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": false
+  },
+  {
+    "name": "quakespasm",
+    "version": "0.97.0",
+    "description": "A modern cross-platform Quake 1 engine based on FitzQuake",
+    "homepage": "https://quakespasm.sourceforge.net/",
+    "depends": [
+      "libflac",
+      "libmpg123",
+      "libogg",
+      "libvorbis",
+      "libxmp",
+      "opengl",
+      "opusfile",
+      "sdl2"
+    ],
+    "srcurl": "https://downloads.sourceforge.net/project/quakespasm/Source/quakespasm-0.97.0.tar.gz",
+    "maintainer": "@IntinteDAO",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/4518037f/tur/quakespasm",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/4518037f/tur/quakespasm/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/4518037f/tur/quakespasm/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/4518037f/tur/quakespasm/0001-termux-paths.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/4518037f/tur/quakespasm/0001-termux-paths.patch"
+    ],
+    "auto_updated": true
   },
   {
     "name": "ramfs",
@@ -8861,7 +8971,7 @@
   },
   {
     "name": "vectorcraft",
-    "version": "0.24.1",
+    "version": "0.25.1",
     "description": "An open-source, clean-room reimplementation of Adobe Illustrator in pure Rust",
     "homepage": "https://github.com/storytold/vectorcraft",
     "depends": [
@@ -8874,22 +8984,24 @@
       "vulkan-loader-android",
       "hicolor-icon-theme"
     ],
-    "srcurl": "https://github.com/storytold/vectorcraft/archive/refs/tags/v0.24.1.tar.gz",
+    "srcurl": "https://github.com/storytold/vectorcraft/archive/refs/tags/v0.25.1.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/2cb360f3/tur/vectorcraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/2cb360f3/tur/vectorcraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/2cb360f3/tur/vectorcraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/bb7c5d47/tur/vectorcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/bb7c5d47/tur/vectorcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/bb7c5d47/tur/vectorcraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/2cb360f3/tur/vectorcraft/0001-point-system-font-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/2cb360f3/tur/vectorcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/2cb360f3/tur/vectorcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/2cb360f3/tur/vectorcraft/wayland-cursor-no-shm.diff"
+      "https://github.com/termux-user-repository/tur/blob/bb7c5d47/tur/vectorcraft/0001-point-system-font-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/bb7c5d47/tur/vectorcraft/0002-align-nodes-for-tagged-geometry-cache-keys.patch",
+      "https://github.com/termux-user-repository/tur/blob/bb7c5d47/tur/vectorcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/bb7c5d47/tur/vectorcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/bb7c5d47/tur/vectorcraft/wayland-cursor-no-shm.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2cb360f3/tur/vectorcraft/0001-point-system-font-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2cb360f3/tur/vectorcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2cb360f3/tur/vectorcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2cb360f3/tur/vectorcraft/wayland-cursor-no-shm.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/bb7c5d47/tur/vectorcraft/0001-point-system-font-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/bb7c5d47/tur/vectorcraft/0002-align-nodes-for-tagged-geometry-cache-keys.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/bb7c5d47/tur/vectorcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/bb7c5d47/tur/vectorcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/bb7c5d47/tur/vectorcraft/wayland-cursor-no-shm.diff"
     ],
     "auto_updated": true
   },
@@ -8954,6 +9066,35 @@
       "https://raw.githubusercontent.com/termux-user-repository/tur/4361cbcc/tur/virglrenderer-mesa-zink/vtest-vtest_protocol.h.patch"
     ],
     "auto_updated": false
+  },
+  {
+    "name": "vkquake",
+    "version": "1.37.0",
+    "description": "Vulkan Quake port based on QuakeSpasm",
+    "homepage": "https://github.com/Novum/vkQuake",
+    "depends": [
+      "libandroid-execinfo",
+      "libflac",
+      "libmpg123",
+      "libogg",
+      "libopus",
+      "libvorbis",
+      "opusfile",
+      "sdl3",
+      "vulkan-loader"
+    ],
+    "srcurl": "https://github.com/Novum/vkQuake/archive/refs/tags/1.37.0.tar.gz",
+    "maintainer": "@IntinteDAO",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/4518037f/tur/vkquake",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/4518037f/tur/vkquake/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/4518037f/tur/vkquake/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/4518037f/tur/vkquake/0001-termux-android-support.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/4518037f/tur/vkquake/0001-termux-android-support.patch"
+    ],
+    "auto_updated": true
   },
   {
     "name": "vomit",
