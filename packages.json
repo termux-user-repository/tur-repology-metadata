@@ -812,23 +812,23 @@
   },
   {
     "name": "beekeeper-studio",
-    "version": "6.3.4",
+    "version": "6.3.5",
     "description": "Modern and easy to use SQL client and database manager",
     "homepage": "https://www.beekeeperstudio.io",
     "depends": [
       "electron43",
       "libx11"
     ],
-    "srcurl": "https://github.com/beekeeper-studio/beekeeper-studio/archive/refs/tags/v6.3.4.tar.gz",
+    "srcurl": "https://github.com/beekeeper-studio/beekeeper-studio/archive/refs/tags/v6.3.5.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/25b7d40e/tur/beekeeper-studio",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/25b7d40e/tur/beekeeper-studio/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/25b7d40e/tur/beekeeper-studio/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/bdf0d76c/tur/beekeeper-studio",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/bdf0d76c/tur/beekeeper-studio/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/bdf0d76c/tur/beekeeper-studio/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/25b7d40e/tur/beekeeper-studio/0001-electron-asar-launch.patch"
+      "https://github.com/termux-user-repository/tur/blob/bdf0d76c/tur/beekeeper-studio/0001-electron-asar-launch.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/25b7d40e/tur/beekeeper-studio/0001-electron-asar-launch.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/bdf0d76c/tur/beekeeper-studio/0001-electron-asar-launch.patch"
     ],
     "auto_updated": true
   },
@@ -5061,7 +5061,7 @@
   },
   {
     "name": "mfac-mesa",
-    "version": "27.0.0-devel-20261129",
+    "version": "27.0.0-devel-20261129-r1",
     "description": "A Mesa fork that adds the Freedreno KGSL backend and Anland support",
     "homepage": "https://github.com/lfdevs/mesa-for-android-container",
     "depends": [
@@ -5081,42 +5081,42 @@
       "zlib",
       "zstd"
     ],
-    "srcurl": "https://github.com/lfdevs/mesa-for-android-container/archive/refs/tags/mesa-27.0.0-devel-20261129.tar.gz",
+    "srcurl": "https://github.com/lfdevs/mesa-for-android-container/archive/refs/tags/mesa-27.0.0-devel-20261129-r1.tar.gz",
     "maintainer": "@lfdevs",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/e3160c3c/tur/mfac-mesa",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/b83f691a/tur/mfac-mesa",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/0000-disable-android-detection.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/0001-disable-multithreading-for-llvmpipe.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/0002-fix-for-getprogname.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/0003-fix-for-anon-file.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/0004-do-not-check-xlocale.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/0005-virgl-socket-path.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/0006-wsi-no-pthread_cancel.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/0007-use-mtx_t-operations-in-turnip.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/0008-workaround-fortify-check.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/0009-disable-resource_create_front-for-vtest.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/0011-lld-undefined-version.diff",
-      "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/0012-always-use-software-for-swrast.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/0019-enforce-memfd-create-syscall.patch",
-      "https://github.com/termux-user-repository/tur/blob/e3160c3c/tur/mfac-mesa/0022-fix-epoll-header-inclusion.patch"
+      "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/0000-disable-android-detection.patch",
+      "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/0001-disable-multithreading-for-llvmpipe.patch",
+      "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/0002-fix-for-getprogname.patch",
+      "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/0003-fix-for-anon-file.patch",
+      "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/0004-do-not-check-xlocale.patch",
+      "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/0005-virgl-socket-path.patch",
+      "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/0006-wsi-no-pthread_cancel.patch",
+      "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/0007-use-mtx_t-operations-in-turnip.patch",
+      "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/0008-workaround-fortify-check.patch",
+      "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/0009-disable-resource_create_front-for-vtest.patch",
+      "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/0011-lld-undefined-version.diff",
+      "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/0012-always-use-software-for-swrast.patch",
+      "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/0019-enforce-memfd-create-syscall.patch",
+      "https://github.com/termux-user-repository/tur/blob/b83f691a/tur/mfac-mesa/0022-fix-epoll-header-inclusion.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/0000-disable-android-detection.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/0001-disable-multithreading-for-llvmpipe.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/0002-fix-for-getprogname.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/0003-fix-for-anon-file.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/0004-do-not-check-xlocale.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/0005-virgl-socket-path.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/0006-wsi-no-pthread_cancel.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/0007-use-mtx_t-operations-in-turnip.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/0008-workaround-fortify-check.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/0009-disable-resource_create_front-for-vtest.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/0011-lld-undefined-version.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/0012-always-use-software-for-swrast.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/0019-enforce-memfd-create-syscall.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e3160c3c/tur/mfac-mesa/0022-fix-epoll-header-inclusion.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/0000-disable-android-detection.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/0001-disable-multithreading-for-llvmpipe.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/0002-fix-for-getprogname.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/0003-fix-for-anon-file.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/0004-do-not-check-xlocale.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/0005-virgl-socket-path.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/0006-wsi-no-pthread_cancel.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/0007-use-mtx_t-operations-in-turnip.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/0008-workaround-fortify-check.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/0009-disable-resource_create_front-for-vtest.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/0011-lld-undefined-version.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/0012-always-use-software-for-swrast.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/0019-enforce-memfd-create-syscall.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b83f691a/tur/mfac-mesa/0022-fix-epoll-header-inclusion.patch"
     ],
     "auto_updated": true
   },
