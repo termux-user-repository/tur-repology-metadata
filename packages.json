@@ -8480,6 +8480,41 @@
     "auto_updated": true
   },
   {
+    "name": "simutrans",
+    "version": "125.0.1",
+    "description": "Cross-platform transport simulation game",
+    "homepage": "https://www.simutrans.com/",
+    "depends": [
+      "bzip2",
+      "fluidsynth",
+      "fontconfig",
+      "freetype",
+      "libc++",
+      "libpng",
+      "sdl2",
+      "zlib",
+      "zstd"
+    ],
+    "srcurl": "https://github.com/simutrans/simutrans/archive/refs/tags/125.0.1.tar.gz",
+    "maintainer": "@IntinteDAO",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/1b64105f/tur/simutrans",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/1b64105f/tur/simutrans/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/1b64105f/tur/simutrans/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/1b64105f/tur/simutrans/0001-termux-treat-as-linux.patch",
+      "https://github.com/termux-user-repository/tur/blob/1b64105f/tur/simutrans/0002-termux-no-android-apk.patch",
+      "https://github.com/termux-user-repository/tur/blob/1b64105f/tur/simutrans/0003-termux-soundfont-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/1b64105f/tur/simutrans/0004-termux-xdg-data-home-default.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/1b64105f/tur/simutrans/0001-termux-treat-as-linux.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/1b64105f/tur/simutrans/0002-termux-no-android-apk.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/1b64105f/tur/simutrans/0003-termux-soundfont-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/1b64105f/tur/simutrans/0004-termux-xdg-data-home-default.patch"
+    ],
+    "auto_updated": true
+  },
+  {
     "name": "skyseg-ncnn",
     "version": "0.1.0",
     "description": "Sky segmentation on image using ncnn machine learning model",
@@ -9018,6 +9053,21 @@
     "auto_updated": true
   },
   {
+    "name": "timgm6mb-soundfont",
+    "version": "1.3",
+    "description": "TimGM6mb General MIDI SoundFont from MuseScore",
+    "homepage": "https://packages.debian.org/sid/timgm6mb-soundfont",
+    "depends": [],
+    "srcurl": "https://ftp.debian.org/debian/pool/main/t/timgm6mb-soundfont/timgm6mb-soundfont_1.3.orig.tar.gz",
+    "maintainer": "@IntinteDAO",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/1b64105f/tur/timgm6mb-soundfont",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/1b64105f/tur/timgm6mb-soundfont/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/1b64105f/tur/timgm6mb-soundfont/build.sh",
+    "package_patch_urls": [],
+    "package_patch_raw_urls": [],
+    "auto_updated": false
+  },
+  {
     "name": "tizenbrew-installer",
     "version": "1.1.3",
     "description": "Browser-based installer for TizenBrew and other Tizen TV apps",
@@ -9141,6 +9191,44 @@
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
+  },
+  {
+    "name": "ufoai",
+    "version": "2.5",
+    "description": "Squad-based tactical strategy game",
+    "homepage": "https://ufoai.org/",
+    "depends": [
+      "libc++",
+      "libcurl",
+      "libglvnd",
+      "libjpeg-turbo",
+      "libogg",
+      "libpng",
+      "libtheora",
+      "libvorbis",
+      "sdl2",
+      "sdl2-mixer",
+      "sdl2-ttf",
+      "ufoai-data",
+      "xvidcore",
+      "zlib"
+    ],
+    "srcurl": "https://downloads.sourceforge.net/project/ufoai/UFO_AI%202.x/2.5/ufoai-2.5-source.tar.bz2",
+    "maintainer": "@IntinteDAO",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/34127300/tur/ufoai",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/34127300/tur/ufoai/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/34127300/tur/ufoai/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/34127300/tur/ufoai/0001-termux-config-h.patch",
+      "https://github.com/termux-user-repository/tur/blob/34127300/tur/ufoai/0002-segfault-reactionfire-mode.patch",
+      "https://github.com/termux-user-repository/tur/blob/34127300/tur/ufoai/0003-termux-android-fixes.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/34127300/tur/ufoai/0001-termux-config-h.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/34127300/tur/ufoai/0002-segfault-reactionfire-mode.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/34127300/tur/ufoai/0003-termux-android-fixes.patch"
+    ],
+    "auto_updated": false
   },
   {
     "name": "upbrr",
