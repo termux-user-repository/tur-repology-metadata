@@ -3469,15 +3469,15 @@
   },
   {
     "name": "gomi",
-    "version": "1.14.0",
+    "version": "1.14.1",
     "description": "Safer alternative to the rm command, with a trash can you can restore from",
     "homepage": "https://gomi.dev",
     "depends": [],
-    "srcurl": "https://github.com/babarot/gomi/archive/refs/tags/v1.14.0.tar.gz",
+    "srcurl": "https://github.com/babarot/gomi/archive/refs/tags/v1.14.1.tar.gz",
     "maintainer": "Zeldris <80939130+zeldrisho@users.noreply.github.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/0c1d7043/tur/gomi",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/0c1d7043/tur/gomi/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/0c1d7043/tur/gomi/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/e5a94e47/tur/gomi",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/e5a94e47/tur/gomi/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/e5a94e47/tur/gomi/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -3772,15 +3772,15 @@
   },
   {
     "name": "iris",
-    "version": "0.8.1",
+    "version": "0.8.2",
     "description": "A shell auto-completion tool for your terminal",
     "homepage": "https://github.com/versenilvis/IRIS",
     "depends": [],
-    "srcurl": "https://github.com/versenilvis/IRIS/archive/refs/tags/v0.8.1.tar.gz",
+    "srcurl": "https://github.com/versenilvis/IRIS/archive/refs/tags/v0.8.2.tar.gz",
     "maintainer": "@everywhereless",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/f0a1bf7e/tur/iris",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/f0a1bf7e/tur/iris/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/f0a1bf7e/tur/iris/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/894bd9bb/tur/iris",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/894bd9bb/tur/iris/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/894bd9bb/tur/iris/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -6763,7 +6763,7 @@
   },
   {
     "name": "photocraft",
-    "version": "0.24.0",
+    "version": "0.24.1",
     "description": "An open-source, clean-room reimplementation of Adobe Photoshop in pure Rust",
     "homepage": "https://getartcraft.com/apps/photocraft",
     "depends": [
@@ -6776,22 +6776,22 @@
       "vulkan-loader-android",
       "hicolor-icon-theme"
     ],
-    "srcurl": "https://github.com/storytold/photocraft/archive/refs/tags/v0.24.0.tar.gz",
+    "srcurl": "https://github.com/storytold/photocraft/archive/refs/tags/v0.24.1.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/899d1ba0/tur/photocraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/899d1ba0/tur/photocraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/899d1ba0/tur/photocraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/44e131d8/tur/photocraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/44e131d8/tur/photocraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/44e131d8/tur/photocraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/899d1ba0/tur/photocraft/0001-point-system-font-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/899d1ba0/tur/photocraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/899d1ba0/tur/photocraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/899d1ba0/tur/photocraft/wayland-cursor-no-shm.diff"
+      "https://github.com/termux-user-repository/tur/blob/44e131d8/tur/photocraft/0001-point-system-font-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/44e131d8/tur/photocraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/44e131d8/tur/photocraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/44e131d8/tur/photocraft/wayland-cursor-no-shm.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/899d1ba0/tur/photocraft/0001-point-system-font-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/899d1ba0/tur/photocraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/899d1ba0/tur/photocraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/899d1ba0/tur/photocraft/wayland-cursor-no-shm.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/44e131d8/tur/photocraft/0001-point-system-font-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/44e131d8/tur/photocraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/44e131d8/tur/photocraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/44e131d8/tur/photocraft/wayland-cursor-no-shm.diff"
     ],
     "auto_updated": true
   },
@@ -9704,7 +9704,7 @@
   },
   {
     "name": "wordcraft",
-    "version": "0.20.0",
+    "version": "0.20.1",
     "description": "An open-source, clean-room word processor in pure Rust",
     "homepage": "https://getartcraft.com/apps/wordcraft",
     "depends": [
@@ -9717,22 +9717,22 @@
       "vulkan-loader-android",
       "hicolor-icon-theme"
     ],
-    "srcurl": "https://github.com/storytold/wordcraft/archive/refs/tags/v0.20.0.tar.gz",
+    "srcurl": "https://github.com/storytold/wordcraft/archive/refs/tags/v0.20.1.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/ca8cdbde/tur/wordcraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/ca8cdbde/tur/wordcraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/ca8cdbde/tur/wordcraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/f4e64377/tur/wordcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/f4e64377/tur/wordcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/f4e64377/tur/wordcraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/ca8cdbde/tur/wordcraft/0001-point-system-font-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/ca8cdbde/tur/wordcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/ca8cdbde/tur/wordcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/ca8cdbde/tur/wordcraft/wayland-cursor-no-shm.diff"
+      "https://github.com/termux-user-repository/tur/blob/f4e64377/tur/wordcraft/0001-point-system-font-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/f4e64377/tur/wordcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/f4e64377/tur/wordcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/f4e64377/tur/wordcraft/wayland-cursor-no-shm.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/ca8cdbde/tur/wordcraft/0001-point-system-font-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/ca8cdbde/tur/wordcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/ca8cdbde/tur/wordcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/ca8cdbde/tur/wordcraft/wayland-cursor-no-shm.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f4e64377/tur/wordcraft/0001-point-system-font-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f4e64377/tur/wordcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f4e64377/tur/wordcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f4e64377/tur/wordcraft/wayland-cursor-no-shm.diff"
     ],
     "auto_updated": true
   },
