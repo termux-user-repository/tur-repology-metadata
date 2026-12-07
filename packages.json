@@ -834,7 +834,7 @@
   },
   {
     "name": "beets",
-    "version": "2.14.1",
+    "version": "2.15.0",
     "description": "The music geek's media organizer",
     "homepage": "https://beets.io",
     "depends": [
@@ -844,11 +844,11 @@
       "python-numpy",
       "rust"
     ],
-    "srcurl": "https://github.com/beetbox/beets/releases/download/v2.14.1/beets-2.14.1.tar.gz",
+    "srcurl": "https://github.com/beetbox/beets/releases/download/v2.15.0/beets-2.15.0.tar.gz",
     "maintainer": "@mrtnvgr",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/ef2ece6a/tur/beets",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/ef2ece6a/tur/beets/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/ef2ece6a/tur/beets/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c2e9db89/tur/beets",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c2e9db89/tur/beets/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c2e9db89/tur/beets/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -1019,7 +1019,7 @@
   },
   {
     "name": "chromium-beta",
-    "version": "159.0.8154.33",
+    "version": "160.0.8195.7",
     "description": "Chromium web browser",
     "homepage": "https://www.chromium.org/Home",
     "depends": [
@@ -1042,26 +1042,28 @@
       "pulseaudio",
       "zlib"
     ],
-    "srcurl": "https://github.com/chromium-linux-tarballs/chromium-tarballs/releases/download/159.0.8154.33/chromium-159.0.8154.33-linux.tar.xz",
+    "srcurl": "https://github.com/chromium-linux-tarballs/chromium-tarballs/releases/download/160.0.8195.7/chromium-160.0.8195.7-linux.tar.xz",
     "maintainer": "@licy183",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/a0a52e70/tur/chromium-beta",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/a0a52e70/tur/chromium-beta/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/a0a52e70/tur/chromium-beta/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/e9493d07/tur/chromium-beta",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/a0a52e70/tur/chromium-beta/0107-components.patch",
-      "https://github.com/termux-user-repository/tur/blob/a0a52e70/tur/chromium-beta/9001-use-prebuilt-snapshot.patch",
-      "https://github.com/termux-user-repository/tur/blob/a0a52e70/tur/chromium-beta/9002-use-prebuilt-cross-tools.patch",
-      "https://github.com/termux-user-repository/tur/blob/a0a52e70/tur/chromium-beta/9003-v8-use-prebuilt-cross-tools.patch",
-      "https://github.com/termux-user-repository/tur/blob/a0a52e70/tur/chromium-beta/9004-use-prebuilt-pdfium.patch",
-      "https://github.com/termux-user-repository/tur/blob/a0a52e70/tur/chromium-beta/9999-sysroot-disable-target-check.diff"
+      "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/0001-compiler-use-android-target.patch",
+      "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/9000-prebuilt-option.patch",
+      "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/9001-use-prebuilt-snapshot.patch",
+      "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/9002-use-prebuilt-cross-tools.patch",
+      "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/9003-v8-use-prebuilt-cross-tools.patch",
+      "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/9004-use-prebuilt-pdfium.patch",
+      "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/9999-sysroot-disable-target-check.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/a0a52e70/tur/chromium-beta/0107-components.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/a0a52e70/tur/chromium-beta/9001-use-prebuilt-snapshot.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/a0a52e70/tur/chromium-beta/9002-use-prebuilt-cross-tools.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/a0a52e70/tur/chromium-beta/9003-v8-use-prebuilt-cross-tools.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/a0a52e70/tur/chromium-beta/9004-use-prebuilt-pdfium.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/a0a52e70/tur/chromium-beta/9999-sysroot-disable-target-check.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/0001-compiler-use-android-target.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/9000-prebuilt-option.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/9001-use-prebuilt-snapshot.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/9002-use-prebuilt-cross-tools.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/9003-v8-use-prebuilt-cross-tools.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/9004-use-prebuilt-pdfium.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/9999-sysroot-disable-target-check.diff"
     ],
     "auto_updated": true
   },
@@ -6763,7 +6765,7 @@
   },
   {
     "name": "photocraft",
-    "version": "0.24.1",
+    "version": "0.24.2",
     "description": "An open-source, clean-room reimplementation of Adobe Photoshop in pure Rust",
     "homepage": "https://getartcraft.com/apps/photocraft",
     "depends": [
@@ -6776,22 +6778,22 @@
       "vulkan-loader-android",
       "hicolor-icon-theme"
     ],
-    "srcurl": "https://github.com/storytold/photocraft/archive/refs/tags/v0.24.1.tar.gz",
+    "srcurl": "https://github.com/storytold/photocraft/archive/refs/tags/v0.24.2.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/44e131d8/tur/photocraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/44e131d8/tur/photocraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/44e131d8/tur/photocraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/ed1ffb6c/tur/photocraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/ed1ffb6c/tur/photocraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/ed1ffb6c/tur/photocraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/44e131d8/tur/photocraft/0001-point-system-font-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/44e131d8/tur/photocraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/44e131d8/tur/photocraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/44e131d8/tur/photocraft/wayland-cursor-no-shm.diff"
+      "https://github.com/termux-user-repository/tur/blob/ed1ffb6c/tur/photocraft/0001-point-system-font-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/ed1ffb6c/tur/photocraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/ed1ffb6c/tur/photocraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/ed1ffb6c/tur/photocraft/wayland-cursor-no-shm.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/44e131d8/tur/photocraft/0001-point-system-font-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/44e131d8/tur/photocraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/44e131d8/tur/photocraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/44e131d8/tur/photocraft/wayland-cursor-no-shm.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ed1ffb6c/tur/photocraft/0001-point-system-font-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ed1ffb6c/tur/photocraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ed1ffb6c/tur/photocraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ed1ffb6c/tur/photocraft/wayland-cursor-no-shm.diff"
     ],
     "auto_updated": true
   },
