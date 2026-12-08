@@ -6157,23 +6157,23 @@
   },
   {
     "name": "officecli",
-    "version": "1.0.163",
+    "version": "1.0.164",
     "description": "CLI for reading and writing Office documents (.docx, .xlsx, .pptx) via a document DOM API",
     "homepage": "https://officecli.ai",
     "depends": [
       "dotnet-host",
       "dotnet-runtime-10.0"
     ],
-    "srcurl": "https://github.com/iOfficeAI/OfficeCLI/archive/refs/tags/v1.0.163.tar.gz",
+    "srcurl": "https://github.com/iOfficeAI/OfficeCLI/archive/refs/tags/v1.0.164.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/1cd18066/tur/officecli",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/1cd18066/tur/officecli/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/1cd18066/tur/officecli/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/f283e9cd/tur/officecli",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/f283e9cd/tur/officecli/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/f283e9cd/tur/officecli/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/1cd18066/tur/officecli/0001-detect-termux-package-manager.patch"
+      "https://github.com/termux-user-repository/tur/blob/f283e9cd/tur/officecli/0001-detect-termux-package-manager.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/1cd18066/tur/officecli/0001-detect-termux-package-manager.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f283e9cd/tur/officecli/0001-detect-termux-package-manager.patch"
     ],
     "auto_updated": true
   },
@@ -6765,7 +6765,7 @@
   },
   {
     "name": "photocraft",
-    "version": "0.24.2",
+    "version": "0.24.3",
     "description": "An open-source, clean-room reimplementation of Adobe Photoshop in pure Rust",
     "homepage": "https://getartcraft.com/apps/photocraft",
     "depends": [
@@ -6778,22 +6778,22 @@
       "vulkan-loader-android",
       "hicolor-icon-theme"
     ],
-    "srcurl": "https://github.com/storytold/photocraft/archive/refs/tags/v0.24.2.tar.gz",
+    "srcurl": "https://github.com/storytold/photocraft/archive/refs/tags/v0.24.3.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/ed1ffb6c/tur/photocraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/ed1ffb6c/tur/photocraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/ed1ffb6c/tur/photocraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/2bd45f21/tur/photocraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/2bd45f21/tur/photocraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/2bd45f21/tur/photocraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/ed1ffb6c/tur/photocraft/0001-point-system-font-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/ed1ffb6c/tur/photocraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/ed1ffb6c/tur/photocraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/ed1ffb6c/tur/photocraft/wayland-cursor-no-shm.diff"
+      "https://github.com/termux-user-repository/tur/blob/2bd45f21/tur/photocraft/0001-point-system-font-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/2bd45f21/tur/photocraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/2bd45f21/tur/photocraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/2bd45f21/tur/photocraft/wayland-cursor-no-shm.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/ed1ffb6c/tur/photocraft/0001-point-system-font-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/ed1ffb6c/tur/photocraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/ed1ffb6c/tur/photocraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/ed1ffb6c/tur/photocraft/wayland-cursor-no-shm.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2bd45f21/tur/photocraft/0001-point-system-font-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2bd45f21/tur/photocraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2bd45f21/tur/photocraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2bd45f21/tur/photocraft/wayland-cursor-no-shm.diff"
     ],
     "auto_updated": true
   },
