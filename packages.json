@@ -3314,6 +3314,28 @@
     "auto_updated": true
   },
   {
+    "name": "gl-117",
+    "version": "1.3.2",
+    "description": "3D action flight simulator with 20 missions, random terrain, lighting, sound, music, and joystick",
+    "homepage": "https://sourceforge.net/projects/gl-117/",
+    "depends": [
+      "freeglut",
+      "glu",
+      "libc++",
+      "opengl",
+      "sdl",
+      "sdl-mixer"
+    ],
+    "srcurl": "https://deb.debian.org/debian/pool/main/g/gl-117/gl-117_1.3.2.orig.tar.gz",
+    "maintainer": "@IntinteDAO",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/5181d84b/tur/gl-117",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/5181d84b/tur/gl-117/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/5181d84b/tur/gl-117/build.sh",
+    "package_patch_urls": [],
+    "package_patch_raw_urls": [],
+    "auto_updated": true
+  },
+  {
     "name": "gloox",
     "version": "1.0.28",
     "description": "A rock-solid, full-featured XMPP client library",
@@ -4891,6 +4913,41 @@
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": false
+  },
+  {
+    "name": "manaplus",
+    "version": "2.1.3.17",
+    "description": "Extended client for The Mana World, Evol Online and similar 2D MMORPGs",
+    "homepage": "https://manaplus.org/",
+    "depends": [
+      "libandroid-execinfo",
+      "libc++",
+      "libcurl",
+      "libpng",
+      "libx11",
+      "libxml2",
+      "opengl",
+      "sdl2",
+      "sdl2-image",
+      "sdl2-mixer",
+      "sdl2-net",
+      "sdl2-ttf",
+      "zlib"
+    ],
+    "srcurl": "https://gitlab.com/manaplus/manaplus/-/archive/v2.1.3.17/manaplus-v2.1.3.17.tar.gz",
+    "maintainer": "@IntinteDAO",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/4b329036/tur/manaplus",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/4b329036/tur/manaplus/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/4b329036/tur/manaplus/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/4b329036/tur/manaplus/0001-termux-not-apk.patch",
+      "https://github.com/termux-user-repository/tur/blob/4b329036/tur/manaplus/0002-libxml2-version.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/4b329036/tur/manaplus/0001-termux-not-apk.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/4b329036/tur/manaplus/0002-libxml2-version.patch"
+    ],
+    "auto_updated": true
   },
   {
     "name": "marsshooter",
@@ -8300,15 +8357,15 @@
   },
   {
     "name": "rumdl",
-    "version": "0.3.11",
+    "version": "0.4.0",
     "description": "Markdown Linter and Formatter written in Rust",
     "homepage": "https://github.com/rvben/rumdl",
     "depends": [],
-    "srcurl": "https://github.com/rvben/rumdl/archive/refs/tags/v0.3.11.tar.gz",
+    "srcurl": "https://github.com/rvben/rumdl/archive/refs/tags/v0.4.0.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/aeec390a/tur/rumdl",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/aeec390a/tur/rumdl/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/aeec390a/tur/rumdl/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/7f99fef1/tur/rumdl",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/7f99fef1/tur/rumdl/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/7f99fef1/tur/rumdl/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -8439,6 +8496,38 @@
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": false
+  },
+  {
+    "name": "searchandrescue",
+    "version": "1.7.0",
+    "description": "Helicopter rescue flight simulator",
+    "homepage": "https://sourceforge.net/projects/searchandrescue/",
+    "depends": [
+      "glu",
+      "libice",
+      "libsm",
+      "libx11",
+      "libxext",
+      "libxmu",
+      "libxpm",
+      "libxxf86vm",
+      "opengl",
+      "sdl",
+      "sdl-mixer",
+      "searchandrescue-data"
+    ],
+    "srcurl": "https://downloads.sourceforge.net/project/searchandrescue/Program/SearchAndRescue-1.7.0.tar.gz",
+    "maintainer": "@IntinteDAO",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/db72d1b2/tur/searchandrescue",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/db72d1b2/tur/searchandrescue/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/db72d1b2/tur/searchandrescue/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/db72d1b2/tur/searchandrescue/0001-termux-paths-and-build.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/db72d1b2/tur/searchandrescue/0001-termux-paths-and-build.patch"
+    ],
+    "auto_updated": true
   },
   {
     "name": "seledroid-app",
@@ -8641,18 +8730,18 @@
   },
   {
     "name": "sonik",
-    "version": "0.3.2",
+    "version": "0.3.3",
     "description": "Chromaprint acoustic fingerprinting and PCM signal extraction CLI and stdio worker",
     "homepage": "https://github.com/Irithell/sonik",
     "depends": [
       "chromaprint",
       "ffmpeg"
     ],
-    "srcurl": "https://github.com/Irithell/sonik/archive/refs/tags/v0.3.2.tar.gz",
+    "srcurl": "https://github.com/Irithell/sonik/archive/refs/tags/v0.3.3.tar.gz",
     "maintainer": "@Irithell",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/d93661df/tur/sonik",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/d93661df/tur/sonik/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/d93661df/tur/sonik/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/cf4e6dbd/tur/sonik",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/cf4e6dbd/tur/sonik/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/cf4e6dbd/tur/sonik/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -9756,6 +9845,43 @@
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": false
+  },
+  {
+    "name": "xonotic",
+    "version": "0.8.6",
+    "description": "A free, fast-paced first-person shooter",
+    "homepage": "https://xonotic.org/",
+    "depends": [
+      "freetype",
+      "libcurl",
+      "libgmp",
+      "libjpeg-turbo",
+      "libogg",
+      "libpng",
+      "libtheora",
+      "libvorbis",
+      "libx11",
+      "opengl",
+      "sdl2",
+      "xonotic-data",
+      "zlib"
+    ],
+    "srcurl": "https://dl.xonotic.org/xonotic-0.8.6.zip",
+    "maintainer": "@IntinteDAO",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/7ac87a0f/tur/xonotic",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/7ac87a0f/tur/xonotic/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/7ac87a0f/tur/xonotic/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/7ac87a0f/tur/xonotic/0001-android-ldflags.patch",
+      "https://github.com/termux-user-repository/tur/blob/7ac87a0f/tur/xonotic/0002-d0_blind_id-endian.patch",
+      "https://github.com/termux-user-repository/tur/blob/7ac87a0f/tur/xonotic/0003-termux-not-apk.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/7ac87a0f/tur/xonotic/0001-android-ldflags.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/7ac87a0f/tur/xonotic/0002-d0_blind_id-endian.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/7ac87a0f/tur/xonotic/0003-termux-not-apk.patch"
+    ],
+    "auto_updated": true
   },
   {
     "name": "xpenguins",
