@@ -1003,7 +1003,7 @@
   },
   {
     "name": "chromium-beta",
-    "version": "160.0.8195.7",
+    "version": "160.0.8195.19",
     "description": "Chromium web browser",
     "homepage": "https://www.chromium.org/Home",
     "depends": [
@@ -1026,28 +1026,28 @@
       "pulseaudio",
       "zlib"
     ],
-    "srcurl": "https://github.com/chromium-linux-tarballs/chromium-tarballs/releases/download/160.0.8195.7/chromium-160.0.8195.7-linux.tar.xz",
+    "srcurl": "https://github.com/chromium-linux-tarballs/chromium-tarballs/releases/download/160.0.8195.19/chromium-160.0.8195.19-linux.tar.xz",
     "maintainer": "@licy183",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/e9493d07/tur/chromium-beta",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/02cacbcb/tur/chromium-beta",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/02cacbcb/tur/chromium-beta/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/02cacbcb/tur/chromium-beta/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/0001-compiler-use-android-target.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/9000-prebuilt-option.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/9001-use-prebuilt-snapshot.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/9002-use-prebuilt-cross-tools.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/9003-v8-use-prebuilt-cross-tools.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/9004-use-prebuilt-pdfium.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9493d07/tur/chromium-beta/9999-sysroot-disable-target-check.diff"
+      "https://github.com/termux-user-repository/tur/blob/02cacbcb/tur/chromium-beta/0001-compiler-use-android-target.patch",
+      "https://github.com/termux-user-repository/tur/blob/02cacbcb/tur/chromium-beta/9000-prebuilt-option.patch",
+      "https://github.com/termux-user-repository/tur/blob/02cacbcb/tur/chromium-beta/9001-use-prebuilt-snapshot.patch",
+      "https://github.com/termux-user-repository/tur/blob/02cacbcb/tur/chromium-beta/9002-use-prebuilt-cross-tools.patch",
+      "https://github.com/termux-user-repository/tur/blob/02cacbcb/tur/chromium-beta/9003-v8-use-prebuilt-cross-tools.patch",
+      "https://github.com/termux-user-repository/tur/blob/02cacbcb/tur/chromium-beta/9004-use-prebuilt-pdfium.patch",
+      "https://github.com/termux-user-repository/tur/blob/02cacbcb/tur/chromium-beta/9999-sysroot-disable-target-check.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/0001-compiler-use-android-target.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/9000-prebuilt-option.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/9001-use-prebuilt-snapshot.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/9002-use-prebuilt-cross-tools.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/9003-v8-use-prebuilt-cross-tools.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/9004-use-prebuilt-pdfium.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9493d07/tur/chromium-beta/9999-sysroot-disable-target-check.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/02cacbcb/tur/chromium-beta/0001-compiler-use-android-target.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/02cacbcb/tur/chromium-beta/9000-prebuilt-option.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/02cacbcb/tur/chromium-beta/9001-use-prebuilt-snapshot.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/02cacbcb/tur/chromium-beta/9002-use-prebuilt-cross-tools.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/02cacbcb/tur/chromium-beta/9003-v8-use-prebuilt-cross-tools.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/02cacbcb/tur/chromium-beta/9004-use-prebuilt-pdfium.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/02cacbcb/tur/chromium-beta/9999-sysroot-disable-target-check.diff"
     ],
     "auto_updated": true
   },
@@ -2932,6 +2932,21 @@
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
+  },
+  {
+    "name": "fonts-aenigma",
+    "version": "0.0.20080511",
+    "description": "465 free display TrueType fonts by Brian Kent (Aenigma Fonts)",
+    "homepage": "http://www.aenigmafonts.com/",
+    "depends": [],
+    "srcurl": "https://deb.debian.org/debian/pool/main/f/fonts-aenigma/fonts-aenigma_0.0.20080511+dfsg.orig.tar.gz",
+    "maintainer": "@IntinteDAO",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/80a40368/tur/fonts-aenigma",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/80a40368/tur/fonts-aenigma/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/80a40368/tur/fonts-aenigma/build.sh",
+    "package_patch_urls": [],
+    "package_patch_raw_urls": [],
+    "auto_updated": false
   },
   {
     "name": "freeciv",
@@ -5365,15 +5380,15 @@
   },
   {
     "name": "mp3rgain",
-    "version": "3.19.0",
+    "version": "3.20.0",
     "description": "Lossless MP3 and AAC volume normalizer using ReplayGain, compatible with mp3gain",
     "homepage": "https://github.com/M-Igashi/mp3rgain",
     "depends": [],
-    "srcurl": "https://github.com/M-Igashi/mp3rgain/archive/refs/tags/v3.19.0.tar.gz",
+    "srcurl": "https://github.com/M-Igashi/mp3rgain/archive/refs/tags/v3.20.0.tar.gz",
     "maintainer": "@M-Igashi",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/ae9a383d/tur/mp3rgain",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/ae9a383d/tur/mp3rgain/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/ae9a383d/tur/mp3rgain/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/1e8e4560/tur/mp3rgain",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/1e8e4560/tur/mp3rgain/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/1e8e4560/tur/mp3rgain/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -8622,6 +8637,36 @@
     "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/cc5e4675/tur/sdlpal/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
+    "auto_updated": false
+  },
+  {
+    "name": "seahorse-adventures",
+    "version": "1.4",
+    "description": "2D platform game in which Barbie the seahorse floats on bubbles to the moon",
+    "homepage": "https://github.com/dulsi/seahorse-adventures",
+    "depends": [
+      "python",
+      "python-pygame",
+      "fonts-aenigma",
+      "ttf-dejavu"
+    ],
+    "srcurl": "https://github.com/dulsi/seahorse-adventures/archive/refs/tags/Release-1.4.tar.gz",
+    "maintainer": "@IntinteDAO",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/80a40368/tur/seahorse-adventures",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/80a40368/tur/seahorse-adventures/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/80a40368/tur/seahorse-adventures/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/80a40368/tur/seahorse-adventures/disable-mouse-cursor-visibility.patch",
+      "https://github.com/termux-user-repository/tur/blob/80a40368/tur/seahorse-adventures/font-scaling.patch",
+      "https://github.com/termux-user-repository/tur/blob/80a40368/tur/seahorse-adventures/python3.patch",
+      "https://github.com/termux-user-repository/tur/blob/80a40368/tur/seahorse-adventures/start-in-windowed-mode.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/80a40368/tur/seahorse-adventures/disable-mouse-cursor-visibility.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/80a40368/tur/seahorse-adventures/font-scaling.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/80a40368/tur/seahorse-adventures/python3.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/80a40368/tur/seahorse-adventures/start-in-windowed-mode.patch"
+    ],
     "auto_updated": false
   },
   {
