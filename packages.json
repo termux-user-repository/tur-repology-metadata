@@ -9641,7 +9641,7 @@
     "auto_updated": false
   },
   {
-    "name": "tabby",
+    "name": "tabbyml",
     "version": "0.32.0",
     "description": "Self-hosted AI coding assistant",
     "homepage": "https://tabby.tabbyml.com/",
@@ -9649,18 +9649,23 @@
       "graphviz",
       "libc++",
       "libopenblas",
-      "libsqlite"
+      "libsqlite",
+      "openssl"
     ],
     "srcurl": "git+https://github.com/TabbyML/tabby",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/fe555aea/tur/tabby",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/fe555aea/tur/tabby/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/fe555aea/tur/tabby/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/1fa384bd/tur/tabbyml",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/1fa384bd/tur/tabbyml/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/1fa384bd/tur/tabbyml/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/fe555aea/tur/tabby/0001-llama-cpp-crosscompiling.patch"
+      "https://github.com/termux-user-repository/tur/blob/1fa384bd/tur/tabbyml/0001-llama-cpp-crosscompiling.patch",
+      "https://github.com/termux-user-repository/tur/blob/1fa384bd/tur/tabbyml/0002-update-openssl-to-4.patch",
+      "https://github.com/termux-user-repository/tur/blob/1fa384bd/tur/tabbyml/0003-update-metrics.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/fe555aea/tur/tabby/0001-llama-cpp-crosscompiling.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/1fa384bd/tur/tabbyml/0001-llama-cpp-crosscompiling.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/1fa384bd/tur/tabbyml/0002-update-openssl-to-4.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/1fa384bd/tur/tabbyml/0003-update-metrics.patch"
     ],
     "auto_updated": true
   },
