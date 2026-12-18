@@ -1773,15 +1773,15 @@
   },
   {
     "name": "crush",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "The glamourous AI coding agent for your favourite terminal",
     "homepage": "https://github.com/charmbracelet/crush",
     "depends": [],
-    "srcurl": "https://github.com/charmbracelet/crush/archive/refs/tags/v1.0.0.tar.gz",
+    "srcurl": "https://github.com/charmbracelet/crush/archive/refs/tags/v1.1.0.tar.gz",
     "maintainer": "@ancientcatz",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/2f9b5372/tur/crush",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/2f9b5372/tur/crush/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/2f9b5372/tur/crush/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/5841fbab/tur/crush",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/5841fbab/tur/crush/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/5841fbab/tur/crush/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -4229,7 +4229,7 @@
   },
   {
     "name": "joplin-desktop",
-    "version": "3.7.21",
+    "version": "3.7.24",
     "description": "Open source note taking and to-do application with synchronisation",
     "homepage": "https://joplinapp.org",
     "depends": [
@@ -4239,11 +4239,11 @@
       "libsecret",
       "libx11"
     ],
-    "srcurl": "https://github.com/laurent22/joplin/archive/refs/tags/v3.7.21.tar.gz",
+    "srcurl": "https://github.com/laurent22/joplin/archive/refs/tags/v3.7.24.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/afe38c9b/tur/joplin-desktop",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/afe38c9b/tur/joplin-desktop/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/afe38c9b/tur/joplin-desktop/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/240b4caf/tur/joplin-desktop",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/240b4caf/tur/joplin-desktop/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/240b4caf/tur/joplin-desktop/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -5325,31 +5325,31 @@
   },
   {
     "name": "logseq",
-    "version": "2.0.2",
+    "version": "2.0.4",
     "description": "Privacy-first platform for knowledge management and collaboration",
     "homepage": "https://logseq.com",
     "depends": [
       "electron43",
       "libx11"
     ],
-    "srcurl": "https://github.com/logseq/logseq/archive/refs/tags/2.0.2.tar.gz",
+    "srcurl": "https://github.com/logseq/logseq/archive/refs/tags/2.0.4.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/3bcf5852/tur/logseq",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/3bcf5852/tur/logseq/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/3bcf5852/tur/logseq/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/d56ef1d7/tur/logseq",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/d56ef1d7/tur/logseq/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/d56ef1d7/tur/logseq/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/3bcf5852/tur/logseq/0001-keytar-optional.patch",
-      "https://github.com/termux-user-repository/tur/blob/3bcf5852/tur/logseq/0002-skip-cli-launcher.patch",
-      "https://github.com/termux-user-repository/tur/blob/3bcf5852/tur/logseq/0003-updater-appimage-only.patch",
-      "https://github.com/termux-user-repository/tur/blob/3bcf5852/tur/logseq/0004-cli-runtime-optional.patch",
-      "https://github.com/termux-user-repository/tur/blob/3bcf5852/tur/logseq/0005-db-worker-keytar-optional.patch"
+      "https://github.com/termux-user-repository/tur/blob/d56ef1d7/tur/logseq/0001-keytar-optional.patch",
+      "https://github.com/termux-user-repository/tur/blob/d56ef1d7/tur/logseq/0002-skip-cli-launcher.patch",
+      "https://github.com/termux-user-repository/tur/blob/d56ef1d7/tur/logseq/0003-updater-appimage-only.patch",
+      "https://github.com/termux-user-repository/tur/blob/d56ef1d7/tur/logseq/0004-cli-runtime-optional.patch",
+      "https://github.com/termux-user-repository/tur/blob/d56ef1d7/tur/logseq/0005-db-worker-keytar-optional.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3bcf5852/tur/logseq/0001-keytar-optional.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3bcf5852/tur/logseq/0002-skip-cli-launcher.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3bcf5852/tur/logseq/0003-updater-appimage-only.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3bcf5852/tur/logseq/0004-cli-runtime-optional.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3bcf5852/tur/logseq/0005-db-worker-keytar-optional.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d56ef1d7/tur/logseq/0001-keytar-optional.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d56ef1d7/tur/logseq/0002-skip-cli-launcher.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d56ef1d7/tur/logseq/0003-updater-appimage-only.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d56ef1d7/tur/logseq/0004-cli-runtime-optional.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d56ef1d7/tur/logseq/0005-db-worker-keytar-optional.patch"
     ],
     "auto_updated": true
   },
