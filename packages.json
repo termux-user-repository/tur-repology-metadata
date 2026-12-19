@@ -3647,7 +3647,7 @@
   },
   {
     "name": "github-desktop",
-    "version": "4.0.0.0",
+    "version": "4.0.2.0",
     "description": "GitHub Desktop (Desktop Plus fork), a GUI for Git and GitHub",
     "homepage": "https://desktop-plus.org",
     "depends": [
@@ -3660,16 +3660,16 @@
     ],
     "srcurl": "git+https://github.com/desktop-plus/desktop-plus",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/474fede8/tur/github-desktop",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/474fede8/tur/github-desktop/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/474fede8/tur/github-desktop/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/9d161fee/tur/github-desktop",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/9d161fee/tur/github-desktop/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/9d161fee/tur/github-desktop/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/474fede8/tur/github-desktop/0001-skip-embedded-git-and-copilot.patch",
-      "https://github.com/termux-user-repository/tur/blob/474fede8/tur/github-desktop/0002-respect-local-git-directory.patch"
+      "https://github.com/termux-user-repository/tur/blob/9d161fee/tur/github-desktop/0001-skip-embedded-git-and-copilot.patch",
+      "https://github.com/termux-user-repository/tur/blob/9d161fee/tur/github-desktop/0002-respect-local-git-directory.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/474fede8/tur/github-desktop/0001-skip-embedded-git-and-copilot.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/474fede8/tur/github-desktop/0002-respect-local-git-directory.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9d161fee/tur/github-desktop/0001-skip-embedded-git-and-copilot.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9d161fee/tur/github-desktop/0002-respect-local-git-directory.patch"
     ],
     "auto_updated": true
   },
@@ -8954,7 +8954,7 @@
   },
   {
     "name": "rscode",
-    "version": "1.151.0.3",
+    "version": "1.151.0.4",
     "description": "VS Code rebuilt as a native app in Rust",
     "homepage": "https://github.com/rokartur/rscode",
     "depends": [
@@ -8981,40 +8981,40 @@
       "webkit2gtk-4.1",
       "zlib"
     ],
-    "srcurl": "https://github.com/rokartur/rscode/archive/refs/tags/v1.151.0.3.tar.gz",
+    "srcurl": "https://github.com/rokartur/rscode/archive/refs/tags/v1.151.0.4.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/73bf9f70/tur/rscode",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/73bf9f70/tur/rscode/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/73bf9f70/tur/rscode/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c414fa51/tur/rscode",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/73bf9f70/tur/rscode/0001-use-termux-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/73bf9f70/tur/rscode/0002-exthost-treat-android-as-linux.patch",
-      "https://github.com/termux-user-repository/tur/blob/73bf9f70/tur/rscode/0003-package-for-termux.patch",
-      "https://github.com/termux-user-repository/tur/blob/73bf9f70/tur/rscode/0004-load-average-without-getloadavg.patch",
-      "https://github.com/termux-user-repository/tur/blob/73bf9f70/tur/rscode/fontdb-0.23.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/73bf9f70/tur/rscode/fontdb.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/73bf9f70/tur/rscode/libghostty-vt-sys.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/73bf9f70/tur/rscode/trash.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/73bf9f70/tur/rscode/wasmtime-internal-jit-icache-coherence.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/73bf9f70/tur/rscode/wayland-cursor.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/73bf9f70/tur/rscode/wgpu-hal.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/73bf9f70/tur/rscode/workspace-patch-crates.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/73bf9f70/tur/rscode/x11rb-protocol.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/0001-use-termux-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/0002-exthost-treat-android-as-linux.patch",
+      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/0003-package-for-termux.patch",
+      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/0004-load-average-without-getloadavg.patch",
+      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/fontdb-0.23.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/fontdb.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/libghostty-vt-sys.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/trash.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/wasmtime-internal-jit-icache-coherence.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/wgpu-hal.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/workspace-patch-crates.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/x11rb-protocol.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73bf9f70/tur/rscode/0001-use-termux-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73bf9f70/tur/rscode/0002-exthost-treat-android-as-linux.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73bf9f70/tur/rscode/0003-package-for-termux.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73bf9f70/tur/rscode/0004-load-average-without-getloadavg.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73bf9f70/tur/rscode/fontdb-0.23.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73bf9f70/tur/rscode/fontdb.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73bf9f70/tur/rscode/libghostty-vt-sys.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73bf9f70/tur/rscode/trash.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73bf9f70/tur/rscode/wasmtime-internal-jit-icache-coherence.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73bf9f70/tur/rscode/wayland-cursor.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73bf9f70/tur/rscode/wgpu-hal.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73bf9f70/tur/rscode/workspace-patch-crates.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73bf9f70/tur/rscode/x11rb-protocol.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/0001-use-termux-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/0002-exthost-treat-android-as-linux.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/0003-package-for-termux.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/0004-load-average-without-getloadavg.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/fontdb-0.23.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/fontdb.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/libghostty-vt-sys.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/trash.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/wasmtime-internal-jit-icache-coherence.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/wgpu-hal.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/workspace-patch-crates.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/x11rb-protocol.vendor.diff"
     ],
     "auto_updated": true
   },
