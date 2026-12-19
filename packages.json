@@ -231,6 +231,59 @@
     "auto_updated": true
   },
   {
+    "name": "altair-graphql-client",
+    "version": "8.5.15",
+    "description": "Feature-rich GraphQL client for all platforms",
+    "homepage": "https://altairgraphql.dev",
+    "depends": [
+      "electron43",
+      "libx11",
+      "xdg-utils"
+    ],
+    "srcurl": "https://github.com/altair-graphql/altair/archive/refs/tags/v8.5.15.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/7dc502c4/tur/altair-graphql-client",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/7dc502c4/tur/altair-graphql-client/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/7dc502c4/tur/altair-graphql-client/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/7dc502c4/tur/altair-graphql-client/0001-skip-sentry-cli-steps.patch",
+      "https://github.com/termux-user-repository/tur/blob/7dc502c4/tur/altair-graphql-client/0002-disable-sentry.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/7dc502c4/tur/altair-graphql-client/0001-skip-sentry-cli-steps.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/7dc502c4/tur/altair-graphql-client/0002-disable-sentry.patch"
+    ],
+    "auto_updated": true
+  },
+  {
+    "name": "another-redis-desktop-manager",
+    "version": "1.7.6",
+    "description": "Faster, better and more stable Redis desktop manager",
+    "homepage": "https://github.com/qishibo/AnotherRedisDesktopManager",
+    "depends": [
+      "electron43",
+      "fontconfig",
+      "libx11",
+      "xdg-utils"
+    ],
+    "srcurl": "https://github.com/qishibo/AnotherRedisDesktopManager/archive/refs/tags/v1.7.6.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c84655d5/tur/another-redis-desktop-manager",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c84655d5/tur/another-redis-desktop-manager/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c84655d5/tur/another-redis-desktop-manager/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/c84655d5/tur/another-redis-desktop-manager/0001-use-electron-remote.patch",
+      "https://github.com/termux-user-repository/tur/blob/c84655d5/tur/another-redis-desktop-manager/0002-disable-auto-update.patch",
+      "https://github.com/termux-user-repository/tur/blob/c84655d5/tur/another-redis-desktop-manager/0003-externalize-ssh2-native-addons.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c84655d5/tur/another-redis-desktop-manager/0001-use-electron-remote.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c84655d5/tur/another-redis-desktop-manager/0002-disable-auto-update.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c84655d5/tur/another-redis-desktop-manager/0003-externalize-ssh2-native-addons.patch"
+    ],
+    "auto_updated": true
+  },
+  {
     "name": "ansiweather",
     "version": "1.19.0",
     "description": "Weather in terminal, with ANSI colors and Unicode symbols",
@@ -730,7 +783,7 @@
   },
   {
     "name": "bazel9",
-    "version": "9.3.3",
+    "version": "9.4.0",
     "description": "Correct, reproducible, and fast builds for everyone (Version 9)",
     "homepage": "https://bazel.build/",
     "depends": [
@@ -741,48 +794,46 @@
       "unzip",
       "zip"
     ],
-    "srcurl": "https://releases.bazel.build/9.3.3/release/bazel-9.3.3-dist.zip",
+    "srcurl": "https://releases.bazel.build/9.4.0/release/bazel-9.4.0-dist.zip",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/e9d1d9c6/tur/bazel9",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/9052cad9/tur/bazel9",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/0001-strerror_r.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/0002-impl-wait3.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/0003-disable-sandbox.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/0004-spawn.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/0005-bazelrc-path.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/0006-force-use-external-patch_tools.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/0007-import-termux-patches.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/0009-compile-cpu_profiler-with-fPIC.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/0010-disable-network-usage-monitor.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/0011-fix-patches-import.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/0101-import-termux-cross-deps.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/dep-patches/absl.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/dep-patches/cares-config.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/dep-patches/cares.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/dep-patches/grpc.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/dep-patches/protobuf.patch",
-      "https://github.com/termux-user-repository/tur/blob/e9d1d9c6/tur/bazel9/dep-patches/rules_cc.patch"
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/0001-strerror_r.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/0002-impl-wait3.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/0003-disable-sandbox.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/0004-spawn.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/0005-bazelrc-path.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/0006-force-use-external-patch_tools.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/0007-import-termux-patches.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/0009-compile-cpu_profiler-with-fPIC.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/0010-disable-network-usage-monitor.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/0101-import-termux-cross-deps.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/dep-patches/absl.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/dep-patches/cares-config.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/dep-patches/cares.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/dep-patches/grpc.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/dep-patches/protobuf.patch",
+      "https://github.com/termux-user-repository/tur/blob/9052cad9/tur/bazel9/dep-patches/rules_cc.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/0001-strerror_r.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/0002-impl-wait3.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/0003-disable-sandbox.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/0004-spawn.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/0005-bazelrc-path.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/0006-force-use-external-patch_tools.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/0007-import-termux-patches.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/0009-compile-cpu_profiler-with-fPIC.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/0010-disable-network-usage-monitor.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/0011-fix-patches-import.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/0101-import-termux-cross-deps.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/dep-patches/absl.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/dep-patches/cares-config.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/dep-patches/cares.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/dep-patches/grpc.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/dep-patches/protobuf.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e9d1d9c6/tur/bazel9/dep-patches/rules_cc.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/0001-strerror_r.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/0002-impl-wait3.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/0003-disable-sandbox.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/0004-spawn.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/0005-bazelrc-path.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/0006-force-use-external-patch_tools.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/0007-import-termux-patches.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/0009-compile-cpu_profiler-with-fPIC.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/0010-disable-network-usage-monitor.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/0101-import-termux-cross-deps.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/dep-patches/absl.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/dep-patches/cares-config.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/dep-patches/cares.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/dep-patches/grpc.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/dep-patches/protobuf.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9052cad9/tur/bazel9/dep-patches/rules_cc.patch"
     ],
     "auto_updated": true
   },
@@ -1662,7 +1713,7 @@
   },
   {
     "name": "code-server",
-    "version": "4.150.0",
+    "version": "4.151.0",
     "description": "Run VS Code on any machine anywhere and access it in the browser",
     "homepage": "https://github.com/coder/code-server",
     "depends": [
@@ -1674,16 +1725,16 @@
     ],
     "srcurl": "git+https://github.com/coder/code-server",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/7aa158cd/tur/code-server",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/7aa158cd/tur/code-server/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/7aa158cd/tur/code-server/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/1993027b/tur/code-server",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/1993027b/tur/code-server/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/1993027b/tur/code-server/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/7aa158cd/tur/code-server/0001-vscode-fix-pathes.patch.beforehostbuild",
-      "https://github.com/termux-user-repository/tur/blob/7aa158cd/tur/code-server/0002-fix-throttler-reentrancy.patch.beforehostbuild"
+      "https://github.com/termux-user-repository/tur/blob/1993027b/tur/code-server/0001-vscode-fix-pathes.patch.beforehostbuild",
+      "https://github.com/termux-user-repository/tur/blob/1993027b/tur/code-server/0002-fix-throttler-reentrancy.patch.beforehostbuild"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/7aa158cd/tur/code-server/0001-vscode-fix-pathes.patch.beforehostbuild",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/7aa158cd/tur/code-server/0002-fix-throttler-reentrancy.patch.beforehostbuild"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/1993027b/tur/code-server/0001-vscode-fix-pathes.patch.beforehostbuild",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/1993027b/tur/code-server/0002-fix-throttler-reentrancy.patch.beforehostbuild"
     ],
     "auto_updated": true
   },
@@ -1846,6 +1897,30 @@
       "https://raw.githubusercontent.com/termux-user-repository/tur/baab0b06/tur/davegnukem/0005-allow-space-in-find.patch"
     ],
     "auto_updated": false
+  },
+  {
+    "name": "dbgate",
+    "version": "7.4.0",
+    "description": "Cross-platform database manager for SQL and NoSQL databases",
+    "homepage": "https://www.dbgate.io",
+    "depends": [
+      "electron43",
+      "libx11"
+    ],
+    "srcurl": "https://github.com/dbgate/dbgate/archive/refs/tags/v7.4.0.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c262d1b2/tur/dbgate",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c262d1b2/tur/dbgate/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c262d1b2/tur/dbgate/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/c262d1b2/tur/dbgate/0001-skip-updater-check.patch",
+      "https://github.com/termux-user-repository/tur/blob/c262d1b2/tur/dbgate/0002-ignore-termux-file-env-vars.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c262d1b2/tur/dbgate/0001-skip-updater-check.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c262d1b2/tur/dbgate/0002-ignore-termux-file-env-vars.patch"
+    ],
+    "auto_updated": true
   },
   {
     "name": "dcfldd",
@@ -3630,17 +3705,17 @@
   },
   {
     "name": "gh-dash",
-    "version": "4.27.0",
+    "version": "4.28.0",
     "description": "A rich terminal UI for GitHub that doesn't break your flow",
     "homepage": "https://github.com/dlvhdr/gh-dash",
     "depends": [
       "gh"
     ],
-    "srcurl": "https://github.com/dlvhdr/gh-dash/archive/refs/tags/v4.27.0.tar.gz",
+    "srcurl": "https://github.com/dlvhdr/gh-dash/archive/refs/tags/v4.28.0.tar.gz",
     "maintainer": "@everywhereless",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/27a154ca/tur/gh-dash",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/27a154ca/tur/gh-dash/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/27a154ca/tur/gh-dash/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/46a617ae/tur/gh-dash",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/46a617ae/tur/gh-dash/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/46a617ae/tur/gh-dash/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -9595,6 +9670,44 @@
     "auto_updated": true
   },
   {
+    "name": "streamtube",
+    "version": "1.0.7",
+    "description": "A native YouTube client with SponsorBlock, DeArrow and Return YouTube Dislike",
+    "homepage": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+    "depends": [
+      "fontconfig",
+      "freetype",
+      "libwayland",
+      "libx11",
+      "libxcb",
+      "libxkbcommon",
+      "mpv",
+      "vulkan-loader-generic"
+    ],
+    "srcurl": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/archive/refs/tags/v1.0.7.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/f550d2b0/tur/streamtube",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/f550d2b0/tur/streamtube/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/f550d2b0/tur/streamtube/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/f550d2b0/tur/streamtube/0001-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/f550d2b0/tur/streamtube/0002-fix-x11-window-id-32bit.patch",
+      "https://github.com/termux-user-repository/tur/blob/f550d2b0/tur/streamtube/fontdb.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/f550d2b0/tur/streamtube/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/f550d2b0/tur/streamtube/wgpu-hal.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/f550d2b0/tur/streamtube/x11rb-protocol.vendor.diff"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f550d2b0/tur/streamtube/0001-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f550d2b0/tur/streamtube/0002-fix-x11-window-id-32bit.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f550d2b0/tur/streamtube/fontdb.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f550d2b0/tur/streamtube/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f550d2b0/tur/streamtube/wgpu-hal.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f550d2b0/tur/streamtube/x11rb-protocol.vendor.diff"
+    ],
+    "auto_updated": true
+  },
+  {
     "name": "sttr",
     "version": "0.2.30",
     "description": "Cli app to perform various operations on string",
@@ -10448,7 +10561,7 @@
   },
   {
     "name": "wine-devel",
-    "version": "12.0~rc2",
+    "version": "12.0~rc3",
     "description": "A compatibility layer for running Windows programs",
     "homepage": "https://www.winehq.org/",
     "depends": [
@@ -10470,24 +10583,24 @@
       "vulkan-loader",
       "xorg-xrandr"
     ],
-    "srcurl": "https://dl.winehq.org/wine/source/12.0/wine-12.0-rc2.tar.xz",
+    "srcurl": "https://dl.winehq.org/wine/source/12.0/wine-12.0-rc3.tar.xz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/0972f408/tur/wine-devel",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/0972f408/tur/wine-devel/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/0972f408/tur/wine-devel/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/aeb8a528/tur/wine-devel",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/aeb8a528/tur/wine-devel/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/aeb8a528/tur/wine-devel/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/0972f408/tur/wine-devel/0001-fix-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/0972f408/tur/wine-devel/0002-no-pthread_mutexattr_setprotocol.patch",
-      "https://github.com/termux-user-repository/tur/blob/0972f408/tur/wine-devel/0003-fix-socket-ipx.patch",
-      "https://github.com/termux-user-repository/tur/blob/0972f408/tur/wine-devel/9998-fix-winegcc-build-target.patch.beforehostbuild",
-      "https://github.com/termux-user-repository/tur/blob/0972f408/tur/wine-devel/9999-fix-winebuild-as-type.patch.beforehostbuild"
+      "https://github.com/termux-user-repository/tur/blob/aeb8a528/tur/wine-devel/0001-fix-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/aeb8a528/tur/wine-devel/0002-no-pthread_mutexattr_setprotocol.patch",
+      "https://github.com/termux-user-repository/tur/blob/aeb8a528/tur/wine-devel/0003-fix-socket-ipx.patch",
+      "https://github.com/termux-user-repository/tur/blob/aeb8a528/tur/wine-devel/9998-fix-winegcc-build-target.patch.beforehostbuild",
+      "https://github.com/termux-user-repository/tur/blob/aeb8a528/tur/wine-devel/9999-fix-winebuild-as-type.patch.beforehostbuild"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/0972f408/tur/wine-devel/0001-fix-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/0972f408/tur/wine-devel/0002-no-pthread_mutexattr_setprotocol.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/0972f408/tur/wine-devel/0003-fix-socket-ipx.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/0972f408/tur/wine-devel/9998-fix-winegcc-build-target.patch.beforehostbuild",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/0972f408/tur/wine-devel/9999-fix-winebuild-as-type.patch.beforehostbuild"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aeb8a528/tur/wine-devel/0001-fix-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aeb8a528/tur/wine-devel/0002-no-pthread_mutexattr_setprotocol.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aeb8a528/tur/wine-devel/0003-fix-socket-ipx.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aeb8a528/tur/wine-devel/9998-fix-winegcc-build-target.patch.beforehostbuild",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/aeb8a528/tur/wine-devel/9999-fix-winebuild-as-type.patch.beforehostbuild"
     ],
     "auto_updated": true
   },
@@ -10542,7 +10655,7 @@
   },
   {
     "name": "wine-staging",
-    "version": "12.0~rc2",
+    "version": "12.0~rc3",
     "description": "A compatibility layer for running Windows programs",
     "homepage": "https://www.winehq.org/",
     "depends": [
@@ -10564,24 +10677,24 @@
       "vulkan-loader",
       "xorg-xrandr"
     ],
-    "srcurl": "https://dl.winehq.org/wine/source/12.0/wine-12.0-rc2.tar.xz",
+    "srcurl": "https://dl.winehq.org/wine/source/12.0/wine-12.0-rc3.tar.xz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/6256bea4/tur/wine-staging",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/6256bea4/tur/wine-staging/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/6256bea4/tur/wine-staging/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/15d88317/tur/wine-staging",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/15d88317/tur/wine-staging/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/15d88317/tur/wine-staging/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/6256bea4/tur/wine-staging/0001-fix-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/6256bea4/tur/wine-staging/0002-no-pthread_mutexattr_setprotocol.patch",
-      "https://github.com/termux-user-repository/tur/blob/6256bea4/tur/wine-staging/0003-fix-socket-ipx.patch",
-      "https://github.com/termux-user-repository/tur/blob/6256bea4/tur/wine-staging/9998-fix-winegcc-build-target.patch.beforehostbuild",
-      "https://github.com/termux-user-repository/tur/blob/6256bea4/tur/wine-staging/9999-fix-winebuild-as-type.patch.beforehostbuild"
+      "https://github.com/termux-user-repository/tur/blob/15d88317/tur/wine-staging/0001-fix-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/15d88317/tur/wine-staging/0002-no-pthread_mutexattr_setprotocol.patch",
+      "https://github.com/termux-user-repository/tur/blob/15d88317/tur/wine-staging/0003-fix-socket-ipx.patch",
+      "https://github.com/termux-user-repository/tur/blob/15d88317/tur/wine-staging/9998-fix-winegcc-build-target.patch.beforehostbuild",
+      "https://github.com/termux-user-repository/tur/blob/15d88317/tur/wine-staging/9999-fix-winebuild-as-type.patch.beforehostbuild"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/6256bea4/tur/wine-staging/0001-fix-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/6256bea4/tur/wine-staging/0002-no-pthread_mutexattr_setprotocol.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/6256bea4/tur/wine-staging/0003-fix-socket-ipx.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/6256bea4/tur/wine-staging/9998-fix-winegcc-build-target.patch.beforehostbuild",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/6256bea4/tur/wine-staging/9999-fix-winebuild-as-type.patch.beforehostbuild"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/15d88317/tur/wine-staging/0001-fix-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/15d88317/tur/wine-staging/0002-no-pthread_mutexattr_setprotocol.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/15d88317/tur/wine-staging/0003-fix-socket-ipx.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/15d88317/tur/wine-staging/9998-fix-winegcc-build-target.patch.beforehostbuild",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/15d88317/tur/wine-staging/9999-fix-winebuild-as-type.patch.beforehostbuild"
     ],
     "auto_updated": true
   },
