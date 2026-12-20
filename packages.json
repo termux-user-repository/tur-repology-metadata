@@ -6084,6 +6084,31 @@
     "auto_updated": true
   },
   {
+    "name": "netron",
+    "version": "9.4.1",
+    "description": "Visualizer for neural network, deep learning and machine learning models",
+    "homepage": "https://netron.app",
+    "depends": [
+      "electron43",
+      "libx11",
+      "xdg-utils"
+    ],
+    "srcurl": "https://github.com/lutzroeder/netron/archive/refs/tags/v9.4.1.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/64dec458/tur/netron",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/64dec458/tur/netron/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/64dec458/tur/netron/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/64dec458/tur/netron/0001-disable-update-check.patch",
+      "https://github.com/termux-user-repository/tur/blob/64dec458/tur/netron/0002-drop-publish-config.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/64dec458/tur/netron/0001-disable-update-check.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/64dec458/tur/netron/0002-drop-publish-config.patch"
+    ],
+    "auto_updated": true
+  },
+  {
     "name": "neverball",
     "version": "1.6.0",
     "description": "A 3D arcade game with a ball",
@@ -7379,6 +7404,35 @@
       "https://raw.githubusercontent.com/termux-user-repository/tur/37cb3ecb/tur/pdfcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
       "https://raw.githubusercontent.com/termux-user-repository/tur/37cb3ecb/tur/pdfcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
       "https://raw.githubusercontent.com/termux-user-repository/tur/37cb3ecb/tur/pdfcraft/wayland-cursor-no-shm.diff"
+    ],
+    "auto_updated": true
+  },
+  {
+    "name": "pencil",
+    "version": "4.1.0",
+    "description": "Open-source GUI prototyping and wireframing tool",
+    "homepage": "https://pencil.evolus.vn/",
+    "depends": [
+      "electron43",
+      "libx11",
+      "xdg-utils"
+    ],
+    "srcurl": "https://github.com/evolus/pencil/archive/refs/tags/4.1.0.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/e1c926ce/tur/pencil",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/e1c926ce/tur/pencil/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/e1c926ce/tur/pencil/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/e1c926ce/tur/pencil/0001-replace-removed-new-window-event.patch",
+      "https://github.com/termux-user-repository/tur/blob/e1c926ce/tur/pencil/0002-use-webutils-for-dropped-file-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/e1c926ce/tur/pencil/0003-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/e1c926ce/tur/pencil/0004-disable-update-notifier.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e1c926ce/tur/pencil/0001-replace-removed-new-window-event.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e1c926ce/tur/pencil/0002-use-webutils-for-dropped-file-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e1c926ce/tur/pencil/0003-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e1c926ce/tur/pencil/0004-disable-update-notifier.patch"
     ],
     "auto_updated": true
   },
@@ -12143,6 +12197,38 @@
     "package_sources_url": "https://github.com/termux-user-repository/tur/tree/276c6815/tur-on-device/rakudo",
     "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/276c6815/tur-on-device/rakudo/build.sh",
     "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/276c6815/tur-on-device/rakudo/build.sh",
+    "package_patch_urls": [],
+    "package_patch_raw_urls": [],
+    "auto_updated": false
+  },
+  {
+    "name": "retroarch",
+    "version": "1.19.1",
+    "description": "Frontend for emulators, game engines and media players",
+    "homepage": "https://www.retroarch.com/",
+    "depends": [
+      "libandroid-shmem",
+      "fontconfig",
+      "libzip",
+      "libx11",
+      "libxrandr",
+      "libxext",
+      "freetype",
+      "pulseaudio",
+      "sdl2",
+      "sdl2-ttf",
+      "libglvnd",
+      "ffmpeg",
+      "libsixel",
+      "zlib",
+      "libxcb",
+      "vulkan-loader"
+    ],
+    "srcurl": "https://github.com/libretro/RetroArch/archive/v1.19.1.tar.gz",
+    "maintainer": "@termux-user-repository",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/159e9880/tur-on-device/retroarch",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/159e9880/tur-on-device/retroarch/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/159e9880/tur-on-device/retroarch/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": false
