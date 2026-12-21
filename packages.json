@@ -3625,7 +3625,7 @@
   },
   {
     "name": "gdevelop",
-    "version": "5.6.289",
+    "version": "5.7.290",
     "description": "Open-source, cross-platform game engine designed for everyone",
     "homepage": "https://gdevelop.io",
     "depends": [
@@ -3633,18 +3633,18 @@
       "libx11",
       "xdg-utils"
     ],
-    "srcurl": "https://github.com/4ian/GDevelop/archive/refs/tags/v5.6.289.tar.gz",
+    "srcurl": "https://github.com/4ian/GDevelop/archive/refs/tags/v5.7.290.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/474fede8/tur/gdevelop",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/474fede8/tur/gdevelop/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/474fede8/tur/gdevelop/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/0fcbf24e/tur/gdevelop",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/0fcbf24e/tur/gdevelop/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/0fcbf24e/tur/gdevelop/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/474fede8/tur/gdevelop/0001-argv-offset-default-app.patch",
-      "https://github.com/termux-user-repository/tur/blob/474fede8/tur/gdevelop/0002-disable-auto-update.patch"
+      "https://github.com/termux-user-repository/tur/blob/0fcbf24e/tur/gdevelop/0001-argv-offset-default-app.patch",
+      "https://github.com/termux-user-repository/tur/blob/0fcbf24e/tur/gdevelop/0002-disable-auto-update.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/474fede8/tur/gdevelop/0001-argv-offset-default-app.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/474fede8/tur/gdevelop/0002-disable-auto-update.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/0fcbf24e/tur/gdevelop/0001-argv-offset-default-app.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/0fcbf24e/tur/gdevelop/0002-disable-auto-update.patch"
     ],
     "auto_updated": true
   },
@@ -9485,7 +9485,7 @@
   },
   {
     "name": "serein",
-    "version": "1.0.0~nightly.20261219.137",
+    "version": "1.0.0-nightly.20261219.137",
     "description": "Lightweight native Discord client written in Rust",
     "homepage": "https://github.com/ViceVerse-cz/Serein",
     "depends": [
@@ -9512,22 +9512,22 @@
     ],
     "srcurl": "https://github.com/ViceVerse-cz/Serein/archive/refs/tags/v1.0.0-nightly.20261219.137.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/28b07941/tur/serein",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/28b07941/tur/serein/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/28b07941/tur/serein/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/ffcf77c4/tur/serein",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/ffcf77c4/tur/serein/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/ffcf77c4/tur/serein/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/28b07941/tur/serein/0001-fix-hardcoded-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/28b07941/tur/serein/0002-package-manager-update-hint.patch",
-      "https://github.com/termux-user-repository/tur/blob/28b07941/tur/serein/0003-renameat2-syscall.patch",
-      "https://github.com/termux-user-repository/tur/blob/28b07941/tur/serein/wayland-cursor.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/28b07941/tur/serein/x11rb-protocol.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/ffcf77c4/tur/serein/0001-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/ffcf77c4/tur/serein/0002-package-manager-update-hint.patch",
+      "https://github.com/termux-user-repository/tur/blob/ffcf77c4/tur/serein/0003-renameat2-syscall.patch",
+      "https://github.com/termux-user-repository/tur/blob/ffcf77c4/tur/serein/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/ffcf77c4/tur/serein/x11rb-protocol.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/28b07941/tur/serein/0001-fix-hardcoded-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/28b07941/tur/serein/0002-package-manager-update-hint.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/28b07941/tur/serein/0003-renameat2-syscall.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/28b07941/tur/serein/wayland-cursor.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/28b07941/tur/serein/x11rb-protocol.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ffcf77c4/tur/serein/0001-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ffcf77c4/tur/serein/0002-package-manager-update-hint.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ffcf77c4/tur/serein/0003-renameat2-syscall.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ffcf77c4/tur/serein/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ffcf77c4/tur/serein/x11rb-protocol.vendor.diff"
     ],
     "auto_updated": true
   },
