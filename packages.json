@@ -493,22 +493,22 @@
   },
   {
     "name": "autobrr",
-    "version": "1.93.0",
+    "version": "1.94.0",
     "description": "The modern download automation tool for torrents and usenet",
     "homepage": "https://autobrr.com",
     "depends": [],
-    "srcurl": "https://github.com/autobrr/autobrr/archive/refs/tags/v1.93.0.tar.gz",
+    "srcurl": "https://github.com/autobrr/autobrr/archive/refs/tags/v1.94.0.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/053bc2a6/tur/autobrr",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/053bc2a6/tur/autobrr/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/053bc2a6/tur/autobrr/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c48bc170/tur/autobrr",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/autobrr/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/autobrr/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/053bc2a6/tur/autobrr/0001-feat-irc-add-self-healing-half-open-circuit-breaker-.patch",
-      "https://github.com/termux-user-repository/tur/blob/053bc2a6/tur/autobrr/0002-feat-irc-add-system-resume-detection-and-post-thaw-g.patch"
+      "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/autobrr/0001-feat-irc-add-self-healing-half-open-circuit-breaker-.patch",
+      "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/autobrr/0002-feat-irc-add-system-resume-detection-and-post-thaw-g.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/053bc2a6/tur/autobrr/0001-feat-irc-add-self-healing-half-open-circuit-breaker-.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/053bc2a6/tur/autobrr/0002-feat-irc-add-system-resume-detection-and-post-thaw-g.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/autobrr/0001-feat-irc-add-self-healing-half-open-circuit-breaker-.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/autobrr/0002-feat-irc-add-system-resume-detection-and-post-thaw-g.patch"
     ],
     "auto_updated": true
   },
@@ -837,23 +837,23 @@
   },
   {
     "name": "beekeeper-studio",
-    "version": "6.3.5",
+    "version": "6.3.6",
     "description": "Modern and easy to use SQL client and database manager",
     "homepage": "https://www.beekeeperstudio.io",
     "depends": [
       "electron43",
       "libx11"
     ],
-    "srcurl": "https://github.com/beekeeper-studio/beekeeper-studio/archive/refs/tags/v6.3.5.tar.gz",
+    "srcurl": "https://github.com/beekeeper-studio/beekeeper-studio/archive/refs/tags/v6.3.6.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/474fede8/tur/beekeeper-studio",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/474fede8/tur/beekeeper-studio/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/474fede8/tur/beekeeper-studio/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c48bc170/tur/beekeeper-studio",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/beekeeper-studio/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/beekeeper-studio/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/474fede8/tur/beekeeper-studio/0001-electron-asar-launch.patch"
+      "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/beekeeper-studio/0001-electron-asar-launch.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/474fede8/tur/beekeeper-studio/0001-electron-asar-launch.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/beekeeper-studio/0001-electron-asar-launch.patch"
     ],
     "auto_updated": true
   },
@@ -1670,7 +1670,7 @@
   },
   {
     "name": "cleanuparr",
-    "version": "2.11.3",
+    "version": "2.11.4",
     "description": "Queue cleaner and management companion for the *arr suite",
     "homepage": "https://cleanuparr.com",
     "depends": [
@@ -1679,16 +1679,16 @@
       "dotnet-runtime-10.0",
       "libesqlite3"
     ],
-    "srcurl": "https://github.com/Cleanuparr/Cleanuparr/archive/refs/tags/v2.11.3.tar.gz",
+    "srcurl": "https://github.com/Cleanuparr/Cleanuparr/archive/refs/tags/v2.11.4.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/d86029b7/tur/cleanuparr",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/d86029b7/tur/cleanuparr/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/d86029b7/tur/cleanuparr/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c48bc170/tur/cleanuparr",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/cleanuparr/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/cleanuparr/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/d86029b7/tur/cleanuparr/0001-disable-ready-to-run.patch"
+      "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/cleanuparr/0001-disable-ready-to-run.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d86029b7/tur/cleanuparr/0001-disable-ready-to-run.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/cleanuparr/0001-disable-ready-to-run.patch"
     ],
     "auto_updated": true
   },
@@ -1811,9 +1811,9 @@
     "depends": [],
     "srcurl": "https://github.com/charmbracelet/crush/archive/refs/tags/v1.1.0.tar.gz",
     "maintainer": "@ancientcatz",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/5841fbab/tur/crush",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/5841fbab/tur/crush/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/5841fbab/tur/crush/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c48bc170/tur/crush",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/crush/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/crush/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -1878,6 +1878,49 @@
       "https://raw.githubusercontent.com/termux-user-repository/tur/baab0b06/tur/davegnukem/0005-allow-space-in-find.patch"
     ],
     "auto_updated": false
+  },
+  {
+    "name": "dbdelve",
+    "version": "0.8.2",
+    "description": "A fast, native, multi-engine database client",
+    "homepage": "https://github.com/ShayanAbbas1/dbdelve",
+    "depends": [
+      "fontconfig",
+      "libc++",
+      "libwayland",
+      "libx11",
+      "libxcb",
+      "libxkbcommon",
+      "vulkan-loader-generic"
+    ],
+    "srcurl": "https://github.com/ShayanAbbas1/dbdelve/archive/refs/tags/v0.8.2.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/d5eea8dd/tur/dbdelve",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/0001-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/0002-disable-update-check-by-default.patch",
+      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/0003-renameat2-syscall.patch",
+      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/fontdb.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/gpui-pre-linux.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/turso_core.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/wgpu-hal.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/x11rb-protocol.vendor.diff"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/0001-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/0002-disable-update-check-by-default.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/0003-renameat2-syscall.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/fontdb.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/gpui-pre-linux.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/turso_core.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/wgpu-hal.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/x11rb-protocol.vendor.diff"
+    ],
+    "auto_updated": true
   },
   {
     "name": "dbgate",
@@ -2259,16 +2302,16 @@
     ],
     "srcurl": "https://github.com/doukutsu-rs/doukutsu-rs/archive/refs/tags/1.0.0.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/25be3481/tur/doukutsu-rs",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/25be3481/tur/doukutsu-rs/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/25be3481/tur/doukutsu-rs/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c48bc170/tur/doukutsu-rs",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/doukutsu-rs/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/doukutsu-rs/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/25be3481/tur/doukutsu-rs/enable-touchscreen-buttons.patch",
-      "https://github.com/termux-user-repository/tur/blob/25be3481/tur/doukutsu-rs/use-system-sdl2.patch"
+      "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/doukutsu-rs/enable-touchscreen-buttons.patch",
+      "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/doukutsu-rs/use-system-sdl2.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/25be3481/tur/doukutsu-rs/enable-touchscreen-buttons.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/25be3481/tur/doukutsu-rs/use-system-sdl2.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/doukutsu-rs/enable-touchscreen-buttons.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/doukutsu-rs/use-system-sdl2.patch"
     ],
     "auto_updated": true
   },
@@ -3265,9 +3308,9 @@
     "depends": [],
     "srcurl": "https://github.com/flowexec/flow/archive/v2.2.2.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/683de842/tur/flow",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/683de842/tur/flow/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/683de842/tur/flow/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c48bc170/tur/flow",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/flow/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/flow/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -3698,6 +3741,43 @@
     "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/46a617ae/tur/gh-dash/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
+    "auto_updated": true
+  },
+  {
+    "name": "gitcomet",
+    "version": "0.3.6",
+    "description": "Fast, resource-efficient Git GUI written in Rust",
+    "homepage": "https://gitcomet.dev/",
+    "depends": [
+      "fontconfig",
+      "git",
+      "libwayland",
+      "libx11",
+      "libxcb",
+      "libxkbcommon",
+      "vulkan-loader-generic"
+    ],
+    "srcurl": "https://github.com/Auto-Explore/GitComet/archive/refs/tags/v0.3.6.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/2dcd6c7a/tur/gitcomet",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/2dcd6c7a/tur/gitcomet/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/2dcd6c7a/tur/gitcomet/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/2dcd6c7a/tur/gitcomet/0001-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/2dcd6c7a/tur/gitcomet/0002-disable-coredump-lookup.patch",
+      "https://github.com/termux-user-repository/tur/blob/2dcd6c7a/tur/gitcomet/fontdb.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/2dcd6c7a/tur/gitcomet/gpui-ce-linux.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/2dcd6c7a/tur/gitcomet/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/2dcd6c7a/tur/gitcomet/x11rb-protocol.vendor.diff"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2dcd6c7a/tur/gitcomet/0001-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2dcd6c7a/tur/gitcomet/0002-disable-coredump-lookup.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2dcd6c7a/tur/gitcomet/fontdb.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2dcd6c7a/tur/gitcomet/gpui-ce-linux.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2dcd6c7a/tur/gitcomet/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2dcd6c7a/tur/gitcomet/x11rb-protocol.vendor.diff"
+    ],
     "auto_updated": true
   },
   {
@@ -5723,23 +5803,23 @@
   },
   {
     "name": "mockoon",
-    "version": "9.11.0",
+    "version": "9.12.0",
     "description": "Easiest and quickest way to run mock APIs locally",
     "homepage": "https://mockoon.com",
     "depends": [
       "electron43",
       "libx11"
     ],
-    "srcurl": "https://github.com/mockoon/mockoon/archive/refs/tags/v9.11.0.tar.gz",
+    "srcurl": "https://github.com/mockoon/mockoon/archive/refs/tags/v9.12.0.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/5b4c0b70/tur/mockoon",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/5b4c0b70/tur/mockoon/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/5b4c0b70/tur/mockoon/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/afc28a39/tur/mockoon",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/afc28a39/tur/mockoon/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/afc28a39/tur/mockoon/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/5b4c0b70/tur/mockoon/0001-disable-update-check.patch"
+      "https://github.com/termux-user-repository/tur/blob/afc28a39/tur/mockoon/0001-disable-update-check.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/5b4c0b70/tur/mockoon/0001-disable-update-check.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/afc28a39/tur/mockoon/0001-disable-update-check.patch"
     ],
     "auto_updated": true
   },
@@ -9057,7 +9137,7 @@
   },
   {
     "name": "rscode",
-    "version": "1.151.0.4",
+    "version": "1.151.0.5",
     "description": "VS Code rebuilt as a native app in Rust",
     "homepage": "https://github.com/rokartur/rscode",
     "depends": [
@@ -9084,40 +9164,40 @@
       "webkit2gtk-4.1",
       "zlib"
     ],
-    "srcurl": "https://github.com/rokartur/rscode/archive/refs/tags/v1.151.0.4.tar.gz",
+    "srcurl": "https://github.com/rokartur/rscode/archive/refs/tags/v1.151.0.5.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c414fa51/tur/rscode",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/9766cbd2/tur/rscode",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/9766cbd2/tur/rscode/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/9766cbd2/tur/rscode/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/0001-use-termux-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/0002-exthost-treat-android-as-linux.patch",
-      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/0003-package-for-termux.patch",
-      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/0004-load-average-without-getloadavg.patch",
-      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/fontdb-0.23.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/fontdb.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/libghostty-vt-sys.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/trash.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/wasmtime-internal-jit-icache-coherence.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/wayland-cursor.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/wgpu-hal.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/workspace-patch-crates.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/c414fa51/tur/rscode/x11rb-protocol.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/9766cbd2/tur/rscode/0001-use-termux-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/9766cbd2/tur/rscode/0002-exthost-treat-android-as-linux.patch",
+      "https://github.com/termux-user-repository/tur/blob/9766cbd2/tur/rscode/0003-package-for-termux.patch",
+      "https://github.com/termux-user-repository/tur/blob/9766cbd2/tur/rscode/0004-load-average-without-getloadavg.patch",
+      "https://github.com/termux-user-repository/tur/blob/9766cbd2/tur/rscode/fontdb-0.23.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/9766cbd2/tur/rscode/fontdb.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/9766cbd2/tur/rscode/libghostty-vt-sys.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/9766cbd2/tur/rscode/trash.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/9766cbd2/tur/rscode/wasmtime-internal-jit-icache-coherence.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/9766cbd2/tur/rscode/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/9766cbd2/tur/rscode/wgpu-hal.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/9766cbd2/tur/rscode/workspace-patch-crates.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/9766cbd2/tur/rscode/x11rb-protocol.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/0001-use-termux-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/0002-exthost-treat-android-as-linux.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/0003-package-for-termux.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/0004-load-average-without-getloadavg.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/fontdb-0.23.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/fontdb.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/libghostty-vt-sys.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/trash.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/wasmtime-internal-jit-icache-coherence.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/wayland-cursor.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/wgpu-hal.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/workspace-patch-crates.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c414fa51/tur/rscode/x11rb-protocol.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9766cbd2/tur/rscode/0001-use-termux-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9766cbd2/tur/rscode/0002-exthost-treat-android-as-linux.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9766cbd2/tur/rscode/0003-package-for-termux.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9766cbd2/tur/rscode/0004-load-average-without-getloadavg.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9766cbd2/tur/rscode/fontdb-0.23.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9766cbd2/tur/rscode/fontdb.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9766cbd2/tur/rscode/libghostty-vt-sys.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9766cbd2/tur/rscode/trash.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9766cbd2/tur/rscode/wasmtime-internal-jit-icache-coherence.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9766cbd2/tur/rscode/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9766cbd2/tur/rscode/wgpu-hal.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9766cbd2/tur/rscode/workspace-patch-crates.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9766cbd2/tur/rscode/x11rb-protocol.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -10081,9 +10161,9 @@
     "depends": [],
     "srcurl": "https://github.com/tailscale/tailcat/archive/refs/tags/v0.8.0.tar.gz",
     "maintainer": "@ancientcatz",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/18c6c7e3/tur/tailcat",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/18c6c7e3/tur/tailcat/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/18c6c7e3/tur/tailcat/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c48bc170/tur/tailcat",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/tailcat/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/tailcat/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -10228,9 +10308,9 @@
     "depends": [],
     "srcurl": "https://github.com/tweag/topiary/archive/refs/tags/v0.8.0.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/274f8008/tur/topiary",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/274f8008/tur/topiary/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/274f8008/tur/topiary/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c48bc170/tur/topiary",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/topiary/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/topiary/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -10379,18 +10459,18 @@
     ],
     "srcurl": "https://github.com/autobrr/upbrr/archive/refs/tags/v0.4.2.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/69dd5df2/tur/upbrr",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/69dd5df2/tur/upbrr/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/69dd5df2/tur/upbrr/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c48bc170/tur/upbrr",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/upbrr/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/upbrr/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/69dd5df2/tur/upbrr/0001-fix-no-hardlink-tag-overrides.patch",
-      "https://github.com/termux-user-repository/tur/blob/69dd5df2/tur/upbrr/0002-default-android-browse-roots.patch",
-      "https://github.com/termux-user-repository/tur/blob/69dd5df2/tur/upbrr/0003-support-nobrowser-flag.patch"
+      "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/upbrr/0001-fix-no-hardlink-tag-overrides.patch",
+      "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/upbrr/0002-default-android-browse-roots.patch",
+      "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/upbrr/0003-support-nobrowser-flag.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/69dd5df2/tur/upbrr/0001-fix-no-hardlink-tag-overrides.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/69dd5df2/tur/upbrr/0002-default-android-browse-roots.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/69dd5df2/tur/upbrr/0003-support-nobrowser-flag.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/upbrr/0001-fix-no-hardlink-tag-overrides.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/upbrr/0002-default-android-browse-roots.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/upbrr/0003-support-nobrowser-flag.patch"
     ],
     "auto_updated": true
   },
