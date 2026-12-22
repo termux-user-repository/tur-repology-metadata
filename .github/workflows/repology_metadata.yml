@@ -2,27 +2,46 @@ name: Repology metadata
 
 on:
   schedule:
-    - cron:  '0 */6 * * *'
+    - cron: '0 */6 * * *'
   workflow_dispatch:
 
 jobs:
   main:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     steps:
     - name: Clone repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       with:
-        fetch-depth: 0
         token: ${{ secrets.GITHUB_TOKEN }}
-    - name: Install json tools
-      run: |
-        sudo apt update
-        sudo apt install -yq jq
     - name: Clone TUR
       run: |
         mkdir -p /tmp/repos
-        git clone https://github.com/termux-user-repository/tur.git /tmp/repos/tur
-        git clone https://github.com/termux/termux-packages.git /tmp/repos/termux-packages
+        # We are doing a full clone because we are extracting the commit ids of
+        # the last commit where the patch files and build.sh were changed
+        git clone \
+          --filter=blob:none \
+          --single-branch \
+          --no-tags \
+          --no-checkout \
+          https://github.com/termux-user-repository/tur.git \
+          /tmp/repos/tur
+        cd /tmp/repos/tur
+        git sparse-checkout init --no-cone
+        git sparse-checkout set '/repo.json' '/*/*/build.sh'
+        git checkout
+
+        git clone \
+          --depth=1 \
+          --filter=blob:none \
+          --single-branch \
+          --no-tags \
+          --no-checkout \
+          https://github.com/termux/termux-packages.git \
+          /tmp/repos/termux-packages
+        cd /tmp/repos/termux-packages
+        git sparse-checkout init --no-cone
+        git sparse-checkout set '/scripts'
+        git checkout
         cp -r /tmp/repos/termux-packages/scripts /tmp/repos/tur/
     - name: Generate packages.json
       run: |
