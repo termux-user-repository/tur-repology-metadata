@@ -9795,7 +9795,7 @@
   },
   {
     "name": "serein",
-    "version": "1.0.0-nightly.20261223.141",
+    "version": "1.0.0-nightly.20261223.142",
     "description": "Lightweight native Discord client written in Rust",
     "homepage": "https://github.com/ViceVerse-cz/Serein",
     "category": "Communication",
@@ -9821,24 +9821,24 @@
       "vulkan-loader-generic",
       "webkitgtk-6.0"
     ],
-    "srcurl": "https://github.com/ViceVerse-cz/Serein/archive/refs/tags/v1.0.0-nightly.20261223.141.tar.gz",
+    "srcurl": "https://github.com/ViceVerse-cz/Serein/archive/refs/tags/v1.0.0-nightly.20261223.142.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/3eea9dbc/tur/serein",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/3eea9dbc/tur/serein/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/3eea9dbc/tur/serein/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/ce0aaa46/tur/serein",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/ce0aaa46/tur/serein/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/ce0aaa46/tur/serein/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/3eea9dbc/tur/serein/0001-fix-hardcoded-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/3eea9dbc/tur/serein/0002-package-manager-update-hint.patch",
-      "https://github.com/termux-user-repository/tur/blob/3eea9dbc/tur/serein/0003-renameat2-syscall.patch",
-      "https://github.com/termux-user-repository/tur/blob/3eea9dbc/tur/serein/wayland-cursor.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/3eea9dbc/tur/serein/x11rb-protocol.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/ce0aaa46/tur/serein/0001-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/ce0aaa46/tur/serein/0002-package-manager-update-hint.patch",
+      "https://github.com/termux-user-repository/tur/blob/ce0aaa46/tur/serein/0003-renameat2-syscall.patch",
+      "https://github.com/termux-user-repository/tur/blob/ce0aaa46/tur/serein/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/ce0aaa46/tur/serein/x11rb-protocol.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3eea9dbc/tur/serein/0001-fix-hardcoded-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3eea9dbc/tur/serein/0002-package-manager-update-hint.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3eea9dbc/tur/serein/0003-renameat2-syscall.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3eea9dbc/tur/serein/wayland-cursor.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/3eea9dbc/tur/serein/x11rb-protocol.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ce0aaa46/tur/serein/0001-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ce0aaa46/tur/serein/0002-package-manager-update-hint.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ce0aaa46/tur/serein/0003-renameat2-syscall.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ce0aaa46/tur/serein/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ce0aaa46/tur/serein/x11rb-protocol.vendor.diff"
     ],
     "auto_updated": true
   },
