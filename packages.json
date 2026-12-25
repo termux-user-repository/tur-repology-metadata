@@ -854,7 +854,7 @@
   },
   {
     "name": "beekeeper-studio",
-    "version": "6.3.6",
+    "version": "6.3.7",
     "description": "Modern and easy to use SQL client and database manager",
     "homepage": "https://www.beekeeperstudio.io",
     "category": "Databases",
@@ -862,16 +862,16 @@
       "electron43",
       "libx11"
     ],
-    "srcurl": "https://github.com/beekeeper-studio/beekeeper-studio/archive/refs/tags/v6.3.6.tar.gz",
+    "srcurl": "https://github.com/beekeeper-studio/beekeeper-studio/archive/refs/tags/v6.3.7.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c48bc170/tur/beekeeper-studio",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/beekeeper-studio/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/beekeeper-studio/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/fc47527a/tur/beekeeper-studio",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/fc47527a/tur/beekeeper-studio/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/fc47527a/tur/beekeeper-studio/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/c48bc170/tur/beekeeper-studio/0001-electron-asar-launch.patch"
+      "https://github.com/termux-user-repository/tur/blob/fc47527a/tur/beekeeper-studio/0001-electron-asar-launch.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c48bc170/tur/beekeeper-studio/0001-electron-asar-launch.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/fc47527a/tur/beekeeper-studio/0001-electron-asar-launch.patch"
     ],
     "auto_updated": true
   },
@@ -1853,15 +1853,15 @@
   },
   {
     "name": "crush",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "description": "The glamourous AI coding agent for your favourite terminal",
     "homepage": "https://github.com/charmbracelet/crush",
     "depends": [],
-    "srcurl": "https://github.com/charmbracelet/crush/archive/refs/tags/v1.2.0.tar.gz",
+    "srcurl": "https://github.com/charmbracelet/crush/archive/refs/tags/v1.2.1.tar.gz",
     "maintainer": "@ancientcatz",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/4ebc1393/tur/crush",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/4ebc1393/tur/crush/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/4ebc1393/tur/crush/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/70610fe3/tur/crush",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/70610fe3/tur/crush/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/70610fe3/tur/crush/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -3814,17 +3814,17 @@
   },
   {
     "name": "gh-dash",
-    "version": "4.28.0",
+    "version": "4.28.1",
     "description": "A rich terminal UI for GitHub that doesn't break your flow",
     "homepage": "https://github.com/dlvhdr/gh-dash",
     "depends": [
       "gh"
     ],
-    "srcurl": "https://github.com/dlvhdr/gh-dash/archive/refs/tags/v4.28.0.tar.gz",
+    "srcurl": "https://github.com/dlvhdr/gh-dash/archive/refs/tags/v4.28.1.tar.gz",
     "maintainer": "@everywhereless",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/46a617ae/tur/gh-dash",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/46a617ae/tur/gh-dash/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/46a617ae/tur/gh-dash/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/087391a2/tur/gh-dash",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/087391a2/tur/gh-dash/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/087391a2/tur/gh-dash/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -9040,15 +9040,15 @@
   },
   {
     "name": "qrcode-barcode-scanner",
-    "version": "0.14.1",
+    "version": "0.14.2",
     "description": "Read QR codes, Data Matrix and barcodes from images on the command line (qrscan)",
     "homepage": "https://qrcode-ai.com/en-US/qr-code-scanner/cli",
     "depends": [],
-    "srcurl": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/v0.14.1/qrcode-barcode-scanner-cli-0.14.1-source.tar.gz",
+    "srcurl": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/v0.14.2/qrcode-barcode-scanner-cli-0.14.2-source.tar.gz",
     "maintainer": "@ThibautMelen",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/7ca9c56b/tur/qrcode-barcode-scanner",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/7ca9c56b/tur/qrcode-barcode-scanner/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/7ca9c56b/tur/qrcode-barcode-scanner/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/b32f5eaf/tur/qrcode-barcode-scanner",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/b32f5eaf/tur/qrcode-barcode-scanner/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/b32f5eaf/tur/qrcode-barcode-scanner/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -9548,7 +9548,7 @@
   },
   {
     "name": "rustcord",
-    "version": "0.4.56",
+    "version": "0.4.57",
     "description": "Lightweight native Discord client written in Rust",
     "homepage": "https://github.com/VRonGitHub/RustCord",
     "category": "Communication",
@@ -9575,34 +9575,34 @@
       "pulseaudio",
       "webkit2gtk-4.1"
     ],
-    "srcurl": "https://github.com/VRonGitHub/RustCord/archive/refs/tags/v0.4.56.tar.gz",
+    "srcurl": "https://github.com/VRonGitHub/RustCord/archive/refs/tags/v0.4.57.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/68a18cfb/tur/rustcord",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/68a18cfb/tur/rustcord/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/68a18cfb/tur/rustcord/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/d0751be1/tur/rustcord",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/d0751be1/tur/rustcord/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/d0751be1/tur/rustcord/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/68a18cfb/tur/rustcord/0001-abstract-socket-trait.patch",
-      "https://github.com/termux-user-repository/tur/blob/68a18cfb/tur/rustcord/0002-libpulse-soname.patch",
-      "https://github.com/termux-user-repository/tur/blob/68a18cfb/tur/rustcord/0003-rpc-tmp-dir.patch",
-      "https://github.com/termux-user-repository/tur/blob/68a18cfb/tur/rustcord/arboard.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/68a18cfb/tur/rustcord/glutin.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/68a18cfb/tur/rustcord/secret-service.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/68a18cfb/tur/rustcord/wayland-cursor.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/68a18cfb/tur/rustcord/webbrowser.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/68a18cfb/tur/rustcord/wry-build.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/68a18cfb/tur/rustcord/x11rb-protocol.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/d0751be1/tur/rustcord/0001-abstract-socket-trait.patch",
+      "https://github.com/termux-user-repository/tur/blob/d0751be1/tur/rustcord/0002-libpulse-soname.patch",
+      "https://github.com/termux-user-repository/tur/blob/d0751be1/tur/rustcord/0003-rpc-tmp-dir.patch",
+      "https://github.com/termux-user-repository/tur/blob/d0751be1/tur/rustcord/arboard.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/d0751be1/tur/rustcord/glutin.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/d0751be1/tur/rustcord/secret-service.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/d0751be1/tur/rustcord/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/d0751be1/tur/rustcord/webbrowser.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/d0751be1/tur/rustcord/wry-build.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/d0751be1/tur/rustcord/x11rb-protocol.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/68a18cfb/tur/rustcord/0001-abstract-socket-trait.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/68a18cfb/tur/rustcord/0002-libpulse-soname.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/68a18cfb/tur/rustcord/0003-rpc-tmp-dir.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/68a18cfb/tur/rustcord/arboard.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/68a18cfb/tur/rustcord/glutin.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/68a18cfb/tur/rustcord/secret-service.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/68a18cfb/tur/rustcord/wayland-cursor.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/68a18cfb/tur/rustcord/webbrowser.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/68a18cfb/tur/rustcord/wry-build.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/68a18cfb/tur/rustcord/x11rb-protocol.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d0751be1/tur/rustcord/0001-abstract-socket-trait.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d0751be1/tur/rustcord/0002-libpulse-soname.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d0751be1/tur/rustcord/0003-rpc-tmp-dir.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d0751be1/tur/rustcord/arboard.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d0751be1/tur/rustcord/glutin.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d0751be1/tur/rustcord/secret-service.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d0751be1/tur/rustcord/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d0751be1/tur/rustcord/webbrowser.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d0751be1/tur/rustcord/wry-build.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d0751be1/tur/rustcord/x11rb-protocol.vendor.diff"
     ],
     "auto_updated": true
   },
