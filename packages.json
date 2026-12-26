@@ -6305,7 +6305,7 @@
   },
   {
     "name": "netron",
-    "version": "9.4.1",
+    "version": "9.4.2",
     "description": "Visualizer for neural network, deep learning and machine learning models",
     "homepage": "https://netron.app",
     "category": "Science",
@@ -6313,18 +6313,18 @@
       "electron43",
       "libx11"
     ],
-    "srcurl": "https://github.com/lutzroeder/netron/archive/refs/tags/v9.4.1.tar.gz",
+    "srcurl": "https://github.com/lutzroeder/netron/archive/refs/tags/v9.4.2.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/9c1ce404/tur/netron",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/9c1ce404/tur/netron/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/9c1ce404/tur/netron/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/d5a781a6/tur/netron",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/d5a781a6/tur/netron/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/d5a781a6/tur/netron/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/9c1ce404/tur/netron/0001-disable-update-check.patch",
-      "https://github.com/termux-user-repository/tur/blob/9c1ce404/tur/netron/0002-drop-publish-config.patch"
+      "https://github.com/termux-user-repository/tur/blob/d5a781a6/tur/netron/0001-disable-update-check.patch",
+      "https://github.com/termux-user-repository/tur/blob/d5a781a6/tur/netron/0002-drop-publish-config.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/9c1ce404/tur/netron/0001-disable-update-check.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/9c1ce404/tur/netron/0002-drop-publish-config.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d5a781a6/tur/netron/0001-disable-update-check.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d5a781a6/tur/netron/0002-drop-publish-config.patch"
     ],
     "auto_updated": true
   },
@@ -9548,7 +9548,7 @@
   },
   {
     "name": "rustcord",
-    "version": "0.4.58",
+    "version": "0.4.59",
     "description": "Lightweight native Discord client written in Rust",
     "homepage": "https://github.com/VRonGitHub/RustCord",
     "category": "Communication",
@@ -9575,34 +9575,34 @@
       "pulseaudio",
       "webkit2gtk-4.1"
     ],
-    "srcurl": "https://github.com/VRonGitHub/RustCord/archive/refs/tags/v0.4.58.tar.gz",
+    "srcurl": "https://github.com/VRonGitHub/RustCord/archive/refs/tags/v0.4.59.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/4d558f8e/tur/rustcord",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/4d558f8e/tur/rustcord/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/4d558f8e/tur/rustcord/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/6d8bced8/tur/rustcord",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/6d8bced8/tur/rustcord/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/6d8bced8/tur/rustcord/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/4d558f8e/tur/rustcord/0001-abstract-socket-trait.patch",
-      "https://github.com/termux-user-repository/tur/blob/4d558f8e/tur/rustcord/0002-libpulse-soname.patch",
-      "https://github.com/termux-user-repository/tur/blob/4d558f8e/tur/rustcord/0003-rpc-tmp-dir.patch",
-      "https://github.com/termux-user-repository/tur/blob/4d558f8e/tur/rustcord/arboard.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/4d558f8e/tur/rustcord/glutin.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/4d558f8e/tur/rustcord/secret-service.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/4d558f8e/tur/rustcord/wayland-cursor.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/4d558f8e/tur/rustcord/webbrowser.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/4d558f8e/tur/rustcord/wry-build.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/4d558f8e/tur/rustcord/x11rb-protocol.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/6d8bced8/tur/rustcord/0001-abstract-socket-trait.patch",
+      "https://github.com/termux-user-repository/tur/blob/6d8bced8/tur/rustcord/0002-libpulse-soname.patch",
+      "https://github.com/termux-user-repository/tur/blob/6d8bced8/tur/rustcord/0003-rpc-tmp-dir.patch",
+      "https://github.com/termux-user-repository/tur/blob/6d8bced8/tur/rustcord/arboard.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/6d8bced8/tur/rustcord/glutin.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/6d8bced8/tur/rustcord/secret-service.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/6d8bced8/tur/rustcord/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/6d8bced8/tur/rustcord/webbrowser.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/6d8bced8/tur/rustcord/wry-build.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/6d8bced8/tur/rustcord/x11rb-protocol.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/4d558f8e/tur/rustcord/0001-abstract-socket-trait.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/4d558f8e/tur/rustcord/0002-libpulse-soname.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/4d558f8e/tur/rustcord/0003-rpc-tmp-dir.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/4d558f8e/tur/rustcord/arboard.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/4d558f8e/tur/rustcord/glutin.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/4d558f8e/tur/rustcord/secret-service.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/4d558f8e/tur/rustcord/wayland-cursor.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/4d558f8e/tur/rustcord/webbrowser.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/4d558f8e/tur/rustcord/wry-build.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/4d558f8e/tur/rustcord/x11rb-protocol.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6d8bced8/tur/rustcord/0001-abstract-socket-trait.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6d8bced8/tur/rustcord/0002-libpulse-soname.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6d8bced8/tur/rustcord/0003-rpc-tmp-dir.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6d8bced8/tur/rustcord/arboard.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6d8bced8/tur/rustcord/glutin.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6d8bced8/tur/rustcord/secret-service.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6d8bced8/tur/rustcord/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6d8bced8/tur/rustcord/webbrowser.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6d8bced8/tur/rustcord/wry-build.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6d8bced8/tur/rustcord/x11rb-protocol.vendor.diff"
     ],
     "auto_updated": true
   },
