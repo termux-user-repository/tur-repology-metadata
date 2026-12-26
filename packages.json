@@ -1929,7 +1929,7 @@
   },
   {
     "name": "dbdelve",
-    "version": "0.8.2",
+    "version": "0.9.0",
     "description": "A fast, native, multi-engine database client",
     "homepage": "https://github.com/ShayanAbbas1/dbdelve",
     "category": "Databases",
@@ -1942,32 +1942,32 @@
       "libxkbcommon",
       "vulkan-loader-generic"
     ],
-    "srcurl": "https://github.com/ShayanAbbas1/dbdelve/archive/refs/tags/v0.8.2.tar.gz",
+    "srcurl": "https://github.com/ShayanAbbas1/dbdelve/archive/refs/tags/v0.9.0.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/d5eea8dd/tur/dbdelve",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/8fb6bffc/tur/dbdelve",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/8fb6bffc/tur/dbdelve/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/8fb6bffc/tur/dbdelve/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/0001-fix-hardcoded-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/0002-disable-update-check-by-default.patch",
-      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/0003-renameat2-syscall.patch",
-      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/fontdb.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/gpui-pre-linux.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/turso_core.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/wayland-cursor.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/wgpu-hal.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/d5eea8dd/tur/dbdelve/x11rb-protocol.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/8fb6bffc/tur/dbdelve/0001-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/8fb6bffc/tur/dbdelve/0002-disable-update-check-by-default.patch",
+      "https://github.com/termux-user-repository/tur/blob/8fb6bffc/tur/dbdelve/0003-renameat2-syscall.patch",
+      "https://github.com/termux-user-repository/tur/blob/8fb6bffc/tur/dbdelve/fontdb.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/8fb6bffc/tur/dbdelve/gpui-pre-linux.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/8fb6bffc/tur/dbdelve/turso_core.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/8fb6bffc/tur/dbdelve/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/8fb6bffc/tur/dbdelve/wgpu-hal.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/8fb6bffc/tur/dbdelve/x11rb-protocol.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/0001-fix-hardcoded-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/0002-disable-update-check-by-default.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/0003-renameat2-syscall.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/fontdb.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/gpui-pre-linux.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/turso_core.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/wayland-cursor.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/wgpu-hal.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d5eea8dd/tur/dbdelve/x11rb-protocol.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8fb6bffc/tur/dbdelve/0001-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8fb6bffc/tur/dbdelve/0002-disable-update-check-by-default.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8fb6bffc/tur/dbdelve/0003-renameat2-syscall.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8fb6bffc/tur/dbdelve/fontdb.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8fb6bffc/tur/dbdelve/gpui-pre-linux.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8fb6bffc/tur/dbdelve/turso_core.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8fb6bffc/tur/dbdelve/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8fb6bffc/tur/dbdelve/wgpu-hal.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8fb6bffc/tur/dbdelve/x11rb-protocol.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -3831,7 +3831,7 @@
   },
   {
     "name": "gitcomet",
-    "version": "0.3.6",
+    "version": "0.4.0",
     "description": "Fast, resource-efficient Git GUI written in Rust",
     "homepage": "https://gitcomet.dev/",
     "category": "Development",
@@ -3844,26 +3844,28 @@
       "libxkbcommon",
       "vulkan-loader-generic"
     ],
-    "srcurl": "https://github.com/Auto-Explore/GitComet/archive/refs/tags/v0.3.6.tar.gz",
+    "srcurl": "https://github.com/Auto-Explore/GitComet/archive/refs/tags/v0.4.0.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/2dcd6c7a/tur/gitcomet",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/2dcd6c7a/tur/gitcomet/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/2dcd6c7a/tur/gitcomet/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/8c693376/tur/gitcomet",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/8c693376/tur/gitcomet/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/8c693376/tur/gitcomet/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/2dcd6c7a/tur/gitcomet/0001-fix-hardcoded-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/2dcd6c7a/tur/gitcomet/0002-disable-coredump-lookup.patch",
-      "https://github.com/termux-user-repository/tur/blob/2dcd6c7a/tur/gitcomet/fontdb.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/2dcd6c7a/tur/gitcomet/gpui-ce-linux.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/2dcd6c7a/tur/gitcomet/wayland-cursor.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/2dcd6c7a/tur/gitcomet/x11rb-protocol.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/8c693376/tur/gitcomet/0001-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/8c693376/tur/gitcomet/0002-disable-coredump-lookup.patch",
+      "https://github.com/termux-user-repository/tur/blob/8c693376/tur/gitcomet/0003-stub-wslg-helper.patch",
+      "https://github.com/termux-user-repository/tur/blob/8c693376/tur/gitcomet/fontdb.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/8c693376/tur/gitcomet/gpui-ce-linux.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/8c693376/tur/gitcomet/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/8c693376/tur/gitcomet/x11rb-protocol.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2dcd6c7a/tur/gitcomet/0001-fix-hardcoded-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2dcd6c7a/tur/gitcomet/0002-disable-coredump-lookup.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2dcd6c7a/tur/gitcomet/fontdb.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2dcd6c7a/tur/gitcomet/gpui-ce-linux.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2dcd6c7a/tur/gitcomet/wayland-cursor.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2dcd6c7a/tur/gitcomet/x11rb-protocol.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8c693376/tur/gitcomet/0001-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8c693376/tur/gitcomet/0002-disable-coredump-lookup.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8c693376/tur/gitcomet/0003-stub-wslg-helper.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8c693376/tur/gitcomet/fontdb.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8c693376/tur/gitcomet/gpui-ce-linux.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8c693376/tur/gitcomet/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/8c693376/tur/gitcomet/x11rb-protocol.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -5532,7 +5534,7 @@
   },
   {
     "name": "lightcraft",
-    "version": "0.23.0",
+    "version": "0.24.0",
     "description": "Photo library and raw developer; an open-source clean-room reimplementation of Adobe Lightroom in pure Rust",
     "homepage": "https://getartcraft.com/apps/lightcraft",
     "depends": [
@@ -5545,22 +5547,20 @@
       "vulkan-loader-android",
       "hicolor-icon-theme"
     ],
-    "srcurl": "https://github.com/storytold/lightcraft/archive/refs/tags/v0.23.0.tar.gz",
+    "srcurl": "https://github.com/storytold/lightcraft/archive/refs/tags/v0.24.0.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/31781b5e/tur/lightcraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/31781b5e/tur/lightcraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/31781b5e/tur/lightcraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c23a9bfc/tur/lightcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c23a9bfc/tur/lightcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c23a9bfc/tur/lightcraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/31781b5e/tur/lightcraft/0001-use-local-craft-libs-snapshot-for-cargo-vendor.patch",
-      "https://github.com/termux-user-repository/tur/blob/31781b5e/tur/lightcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/31781b5e/tur/lightcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/31781b5e/tur/lightcraft/wayland-cursor-no-shm.diff"
+      "https://github.com/termux-user-repository/tur/blob/c23a9bfc/tur/lightcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/c23a9bfc/tur/lightcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/c23a9bfc/tur/lightcraft/wayland-cursor-no-shm.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/31781b5e/tur/lightcraft/0001-use-local-craft-libs-snapshot-for-cargo-vendor.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/31781b5e/tur/lightcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/31781b5e/tur/lightcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/31781b5e/tur/lightcraft/wayland-cursor-no-shm.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c23a9bfc/tur/lightcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c23a9bfc/tur/lightcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/c23a9bfc/tur/lightcraft/wayland-cursor-no-shm.diff"
     ],
     "auto_updated": true
   },
@@ -6894,27 +6894,27 @@
   },
   {
     "name": "nub",
-    "version": "0.11.8",
+    "version": "0.11.9",
     "description": "The fast all-in-one Node.js toolkit: TypeScript runner, script runner and package manager on top of stock node",
     "homepage": "https://nubjs.com",
     "category": "Development",
     "depends": [
       "nodejs"
     ],
-    "srcurl": "https://github.com/nubjs/nub/archive/refs/tags/v0.11.8.tar.gz",
+    "srcurl": "https://github.com/nubjs/nub/archive/refs/tags/v0.11.9.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/73e60f5e/tur/nub",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/73e60f5e/tur/nub/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/73e60f5e/tur/nub/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/f8cb8e6e/tur/nub",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/f8cb8e6e/tur/nub/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/f8cb8e6e/tur/nub/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/73e60f5e/tur/nub/0001-find-runtime-in-termux-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/73e60f5e/tur/nub/0002-use-termux-prefix-in-generated-shims.patch",
-      "https://github.com/termux-user-repository/tur/blob/73e60f5e/tur/nub/0003-disable-node-download-on-android.patch"
+      "https://github.com/termux-user-repository/tur/blob/f8cb8e6e/tur/nub/0001-find-runtime-in-termux-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/f8cb8e6e/tur/nub/0002-use-termux-prefix-in-generated-shims.patch",
+      "https://github.com/termux-user-repository/tur/blob/f8cb8e6e/tur/nub/0003-disable-node-download-on-android.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73e60f5e/tur/nub/0001-find-runtime-in-termux-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73e60f5e/tur/nub/0002-use-termux-prefix-in-generated-shims.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/73e60f5e/tur/nub/0003-disable-node-download-on-android.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f8cb8e6e/tur/nub/0001-find-runtime-in-termux-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f8cb8e6e/tur/nub/0002-use-termux-prefix-in-generated-shims.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f8cb8e6e/tur/nub/0003-disable-node-download-on-android.patch"
     ],
     "auto_updated": true
   },
