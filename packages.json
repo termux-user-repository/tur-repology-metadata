@@ -1825,29 +1825,29 @@
   },
   {
     "name": "croft",
-    "version": "0.2.281",
+    "version": "0.2.314",
     "description": "VSCode-style TUI written in Rust",
     "homepage": "https://croft.software",
     "category": "Development",
     "depends": [],
-    "srcurl": "https://github.com/vitali87/croft/archive/refs/tags/v0.2.281.tar.gz",
+    "srcurl": "https://github.com/vitali87/croft/archive/refs/tags/v0.2.314.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/43495fe5/tur/croft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/43495fe5/tur/croft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/43495fe5/tur/croft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/e58887bf/tur/croft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/e58887bf/tur/croft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/e58887bf/tur/croft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/43495fe5/tur/croft/0001-android-clipboard.patch",
-      "https://github.com/termux-user-repository/tur/blob/43495fe5/tur/croft/0002-fix-hardcoded-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/43495fe5/tur/croft/0003-disable-update-check.patch",
-      "https://github.com/termux-user-repository/tur/blob/43495fe5/tur/croft/0004-fix-rlimit-32bit.patch",
-      "https://github.com/termux-user-repository/tur/blob/43495fe5/tur/croft/fontdb.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/e58887bf/tur/croft/0001-android-clipboard.patch",
+      "https://github.com/termux-user-repository/tur/blob/e58887bf/tur/croft/0002-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/e58887bf/tur/croft/0003-disable-update-check.patch",
+      "https://github.com/termux-user-repository/tur/blob/e58887bf/tur/croft/0004-fix-rlimit-32bit.patch",
+      "https://github.com/termux-user-repository/tur/blob/e58887bf/tur/croft/fontdb.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/43495fe5/tur/croft/0001-android-clipboard.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/43495fe5/tur/croft/0002-fix-hardcoded-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/43495fe5/tur/croft/0003-disable-update-check.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/43495fe5/tur/croft/0004-fix-rlimit-32bit.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/43495fe5/tur/croft/fontdb.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e58887bf/tur/croft/0001-android-clipboard.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e58887bf/tur/croft/0002-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e58887bf/tur/croft/0003-disable-update-check.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e58887bf/tur/croft/0004-fix-rlimit-32bit.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e58887bf/tur/croft/fontdb.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -9145,9 +9145,9 @@
     "depends": [],
     "srcurl": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/v0.15.0/qrcode-barcode-scanner-cli-0.15.0-source.tar.gz",
     "maintainer": "@ThibautMelen",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/9465a024/tur/qrcode-barcode-scanner",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/9465a024/tur/qrcode-barcode-scanner/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/9465a024/tur/qrcode-barcode-scanner/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/d0b70cd9/tur/qrcode-barcode-scanner",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/d0b70cd9/tur/qrcode-barcode-scanner/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/d0b70cd9/tur/qrcode-barcode-scanner/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -12347,6 +12347,72 @@
     "auto_updated": false
   },
   {
+    "name": "gprbuild",
+    "version": "25.0.0",
+    "description": "An advanced build system designed to help automate the construction of multi-language systems",
+    "homepage": "https://github.com/AdaCore/gprbuild",
+    "depends": [
+      "gcc-15",
+      "gcc-default-15",
+      "gnat",
+      "gprconfig-kb"
+    ],
+    "srcurl": "https://github.com/AdaCore/gprbuild/archive/refs/tags/v25.0.0.tar.gz",
+    "maintainer": "@termux-user-repository",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/1767e1ab/tur-on-device/gprbuild",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/1767e1ab/tur-on-device/gprbuild/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/1767e1ab/tur-on-device/gprbuild/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/1767e1ab/tur-on-device/gprbuild/0001-fix-lib-dir.patch",
+      "https://github.com/termux-user-repository/tur/blob/1767e1ab/tur-on-device/gprbuild/0002-do-not-use-versioned-gnat-libs.patch",
+      "https://github.com/termux-user-repository/tur/blob/1767e1ab/tur-on-device/gprbuild/0003-do-not-use-which.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/1767e1ab/tur-on-device/gprbuild/0001-fix-lib-dir.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/1767e1ab/tur-on-device/gprbuild/0002-do-not-use-versioned-gnat-libs.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/1767e1ab/tur-on-device/gprbuild/0003-do-not-use-which.patch"
+    ],
+    "auto_updated": true
+  },
+  {
+    "name": "gprbuild-bootstrap",
+    "version": "25.0.0",
+    "description": "An advanced build system designed to help automate the construction of multi-language systems (Bootstrap Version)",
+    "homepage": "https://github.com/AdaCore/gprbuild",
+    "depends": [],
+    "srcurl": "https://github.com/AdaCore/gprbuild/archive/refs/tags/v25.0.0.tar.gz",
+    "maintainer": "@termux-user-repository",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/72ec538e/tur-on-device/gprbuild-bootstrap",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/72ec538e/tur-on-device/gprbuild-bootstrap/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/72ec538e/tur-on-device/gprbuild-bootstrap/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/72ec538e/tur-on-device/gprbuild-bootstrap/0001-fix-lib-dir.patch",
+      "https://github.com/termux-user-repository/tur/blob/72ec538e/tur-on-device/gprbuild-bootstrap/0002-do-not-use-versioned-gnat-libs.patch",
+      "https://github.com/termux-user-repository/tur/blob/72ec538e/tur-on-device/gprbuild-bootstrap/0003-do-not-use-which.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/72ec538e/tur-on-device/gprbuild-bootstrap/0001-fix-lib-dir.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/72ec538e/tur-on-device/gprbuild-bootstrap/0002-do-not-use-versioned-gnat-libs.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/72ec538e/tur-on-device/gprbuild-bootstrap/0003-do-not-use-which.patch"
+    ],
+    "auto_updated": true
+  },
+  {
+    "name": "gprconfig-kb",
+    "version": "25.0.0",
+    "description": "GPR configuration knowledge base",
+    "homepage": "https://github.com/AdaCore/gprconfig_kb",
+    "depends": [],
+    "srcurl": "https://github.com/AdaCore/gprconfig_kb/archive/refs/tags/v25.0.0.tar.gz",
+    "maintainer": "@termux-user-repository",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/6bc3e6e8/tur-on-device/gprconfig-kb",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/6bc3e6e8/tur-on-device/gprconfig-kb/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/6bc3e6e8/tur-on-device/gprconfig-kb/build.sh",
+    "package_patch_urls": [],
+    "package_patch_raw_urls": [],
+    "auto_updated": true
+  },
+  {
     "name": "hello-tur-on-device",
     "version": "1:0.1",
     "description": "Dummy test for TUR on Device",
@@ -12409,6 +12475,31 @@
       "https://raw.githubusercontent.com/termux-user-repository/tur/558bbaa7/tur-on-device/julia/0008-replace-which-with-command-v.patch"
     ],
     "auto_updated": false
+  },
+  {
+    "name": "libgpr",
+    "version": "25.0.0",
+    "description": "Ada library to handle GPRbuild project files",
+    "homepage": "https://github.com/AdaCore/gprbuild",
+    "depends": [
+      "xmlada"
+    ],
+    "srcurl": "https://github.com/AdaCore/gprbuild/archive/refs/tags/v25.0.0.tar.gz",
+    "maintainer": "@termux-user-repository",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/7532b152/tur-on-device/libgpr",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/7532b152/tur-on-device/libgpr/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/7532b152/tur-on-device/libgpr/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/7532b152/tur-on-device/libgpr/0001-fix-lib-dir.patch",
+      "https://github.com/termux-user-repository/tur/blob/7532b152/tur-on-device/libgpr/0002-do-not-use-versioned-gnat-libs.patch",
+      "https://github.com/termux-user-repository/tur/blob/7532b152/tur-on-device/libgpr/0003-do-not-use-which.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/7532b152/tur-on-device/libgpr/0001-fix-lib-dir.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/7532b152/tur-on-device/libgpr/0002-do-not-use-versioned-gnat-libs.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/7532b152/tur-on-device/libgpr/0003-do-not-use-which.patch"
+    ],
+    "auto_updated": true
   },
   {
     "name": "materialx",
@@ -12985,6 +13076,21 @@
       "https://raw.githubusercontent.com/termux-user-repository/tur/89c84a2e/tur-on-device/usd/x11.patch"
     ],
     "auto_updated": false
+  },
+  {
+    "name": "xmlada",
+    "version": "25.0.0",
+    "description": "The XML/Ada toolkit",
+    "homepage": "https://github.com/AdaCore/xmlada",
+    "depends": [],
+    "srcurl": "https://github.com/AdaCore/xmlada/archive/refs/tags/v25.0.0.tar.gz",
+    "maintainer": "@termux-user-repository",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/946c8279/tur-on-device/xmlada",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/946c8279/tur-on-device/xmlada/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/946c8279/tur-on-device/xmlada/build.sh",
+    "package_patch_urls": [],
+    "package_patch_raw_urls": [],
+    "auto_updated": true
   },
   {
     "name": "hello-tur-redroid",
