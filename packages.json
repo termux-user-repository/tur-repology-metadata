@@ -256,6 +256,43 @@
     "auto_updated": true
   },
   {
+    "name": "anicraft",
+    "version": "0.4.0",
+    "description": "An open-source native 2D vector animation studio",
+    "homepage": "https://getartcraft.com/apps/anicraft",
+    "category": "Graphics",
+    "depends": [
+      "alsa-lib",
+      "libglvnd",
+      "libwayland",
+      "libx11",
+      "libxcb",
+      "libxcursor",
+      "libxi",
+      "libxkbcommon",
+      "libxrandr",
+      "vulkan-loader-generic"
+    ],
+    "srcurl": "https://github.com/storytold/anicraft/archive/refs/tags/v0.4.0.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/20fe864b/tur/anicraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/20fe864b/tur/anicraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/20fe864b/tur/anicraft/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/20fe864b/tur/anicraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/20fe864b/tur/anicraft/craft-system-paths.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/20fe864b/tur/anicraft/fontdb-termux-fonts.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/20fe864b/tur/anicraft/no-posix-shm.vendor.diff"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/20fe864b/tur/anicraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/20fe864b/tur/anicraft/craft-system-paths.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/20fe864b/tur/anicraft/fontdb-termux-fonts.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/20fe864b/tur/anicraft/no-posix-shm.vendor.diff"
+    ],
+    "auto_updated": true
+  },
+  {
     "name": "anland",
     "version": "5.13.5",
     "description": "Anland display daemon",
@@ -1342,6 +1379,39 @@
     "auto_updated": true
   },
   {
+    "name": "cadcraft",
+    "version": "0.22.1",
+    "description": "An open-source, clean-room 2D and 3D CAD application in pure Rust",
+    "homepage": "https://getartcraft.com/apps/cadcraft",
+    "category": "Science",
+    "depends": [
+      "libwayland",
+      "libx11",
+      "libxcb",
+      "libxcursor",
+      "libxi",
+      "libxkbcommon",
+      "libxrandr",
+      "vulkan-loader-generic"
+    ],
+    "srcurl": "https://github.com/storytold/cadcraft/archive/refs/tags/v0.22.1.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/be064f0c/tur/cadcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/be064f0c/tur/cadcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/be064f0c/tur/cadcraft/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/be064f0c/tur/cadcraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/be064f0c/tur/cadcraft/craft-system-paths.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/be064f0c/tur/cadcraft/no-posix-shm.vendor.diff"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/be064f0c/tur/cadcraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/be064f0c/tur/cadcraft/craft-system-paths.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/be064f0c/tur/cadcraft/no-posix-shm.vendor.diff"
+    ],
+    "auto_updated": true
+  },
+  {
     "name": "catspeak",
     "version": "1.2.3",
     "description": "Cowsay like program of a speaking cat",
@@ -2073,7 +2143,7 @@
   },
   {
     "name": "deckcraft",
-    "version": "0.20.0",
+    "version": "0.21.0",
     "description": "An open-source, clean-room presentation app in pure Rust",
     "homepage": "https://getartcraft.com/apps/deckcraft",
     "depends": [
@@ -2088,22 +2158,24 @@
       "alsa-lib",
       "alsa-plugins"
     ],
-    "srcurl": "https://github.com/storytold/deckcraft/archive/refs/tags/v0.20.0.tar.gz",
+    "srcurl": "https://github.com/storytold/deckcraft/archive/refs/tags/v0.21.0.tar.gz",
     "maintainer": "@termux",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/6374b8bf/tur/deckcraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/6374b8bf/tur/deckcraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/6374b8bf/tur/deckcraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/3f8eb006/tur/deckcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/3f8eb006/tur/deckcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/3f8eb006/tur/deckcraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/6374b8bf/tur/deckcraft/0001-point-hardcoded-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/6374b8bf/tur/deckcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/6374b8bf/tur/deckcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://github.com/termux-user-repository/tur/blob/6374b8bf/tur/deckcraft/wayland-cursor-no-shm.diff"
+      "https://github.com/termux-user-repository/tur/blob/3f8eb006/tur/deckcraft/0001-point-hardcoded-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/3f8eb006/tur/deckcraft/craft-system-paths.diff",
+      "https://github.com/termux-user-repository/tur/blob/3f8eb006/tur/deckcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/3f8eb006/tur/deckcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://github.com/termux-user-repository/tur/blob/3f8eb006/tur/deckcraft/wayland-cursor-no-shm.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/6374b8bf/tur/deckcraft/0001-point-hardcoded-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/6374b8bf/tur/deckcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/6374b8bf/tur/deckcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/6374b8bf/tur/deckcraft/wayland-cursor-no-shm.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/3f8eb006/tur/deckcraft/0001-point-hardcoded-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/3f8eb006/tur/deckcraft/craft-system-paths.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/3f8eb006/tur/deckcraft/smithay-client-toolkit-0.19.2-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/3f8eb006/tur/deckcraft/smithay-client-toolkit-0.20.0-no-shm.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/3f8eb006/tur/deckcraft/wayland-cursor-no-shm.diff"
     ],
     "auto_updated": true
   },
@@ -3323,6 +3395,39 @@
     "auto_updated": true
   },
   {
+    "name": "figcraft",
+    "version": "0.21.0",
+    "description": "An open-source interface design and prototyping tool in pure Rust",
+    "homepage": "https://getartcraft.com/apps/figcraft",
+    "category": "Graphics",
+    "depends": [
+      "libwayland",
+      "libx11",
+      "libxcb",
+      "libxcursor",
+      "libxi",
+      "libxkbcommon",
+      "libxrandr",
+      "vulkan-loader-generic"
+    ],
+    "srcurl": "https://github.com/storytold/figcraft/archive/refs/tags/v0.21.0.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/0884e6a1/tur/figcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/0884e6a1/tur/figcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/0884e6a1/tur/figcraft/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/0884e6a1/tur/figcraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/0884e6a1/tur/figcraft/craft-system-paths.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/0884e6a1/tur/figcraft/no-posix-shm.vendor.diff"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/0884e6a1/tur/figcraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/0884e6a1/tur/figcraft/craft-system-paths.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/0884e6a1/tur/figcraft/no-posix-shm.vendor.diff"
+    ],
+    "auto_updated": true
+  },
+  {
     "name": "filebrowser",
     "version": "2.63.23",
     "description": "Web file browser based on Go",
@@ -4393,17 +4498,17 @@
   },
   {
     "name": "hello-tur",
-    "version": "0.1",
+    "version": "0.3",
     "description": "Dummy test for TUR",
     "homepage": "https://github.com/termux-user-repository/tur",
     "depends": [],
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/8cd4252a/tur/hello-tur",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/8cd4252a/tur/hello-tur/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/8cd4252a/tur/hello-tur/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/e09149e5/tur/hello-tur",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/e09149e5/tur/hello-tur/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/e09149e5/tur/hello-tur/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
-    "auto_updated": false
+    "auto_updated": true
   },
   {
     "name": "hurrican",
@@ -5830,6 +5935,41 @@
     "auto_updated": false
   },
   {
+    "name": "materialcraft",
+    "version": "0.5.1",
+    "description": "An open-source procedural material authoring tool in pure Rust",
+    "homepage": "https://getartcraft.com/apps/materialcraft",
+    "category": "Graphics",
+    "depends": [
+      "libwayland",
+      "libx11",
+      "libxcb",
+      "libxcursor",
+      "libxi",
+      "libxkbcommon",
+      "libxrandr",
+      "vulkan-loader-generic"
+    ],
+    "srcurl": "https://github.com/storytold/materialcraft/archive/refs/tags/v0.5.1.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/19c96103/tur/materialcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/19c96103/tur/materialcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/19c96103/tur/materialcraft/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/19c96103/tur/materialcraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/19c96103/tur/materialcraft/craft-system-paths.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/19c96103/tur/materialcraft/glam-i686-f64-align.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/19c96103/tur/materialcraft/no-posix-shm.vendor.diff"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/19c96103/tur/materialcraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/19c96103/tur/materialcraft/craft-system-paths.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/19c96103/tur/materialcraft/glam-i686-f64-align.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/19c96103/tur/materialcraft/no-posix-shm.vendor.diff"
+    ],
+    "auto_updated": true
+  },
+  {
     "name": "megaglest",
     "version": "3.13.0",
     "description": "A free and open source 3D real-time strategy game",
@@ -6030,6 +6170,40 @@
       "https://raw.githubusercontent.com/termux-user-repository/tur/6a07fb2d/tur/mfac-mesa/0012-always-use-software-for-swrast.patch",
       "https://raw.githubusercontent.com/termux-user-repository/tur/6a07fb2d/tur/mfac-mesa/0019-enforce-memfd-create-syscall.patch",
       "https://raw.githubusercontent.com/termux-user-repository/tur/6a07fb2d/tur/mfac-mesa/0022-fix-epoll-header-inclusion.patch"
+    ],
+    "auto_updated": true
+  },
+  {
+    "name": "mistral-vibe",
+    "version": "3.2.7",
+    "description": "Minimal CLI coding agent by Mistral",
+    "homepage": "https://github.com/mistralai/mistral-vibe",
+    "depends": [
+      "git",
+      "libandroid-support",
+      "openssl",
+      "python"
+    ],
+    "srcurl": "https://files.pythonhosted.org/packages/source/m/mistral-vibe/mistral_vibe-3.2.7.tar.gz",
+    "maintainer": "@IntinteDAO",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/2cd54728/tur/mistral-vibe",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/2cd54728/tur/mistral-vibe/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/2cd54728/tur/mistral-vibe/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/2cd54728/tur/mistral-vibe/deno-core-android-errno_location.diff",
+      "https://github.com/termux-user-repository/tur/blob/2cd54728/tur/mistral-vibe/rust-cc-allow-warnings.diff",
+      "https://github.com/termux-user-repository/tur/blob/2cd54728/tur/mistral-vibe/rust-cc-do-not-concatenate-all-the-CFLAGS.diff",
+      "https://github.com/termux-user-repository/tur/blob/2cd54728/tur/mistral-vibe/v8-patches/0001-unset-BINDGEN_EXTRA_CLANG_ARGS-in-v8_s-bindgen.patch",
+      "https://github.com/termux-user-repository/tur/blob/2cd54728/tur/mistral-vibe/v8-patches/0002-install-sysroot.patch",
+      "https://github.com/termux-user-repository/tur/blob/2cd54728/tur/mistral-vibe/v8-patches/0003-allow-custom-ndk.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2cd54728/tur/mistral-vibe/deno-core-android-errno_location.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2cd54728/tur/mistral-vibe/rust-cc-allow-warnings.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2cd54728/tur/mistral-vibe/rust-cc-do-not-concatenate-all-the-CFLAGS.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2cd54728/tur/mistral-vibe/v8-patches/0001-unset-BINDGEN_EXTRA_CLANG_ARGS-in-v8_s-bindgen.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2cd54728/tur/mistral-vibe/v8-patches/0002-install-sysroot.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2cd54728/tur/mistral-vibe/v8-patches/0003-allow-custom-ndk.patch"
     ],
     "auto_updated": true
   },
@@ -9170,6 +9344,73 @@
     "auto_updated": false
   },
   {
+    "name": "qt5-qtgraphicaleffects",
+    "version": "5.15.19",
+    "description": "Qt Graphical Effects Module",
+    "homepage": "https://www.qt.io/",
+    "depends": [
+      "libc++",
+      "qt5-qtbase",
+      "qt5-qtdeclarative"
+    ],
+    "srcurl": "https://download.qt.io/archive/qt/5.15/5.15.19/submodules/qtgraphicaleffects-everywhere-opensource-src-5.15.19.tar.xz",
+    "maintainer": "@CosmyBeyondStars",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/46921dae/tur/qt5-qtgraphicaleffects",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/46921dae/tur/qt5-qtgraphicaleffects/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/46921dae/tur/qt5-qtgraphicaleffects/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/46921dae/tur/qt5-qtgraphicaleffects/no-opengl.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/46921dae/tur/qt5-qtgraphicaleffects/no-opengl.patch"
+    ],
+    "auto_updated": false
+  },
+  {
+    "name": "qt5-qtquickcontrols",
+    "version": "5.15.19",
+    "description": "Qt Quick Controls module",
+    "homepage": "https://www.qt.io/",
+    "depends": [
+      "libc++",
+      "qt5-qtbase",
+      "qt5-qtdeclarative"
+    ],
+    "srcurl": "https://download.qt.io/archive/qt/5.15/5.15.19/submodules/qtquickcontrols-everywhere-opensource-src-5.15.19.tar.xz",
+    "maintainer": "@CosmyBeyondStars",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/46921dae/tur/qt5-qtquickcontrols",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/46921dae/tur/qt5-qtquickcontrols/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/46921dae/tur/qt5-qtquickcontrols/build.sh",
+    "package_patch_urls": [],
+    "package_patch_raw_urls": [],
+    "auto_updated": false
+  },
+  {
+    "name": "qt5-qtquickcontrols2",
+    "version": "5.15.19",
+    "description": "Qt Quick Controls2 module",
+    "homepage": "https://www.qt.io/",
+    "depends": [
+      "libc++",
+      "qt5-qtbase",
+      "qt5-qtdeclarative"
+    ],
+    "srcurl": "https://download.qt.io/archive/qt/5.15/5.15.19/submodules/qtquickcontrols2-everywhere-opensource-src-5.15.19.tar.xz",
+    "maintainer": "@CosmyBeyondStars",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/46921dae/tur/qt5-qtquickcontrols2",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/46921dae/tur/qt5-qtquickcontrols2/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/46921dae/tur/qt5-qtquickcontrols2/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/46921dae/tur/qt5-qtquickcontrols2/src-quicktemplates2-accessible-qaccessiblequickpage.cpp.patch",
+      "https://github.com/termux-user-repository/tur/blob/46921dae/tur/qt5-qtquickcontrols2/src-quicktemplates2-accessible-qaccessiblequickpage_p.h.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/46921dae/tur/qt5-qtquickcontrols2/src-quicktemplates2-accessible-qaccessiblequickpage.cpp.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/46921dae/tur/qt5-qtquickcontrols2/src-quicktemplates2-accessible-qaccessiblequickpage_p.h.patch"
+    ],
+    "auto_updated": false
+  },
+  {
     "name": "quakespasm",
     "version": "0.97.1",
     "description": "A modern cross-platform Quake 1 engine based on FitzQuake",
@@ -9647,7 +9888,7 @@
   },
   {
     "name": "rustcord",
-    "version": "0.4.60",
+    "version": "0.4.61",
     "description": "Lightweight native Discord client written in Rust",
     "homepage": "https://github.com/VRonGitHub/RustCord",
     "category": "Communication",
@@ -9674,34 +9915,34 @@
       "pulseaudio",
       "webkit2gtk-4.1"
     ],
-    "srcurl": "https://github.com/VRonGitHub/RustCord/archive/refs/tags/v0.4.60.tar.gz",
+    "srcurl": "https://github.com/VRonGitHub/RustCord/archive/refs/tags/v0.4.61.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/644936bf/tur/rustcord",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/644936bf/tur/rustcord/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/644936bf/tur/rustcord/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/38818792/tur/rustcord",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/38818792/tur/rustcord/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/38818792/tur/rustcord/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/644936bf/tur/rustcord/0001-abstract-socket-trait.patch",
-      "https://github.com/termux-user-repository/tur/blob/644936bf/tur/rustcord/0002-libpulse-soname.patch",
-      "https://github.com/termux-user-repository/tur/blob/644936bf/tur/rustcord/0003-rpc-tmp-dir.patch",
-      "https://github.com/termux-user-repository/tur/blob/644936bf/tur/rustcord/arboard.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/644936bf/tur/rustcord/glutin.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/644936bf/tur/rustcord/secret-service.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/644936bf/tur/rustcord/wayland-cursor.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/644936bf/tur/rustcord/webbrowser.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/644936bf/tur/rustcord/wry-build.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/644936bf/tur/rustcord/x11rb-protocol.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/38818792/tur/rustcord/0001-abstract-socket-trait.patch",
+      "https://github.com/termux-user-repository/tur/blob/38818792/tur/rustcord/0002-libpulse-soname.patch",
+      "https://github.com/termux-user-repository/tur/blob/38818792/tur/rustcord/0003-rpc-tmp-dir.patch",
+      "https://github.com/termux-user-repository/tur/blob/38818792/tur/rustcord/arboard.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/38818792/tur/rustcord/glutin.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/38818792/tur/rustcord/secret-service.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/38818792/tur/rustcord/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/38818792/tur/rustcord/webbrowser.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/38818792/tur/rustcord/wry-build.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/38818792/tur/rustcord/x11rb-protocol.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/644936bf/tur/rustcord/0001-abstract-socket-trait.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/644936bf/tur/rustcord/0002-libpulse-soname.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/644936bf/tur/rustcord/0003-rpc-tmp-dir.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/644936bf/tur/rustcord/arboard.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/644936bf/tur/rustcord/glutin.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/644936bf/tur/rustcord/secret-service.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/644936bf/tur/rustcord/wayland-cursor.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/644936bf/tur/rustcord/webbrowser.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/644936bf/tur/rustcord/wry-build.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/644936bf/tur/rustcord/x11rb-protocol.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/38818792/tur/rustcord/0001-abstract-socket-trait.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/38818792/tur/rustcord/0002-libpulse-soname.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/38818792/tur/rustcord/0003-rpc-tmp-dir.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/38818792/tur/rustcord/arboard.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/38818792/tur/rustcord/glutin.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/38818792/tur/rustcord/secret-service.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/38818792/tur/rustcord/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/38818792/tur/rustcord/webbrowser.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/38818792/tur/rustcord/wry-build.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/38818792/tur/rustcord/x11rb-protocol.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -9894,7 +10135,7 @@
   },
   {
     "name": "serein",
-    "version": "1.0.0-nightly.20261226.145",
+    "version": "1.0.0-nightly.20261227.147",
     "description": "Lightweight native Discord client written in Rust",
     "homepage": "https://github.com/ViceVerse-cz/Serein",
     "category": "Communication",
@@ -9920,24 +10161,24 @@
       "vulkan-loader-generic",
       "webkitgtk-6.0"
     ],
-    "srcurl": "https://github.com/ViceVerse-cz/Serein/archive/refs/tags/v1.0.0-nightly.20261226.145.tar.gz",
+    "srcurl": "https://github.com/ViceVerse-cz/Serein/archive/refs/tags/v1.0.0-nightly.20261227.147.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/fee7a66d/tur/serein",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/fee7a66d/tur/serein/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/fee7a66d/tur/serein/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/7d2ecdf5/tur/serein",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/7d2ecdf5/tur/serein/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/7d2ecdf5/tur/serein/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/fee7a66d/tur/serein/0001-fix-hardcoded-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/fee7a66d/tur/serein/0002-package-manager-update-hint.patch",
-      "https://github.com/termux-user-repository/tur/blob/fee7a66d/tur/serein/0003-renameat2-syscall.patch",
-      "https://github.com/termux-user-repository/tur/blob/fee7a66d/tur/serein/wayland-cursor.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/fee7a66d/tur/serein/x11rb-protocol.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/7d2ecdf5/tur/serein/0001-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/7d2ecdf5/tur/serein/0002-package-manager-update-hint.patch",
+      "https://github.com/termux-user-repository/tur/blob/7d2ecdf5/tur/serein/0003-renameat2-syscall.patch",
+      "https://github.com/termux-user-repository/tur/blob/7d2ecdf5/tur/serein/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/7d2ecdf5/tur/serein/x11rb-protocol.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/fee7a66d/tur/serein/0001-fix-hardcoded-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/fee7a66d/tur/serein/0002-package-manager-update-hint.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/fee7a66d/tur/serein/0003-renameat2-syscall.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/fee7a66d/tur/serein/wayland-cursor.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/fee7a66d/tur/serein/x11rb-protocol.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/7d2ecdf5/tur/serein/0001-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/7d2ecdf5/tur/serein/0002-package-manager-update-hint.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/7d2ecdf5/tur/serein/0003-renameat2-syscall.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/7d2ecdf5/tur/serein/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/7d2ecdf5/tur/serein/x11rb-protocol.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -10214,7 +10455,7 @@
   },
   {
     "name": "streamtube",
-    "version": "1.2.0",
+    "version": "1.2.5",
     "description": "A native YouTube client with SponsorBlock, DeArrow and Return YouTube Dislike",
     "homepage": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
     "category": "Multimedia",
@@ -10228,26 +10469,26 @@
       "mpv",
       "vulkan-loader-generic"
     ],
-    "srcurl": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/archive/refs/tags/v1.2.0.tar.gz",
+    "srcurl": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/archive/refs/tags/v1.2.5.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/0b6d3c3a/tur/streamtube",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/0b6d3c3a/tur/streamtube/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/0b6d3c3a/tur/streamtube/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/f6a007a2/tur/streamtube",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/f6a007a2/tur/streamtube/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/f6a007a2/tur/streamtube/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/0b6d3c3a/tur/streamtube/0001-fix-hardcoded-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/0b6d3c3a/tur/streamtube/0002-fix-x11-window-id-32bit.patch",
-      "https://github.com/termux-user-repository/tur/blob/0b6d3c3a/tur/streamtube/fontdb.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/0b6d3c3a/tur/streamtube/wayland-cursor.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/0b6d3c3a/tur/streamtube/wgpu-hal.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/0b6d3c3a/tur/streamtube/x11rb-protocol.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/f6a007a2/tur/streamtube/0001-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/f6a007a2/tur/streamtube/0002-fix-x11-window-id-32bit.patch",
+      "https://github.com/termux-user-repository/tur/blob/f6a007a2/tur/streamtube/fontdb.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/f6a007a2/tur/streamtube/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/f6a007a2/tur/streamtube/wgpu-hal.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/f6a007a2/tur/streamtube/x11rb-protocol.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/0b6d3c3a/tur/streamtube/0001-fix-hardcoded-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/0b6d3c3a/tur/streamtube/0002-fix-x11-window-id-32bit.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/0b6d3c3a/tur/streamtube/fontdb.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/0b6d3c3a/tur/streamtube/wayland-cursor.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/0b6d3c3a/tur/streamtube/wgpu-hal.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/0b6d3c3a/tur/streamtube/x11rb-protocol.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f6a007a2/tur/streamtube/0001-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f6a007a2/tur/streamtube/0002-fix-x11-window-id-32bit.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f6a007a2/tur/streamtube/fontdb.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f6a007a2/tur/streamtube/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f6a007a2/tur/streamtube/wgpu-hal.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/f6a007a2/tur/streamtube/x11rb-protocol.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -10551,6 +10792,41 @@
     "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/80b609d6/tur/termux-install/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
+    "auto_updated": true
+  },
+  {
+    "name": "texturecraft",
+    "version": "0.7.4",
+    "description": "An open-source 3D texture painter in pure Rust",
+    "homepage": "https://getartcraft.com/apps/texturecraft",
+    "category": "Graphics",
+    "depends": [
+      "libwayland",
+      "libx11",
+      "libxcb",
+      "libxcursor",
+      "libxi",
+      "libxkbcommon",
+      "libxrandr",
+      "vulkan-loader-generic"
+    ],
+    "srcurl": "https://github.com/storytold/texturecraft/archive/refs/tags/v0.7.4.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/07c5792b/tur/texturecraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/07c5792b/tur/texturecraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/07c5792b/tur/texturecraft/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/07c5792b/tur/texturecraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/07c5792b/tur/texturecraft/craft-system-paths.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/07c5792b/tur/texturecraft/glam-i686-f64-align.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/07c5792b/tur/texturecraft/no-posix-shm.vendor.diff"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/07c5792b/tur/texturecraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/07c5792b/tur/texturecraft/craft-system-paths.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/07c5792b/tur/texturecraft/glam-i686-f64-align.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/07c5792b/tur/texturecraft/no-posix-shm.vendor.diff"
+    ],
     "auto_updated": true
   },
   {
