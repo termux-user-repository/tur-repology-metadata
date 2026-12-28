@@ -6175,7 +6175,7 @@
   },
   {
     "name": "mistral-vibe",
-    "version": "3.2.7",
+    "version": "3.2.9",
     "description": "Minimal CLI coding agent by Mistral",
     "homepage": "https://github.com/mistralai/mistral-vibe",
     "depends": [
@@ -6184,26 +6184,26 @@
       "openssl",
       "python"
     ],
-    "srcurl": "https://files.pythonhosted.org/packages/source/m/mistral-vibe/mistral_vibe-3.2.7.tar.gz",
+    "srcurl": "https://files.pythonhosted.org/packages/source/m/mistral-vibe/mistral_vibe-3.2.9.tar.gz",
     "maintainer": "@IntinteDAO",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/2cd54728/tur/mistral-vibe",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/2cd54728/tur/mistral-vibe/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/2cd54728/tur/mistral-vibe/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/d487f0ea/tur/mistral-vibe",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/d487f0ea/tur/mistral-vibe/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/d487f0ea/tur/mistral-vibe/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/2cd54728/tur/mistral-vibe/deno-core-android-errno_location.diff",
-      "https://github.com/termux-user-repository/tur/blob/2cd54728/tur/mistral-vibe/rust-cc-allow-warnings.diff",
-      "https://github.com/termux-user-repository/tur/blob/2cd54728/tur/mistral-vibe/rust-cc-do-not-concatenate-all-the-CFLAGS.diff",
-      "https://github.com/termux-user-repository/tur/blob/2cd54728/tur/mistral-vibe/v8-patches/0001-unset-BINDGEN_EXTRA_CLANG_ARGS-in-v8_s-bindgen.patch",
-      "https://github.com/termux-user-repository/tur/blob/2cd54728/tur/mistral-vibe/v8-patches/0002-install-sysroot.patch",
-      "https://github.com/termux-user-repository/tur/blob/2cd54728/tur/mistral-vibe/v8-patches/0003-allow-custom-ndk.patch"
+      "https://github.com/termux-user-repository/tur/blob/d487f0ea/tur/mistral-vibe/deno-core-android-errno_location.diff",
+      "https://github.com/termux-user-repository/tur/blob/d487f0ea/tur/mistral-vibe/rust-cc-allow-warnings.diff",
+      "https://github.com/termux-user-repository/tur/blob/d487f0ea/tur/mistral-vibe/rust-cc-do-not-concatenate-all-the-CFLAGS.diff",
+      "https://github.com/termux-user-repository/tur/blob/d487f0ea/tur/mistral-vibe/v8-patches/0001-unset-BINDGEN_EXTRA_CLANG_ARGS-in-v8_s-bindgen.patch",
+      "https://github.com/termux-user-repository/tur/blob/d487f0ea/tur/mistral-vibe/v8-patches/0002-install-sysroot.patch",
+      "https://github.com/termux-user-repository/tur/blob/d487f0ea/tur/mistral-vibe/v8-patches/0003-allow-custom-ndk.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2cd54728/tur/mistral-vibe/deno-core-android-errno_location.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2cd54728/tur/mistral-vibe/rust-cc-allow-warnings.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2cd54728/tur/mistral-vibe/rust-cc-do-not-concatenate-all-the-CFLAGS.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2cd54728/tur/mistral-vibe/v8-patches/0001-unset-BINDGEN_EXTRA_CLANG_ARGS-in-v8_s-bindgen.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2cd54728/tur/mistral-vibe/v8-patches/0002-install-sysroot.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/2cd54728/tur/mistral-vibe/v8-patches/0003-allow-custom-ndk.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d487f0ea/tur/mistral-vibe/deno-core-android-errno_location.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d487f0ea/tur/mistral-vibe/rust-cc-allow-warnings.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d487f0ea/tur/mistral-vibe/rust-cc-do-not-concatenate-all-the-CFLAGS.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d487f0ea/tur/mistral-vibe/v8-patches/0001-unset-BINDGEN_EXTRA_CLANG_ARGS-in-v8_s-bindgen.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d487f0ea/tur/mistral-vibe/v8-patches/0002-install-sysroot.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d487f0ea/tur/mistral-vibe/v8-patches/0003-allow-custom-ndk.patch"
     ],
     "auto_updated": true
   },
