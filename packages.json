@@ -3969,7 +3969,7 @@
   },
   {
     "name": "geolibre",
-    "version": "3.15.0",
+    "version": "3.16.0",
     "description": "A lightweight, cloud-native desktop GIS for geospatial data",
     "homepage": "https://geolibre.app/",
     "category": "Science",
@@ -3983,20 +3983,20 @@
       "openssl",
       "webkit2gtk-4.1"
     ],
-    "srcurl": "https://github.com/opengeos/GeoLibre/archive/refs/tags/v3.15.0.tar.gz",
+    "srcurl": "https://github.com/opengeos/GeoLibre/archive/refs/tags/v3.16.0.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/fca9eed7/tur/geolibre",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/fca9eed7/tur/geolibre/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/fca9eed7/tur/geolibre/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/6a820218/tur/geolibre",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/6a820218/tur/geolibre/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/6a820218/tur/geolibre/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/fca9eed7/tur/geolibre/0001-use-system-libdbus-and-openssl.patch",
-      "https://github.com/termux-user-repository/tur/blob/fca9eed7/tur/geolibre/0002-fix-hardcoded-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/fca9eed7/tur/geolibre/tauri-utils-resource-dir.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/6a820218/tur/geolibre/0001-use-system-libdbus-and-openssl.patch",
+      "https://github.com/termux-user-repository/tur/blob/6a820218/tur/geolibre/0002-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/6a820218/tur/geolibre/tauri-utils-resource-dir.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/fca9eed7/tur/geolibre/0001-use-system-libdbus-and-openssl.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/fca9eed7/tur/geolibre/0002-fix-hardcoded-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/fca9eed7/tur/geolibre/tauri-utils-resource-dir.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6a820218/tur/geolibre/0001-use-system-libdbus-and-openssl.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6a820218/tur/geolibre/0002-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6a820218/tur/geolibre/tauri-utils-resource-dir.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -9313,15 +9313,15 @@
   },
   {
     "name": "qrcode-barcode-scanner",
-    "version": "0.15.0",
+    "version": "0.16.0",
     "description": "Read QR codes, Data Matrix and barcodes from images on the command line (qrscan)",
     "homepage": "https://qrcode-ai.com/en-US/qr-code-scanner/cli",
     "depends": [],
-    "srcurl": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/v0.15.0/qrcode-barcode-scanner-cli-0.15.0-source.tar.gz",
+    "srcurl": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/v0.16.0/qrcode-barcode-scanner-cli-0.16.0-source.tar.gz",
     "maintainer": "@ThibautMelen",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/d0b70cd9/tur/qrcode-barcode-scanner",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/d0b70cd9/tur/qrcode-barcode-scanner/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/d0b70cd9/tur/qrcode-barcode-scanner/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/375ea417/tur/qrcode-barcode-scanner",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/375ea417/tur/qrcode-barcode-scanner/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/375ea417/tur/qrcode-barcode-scanner/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -9378,9 +9378,9 @@
     ],
     "srcurl": "https://download.qt.io/archive/qt/5.15/5.15.19/submodules/qtquickcontrols-everywhere-opensource-src-5.15.19.tar.xz",
     "maintainer": "@CosmyBeyondStars",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/46921dae/tur/qt5-qtquickcontrols",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/46921dae/tur/qt5-qtquickcontrols/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/46921dae/tur/qt5-qtquickcontrols/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/1397b20a/tur/qt5-qtquickcontrols",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/1397b20a/tur/qt5-qtquickcontrols/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/1397b20a/tur/qt5-qtquickcontrols/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": false
@@ -9397,17 +9397,11 @@
     ],
     "srcurl": "https://download.qt.io/archive/qt/5.15/5.15.19/submodules/qtquickcontrols2-everywhere-opensource-src-5.15.19.tar.xz",
     "maintainer": "@CosmyBeyondStars",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/46921dae/tur/qt5-qtquickcontrols2",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/46921dae/tur/qt5-qtquickcontrols2/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/46921dae/tur/qt5-qtquickcontrols2/build.sh",
-    "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/46921dae/tur/qt5-qtquickcontrols2/src-quicktemplates2-accessible-qaccessiblequickpage.cpp.patch",
-      "https://github.com/termux-user-repository/tur/blob/46921dae/tur/qt5-qtquickcontrols2/src-quicktemplates2-accessible-qaccessiblequickpage_p.h.patch"
-    ],
-    "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/46921dae/tur/qt5-qtquickcontrols2/src-quicktemplates2-accessible-qaccessiblequickpage.cpp.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/46921dae/tur/qt5-qtquickcontrols2/src-quicktemplates2-accessible-qaccessiblequickpage_p.h.patch"
-    ],
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/3e1bcefb/tur/qt5-qtquickcontrols2",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/3e1bcefb/tur/qt5-qtquickcontrols2/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/3e1bcefb/tur/qt5-qtquickcontrols2/build.sh",
+    "package_patch_urls": [],
+    "package_patch_raw_urls": [],
     "auto_updated": false
   },
   {
@@ -10433,6 +10427,41 @@
     "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/a73cd7b1/tur/stash/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
+    "auto_updated": true
+  },
+  {
+    "name": "stencilcraft",
+    "version": "0.1.1",
+    "description": "An open-source stencil and cutting-prep application in pure Rust",
+    "homepage": "https://getartcraft.com/apps/stencilcraft",
+    "category": "Graphics",
+    "depends": [
+      "libwayland",
+      "libx11",
+      "libxcb",
+      "libxcursor",
+      "libxi",
+      "libxkbcommon",
+      "libxrandr",
+      "vulkan-loader-generic"
+    ],
+    "srcurl": "https://github.com/storytold/stencilcraft/archive/refs/tags/v0.1.1.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/5a1cffba/tur/stencilcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/5a1cffba/tur/stencilcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/5a1cffba/tur/stencilcraft/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/5a1cffba/tur/stencilcraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/5a1cffba/tur/stencilcraft/craft-system-paths.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/5a1cffba/tur/stencilcraft/no-posix-shm.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/5a1cffba/tur/stencilcraft/vectorcraft-text-termux-fonts.vendor.diff"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/5a1cffba/tur/stencilcraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/5a1cffba/tur/stencilcraft/craft-system-paths.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/5a1cffba/tur/stencilcraft/no-posix-shm.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/5a1cffba/tur/stencilcraft/vectorcraft-text-termux-fonts.vendor.diff"
+    ],
     "auto_updated": true
   },
   {
