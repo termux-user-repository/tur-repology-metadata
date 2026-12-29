@@ -5851,6 +5851,42 @@
     "auto_updated": true
   },
   {
+    "name": "look",
+    "version": "0.7.6",
+    "description": "A keyboard-first, local-first desktop launcher",
+    "homepage": "https://github.com/kunkka19xx/look",
+    "category": "Utility",
+    "depends": [
+      "alsa-lib",
+      "dbus",
+      "fontconfig",
+      "libglvnd",
+      "libwayland",
+      "libx11",
+      "libxcb",
+      "libxkbcommon",
+      "vulkan-loader-generic"
+    ],
+    "srcurl": "https://github.com/kunkka19xx/look/archive/refs/tags/v0.7.6.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/e1176628/tur/look",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/e1176628/tur/look/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/e1176628/tur/look/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/e1176628/tur/look/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/e1176628/tur/look/gpui-32-bit-xid.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/e1176628/tur/look/trash-proc-mounts.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/e1176628/tur/look/wayland-cursor-no-shm.vendor.diff"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e1176628/tur/look/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e1176628/tur/look/gpui-32-bit-xid.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e1176628/tur/look/trash-proc-mounts.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/e1176628/tur/look/wayland-cursor-no-shm.vendor.diff"
+    ],
+    "auto_updated": true
+  },
+  {
     "name": "lure-of-the-temptress",
     "version": "1.1",
     "description": "Classic 2D point and click fantasy adventure game",
@@ -5866,6 +5902,40 @@
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": false
+  },
+  {
+    "name": "mailcraft",
+    "version": "0.19.0",
+    "description": "An open-source mail, calendar, contacts and tasks program written in Rust",
+    "homepage": "https://github.com/UCSLabs/mailcraft",
+    "category": "Internet",
+    "depends": [
+      "libglvnd",
+      "libwayland",
+      "libx11",
+      "libxcb",
+      "libxcursor",
+      "libxi",
+      "libxkbcommon",
+      "libxrandr",
+      "vulkan-loader-generic"
+    ],
+    "srcurl": "https://github.com/UCSLabs/mailcraft/archive/refs/tags/v0.19.0.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/154d1bce/tur/mailcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/154d1bce/tur/mailcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/154d1bce/tur/mailcraft/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/154d1bce/tur/mailcraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/154d1bce/tur/mailcraft/0002-pkcs11-32-bit-salt-length.patch",
+      "https://github.com/termux-user-repository/tur/blob/154d1bce/tur/mailcraft/no-posix-shm.vendor.diff"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/154d1bce/tur/mailcraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/154d1bce/tur/mailcraft/0002-pkcs11-32-bit-salt-length.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/154d1bce/tur/mailcraft/no-posix-shm.vendor.diff"
+    ],
+    "auto_updated": true
   },
   {
     "name": "manaplus",
@@ -7147,6 +7217,39 @@
       "https://raw.githubusercontent.com/termux-user-repository/tur/57de946e/tur/nodejs-24/tools-gyp-pylib-gyp-generator-ninja.py.patch",
       "https://raw.githubusercontent.com/termux-user-repository/tur/57de946e/tur/nodejs-24/tools-v8_gypfiles-toolchain.gypi.patch",
       "https://raw.githubusercontent.com/termux-user-repository/tur/57de946e/tur/nodejs-24/tools-v8_gypfiles-v8.gyp.patch"
+    ],
+    "auto_updated": true
+  },
+  {
+    "name": "notecraft",
+    "version": "0.0.45",
+    "description": "An open-source note-taking and organization app",
+    "homepage": "https://github.com/AlienTechSoftware/notecraft",
+    "category": "Office",
+    "depends": [
+      "libwayland",
+      "libx11",
+      "libxcb",
+      "libxcursor",
+      "libxi",
+      "libxkbcommon",
+      "libxrandr",
+      "vulkan-loader-generic"
+    ],
+    "srcurl": "https://github.com/AlienTechSoftware/notecraft/archive/refs/tags/v0.0.45.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/471412ee/tur/notecraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/471412ee/tur/notecraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/471412ee/tur/notecraft/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/471412ee/tur/notecraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/471412ee/tur/notecraft/fontdb-termux-fonts.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/471412ee/tur/notecraft/no-posix-shm.vendor.diff"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/471412ee/tur/notecraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/471412ee/tur/notecraft/fontdb-termux-fonts.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/471412ee/tur/notecraft/no-posix-shm.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -10342,6 +10445,37 @@
     "auto_updated": false
   },
   {
+    "name": "solidcraft",
+    "version": "0.75.0",
+    "description": "An open-source parametric 3D CAD application built in pure Rust",
+    "homepage": "https://solidcraft.io",
+    "category": "Science",
+    "depends": [
+      "libwayland",
+      "libx11",
+      "libxcb",
+      "libxcursor",
+      "libxi",
+      "libxkbcommon",
+      "libxrandr",
+      "vulkan-loader-generic"
+    ],
+    "srcurl": "https://github.com/tangency-labs/solidcraft/archive/refs/tags/v0.75.0.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/a0888a15/tur/solidcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/a0888a15/tur/solidcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/a0888a15/tur/solidcraft/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/a0888a15/tur/solidcraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/a0888a15/tur/solidcraft/no-posix-shm.vendor.diff"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/a0888a15/tur/solidcraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/a0888a15/tur/solidcraft/no-posix-shm.vendor.diff"
+    ],
+    "auto_updated": true
+  },
+  {
     "name": "solidity-language-server",
     "version": "0.1.38",
     "description": "A fast Solidity language server powered by solc and foundry, written in Rust.",
@@ -10394,6 +10528,40 @@
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": false
+  },
+  {
+    "name": "soundcraft",
+    "version": "0.21.0",
+    "description": "An open-source digital audio workstation in pure Rust",
+    "homepage": "https://getartcraft.com/apps/soundcraft",
+    "category": "Multimedia",
+    "depends": [
+      "alsa-lib",
+      "libwayland",
+      "libx11",
+      "libxcb",
+      "libxcursor",
+      "libxi",
+      "libxkbcommon",
+      "libxrandr",
+      "vulkan-loader-generic"
+    ],
+    "srcurl": "https://github.com/storytold/soundcraft/archive/refs/tags/v0.21.0.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/79190c14/tur/soundcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/79190c14/tur/soundcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/79190c14/tur/soundcraft/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/79190c14/tur/soundcraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/79190c14/tur/soundcraft/craft-system-paths.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/79190c14/tur/soundcraft/no-posix-shm.vendor.diff"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/79190c14/tur/soundcraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/79190c14/tur/soundcraft/craft-system-paths.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/79190c14/tur/soundcraft/no-posix-shm.vendor.diff"
+    ],
+    "auto_updated": true
   },
   {
     "name": "sqawk",
