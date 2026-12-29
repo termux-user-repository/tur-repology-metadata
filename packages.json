@@ -2175,17 +2175,17 @@
   },
   {
     "name": "ddns-go",
-    "version": "6.18.5",
+    "version": "7.0.2",
     "description": "A simple, easy-to-use ddns service",
     "homepage": "https://github.com/jeessy2/ddns-go",
     "depends": [
       "libc++"
     ],
-    "srcurl": "https://github.com/jeessy2/ddns-go/archive/refs/tags/v6.18.5.tar.gz",
+    "srcurl": "https://github.com/jeessy2/ddns-go/archive/refs/tags/v7.0.2.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/336cfb70/tur/ddns-go",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/336cfb70/tur/ddns-go/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/336cfb70/tur/ddns-go/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/d7127d94/tur/ddns-go",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/d7127d94/tur/ddns-go/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/d7127d94/tur/ddns-go/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -7459,23 +7459,23 @@
   },
   {
     "name": "officecli",
-    "version": "1.0.167",
+    "version": "1.0.169",
     "description": "CLI for reading and writing Office documents (.docx, .xlsx, .pptx) via a document DOM API",
     "homepage": "https://officecli.ai",
     "depends": [
       "dotnet-host",
       "dotnet-runtime-10.0"
     ],
-    "srcurl": "https://github.com/iOfficeAI/OfficeCLI/archive/refs/tags/v1.0.167.tar.gz",
+    "srcurl": "https://github.com/iOfficeAI/OfficeCLI/archive/refs/tags/v1.0.169.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/97e55847/tur/officecli",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/97e55847/tur/officecli/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/97e55847/tur/officecli/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/31e4e0e3/tur/officecli",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/31e4e0e3/tur/officecli/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/31e4e0e3/tur/officecli/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/97e55847/tur/officecli/0001-detect-termux-package-manager.patch"
+      "https://github.com/termux-user-repository/tur/blob/31e4e0e3/tur/officecli/0001-detect-termux-package-manager.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/97e55847/tur/officecli/0001-detect-termux-package-manager.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/31e4e0e3/tur/officecli/0001-detect-termux-package-manager.patch"
     ],
     "auto_updated": true
   },
@@ -10119,7 +10119,7 @@
   },
   {
     "name": "rustcord",
-    "version": "0.4.62",
+    "version": "0.4.63",
     "description": "Lightweight native Discord client written in Rust",
     "homepage": "https://github.com/VRonGitHub/RustCord",
     "category": "Communication",
@@ -10146,34 +10146,34 @@
       "pulseaudio",
       "webkit2gtk-4.1"
     ],
-    "srcurl": "https://github.com/VRonGitHub/RustCord/archive/refs/tags/v0.4.62.tar.gz",
+    "srcurl": "https://github.com/VRonGitHub/RustCord/archive/refs/tags/v0.4.63.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/36e103c8/tur/rustcord",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/36e103c8/tur/rustcord/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/36e103c8/tur/rustcord/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/9b32a242/tur/rustcord",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/9b32a242/tur/rustcord/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/9b32a242/tur/rustcord/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/36e103c8/tur/rustcord/0001-abstract-socket-trait.patch",
-      "https://github.com/termux-user-repository/tur/blob/36e103c8/tur/rustcord/0002-libpulse-soname.patch",
-      "https://github.com/termux-user-repository/tur/blob/36e103c8/tur/rustcord/0003-rpc-tmp-dir.patch",
-      "https://github.com/termux-user-repository/tur/blob/36e103c8/tur/rustcord/arboard.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/36e103c8/tur/rustcord/glutin.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/36e103c8/tur/rustcord/secret-service.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/36e103c8/tur/rustcord/wayland-cursor.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/36e103c8/tur/rustcord/webbrowser.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/36e103c8/tur/rustcord/wry-build.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/36e103c8/tur/rustcord/x11rb-protocol.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/9b32a242/tur/rustcord/0001-abstract-socket-trait.patch",
+      "https://github.com/termux-user-repository/tur/blob/9b32a242/tur/rustcord/0002-libpulse-soname.patch",
+      "https://github.com/termux-user-repository/tur/blob/9b32a242/tur/rustcord/0003-rpc-tmp-dir.patch",
+      "https://github.com/termux-user-repository/tur/blob/9b32a242/tur/rustcord/arboard.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/9b32a242/tur/rustcord/glutin.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/9b32a242/tur/rustcord/secret-service.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/9b32a242/tur/rustcord/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/9b32a242/tur/rustcord/webbrowser.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/9b32a242/tur/rustcord/wry-build.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/9b32a242/tur/rustcord/x11rb-protocol.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/36e103c8/tur/rustcord/0001-abstract-socket-trait.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/36e103c8/tur/rustcord/0002-libpulse-soname.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/36e103c8/tur/rustcord/0003-rpc-tmp-dir.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/36e103c8/tur/rustcord/arboard.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/36e103c8/tur/rustcord/glutin.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/36e103c8/tur/rustcord/secret-service.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/36e103c8/tur/rustcord/wayland-cursor.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/36e103c8/tur/rustcord/webbrowser.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/36e103c8/tur/rustcord/wry-build.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/36e103c8/tur/rustcord/x11rb-protocol.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9b32a242/tur/rustcord/0001-abstract-socket-trait.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9b32a242/tur/rustcord/0002-libpulse-soname.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9b32a242/tur/rustcord/0003-rpc-tmp-dir.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9b32a242/tur/rustcord/arboard.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9b32a242/tur/rustcord/glutin.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9b32a242/tur/rustcord/secret-service.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9b32a242/tur/rustcord/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9b32a242/tur/rustcord/webbrowser.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9b32a242/tur/rustcord/wry-build.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/9b32a242/tur/rustcord/x11rb-protocol.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -10586,7 +10586,7 @@
   },
   {
     "name": "solidcraft",
-    "version": "0.75.0",
+    "version": "0.76.0",
     "description": "An open-source parametric 3D CAD application built in pure Rust",
     "homepage": "https://solidcraft.io",
     "category": "Science",
@@ -10600,18 +10600,18 @@
       "libxrandr",
       "vulkan-loader-generic"
     ],
-    "srcurl": "https://github.com/tangency-labs/solidcraft/archive/refs/tags/v0.75.0.tar.gz",
+    "srcurl": "https://github.com/tangency-labs/solidcraft/archive/refs/tags/v0.76.0.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/a0888a15/tur/solidcraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/a0888a15/tur/solidcraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/a0888a15/tur/solidcraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/55eb7026/tur/solidcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/55eb7026/tur/solidcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/55eb7026/tur/solidcraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/a0888a15/tur/solidcraft/0001-point-system-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/a0888a15/tur/solidcraft/no-posix-shm.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/55eb7026/tur/solidcraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/55eb7026/tur/solidcraft/no-posix-shm.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/a0888a15/tur/solidcraft/0001-point-system-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/a0888a15/tur/solidcraft/no-posix-shm.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/55eb7026/tur/solidcraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/55eb7026/tur/solidcraft/no-posix-shm.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -10677,6 +10677,7 @@
     "category": "Multimedia",
     "depends": [
       "alsa-lib",
+      "alsa-plugins",
       "libwayland",
       "libx11",
       "libxcb",
@@ -10684,22 +10685,23 @@
       "libxi",
       "libxkbcommon",
       "libxrandr",
+      "pulseaudio",
       "vulkan-loader-generic"
     ],
     "srcurl": "https://github.com/storytold/soundcraft/archive/refs/tags/v0.21.0.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/79190c14/tur/soundcraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/79190c14/tur/soundcraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/79190c14/tur/soundcraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/55eb7026/tur/soundcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/55eb7026/tur/soundcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/55eb7026/tur/soundcraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/79190c14/tur/soundcraft/0001-point-system-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/79190c14/tur/soundcraft/craft-system-paths.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/79190c14/tur/soundcraft/no-posix-shm.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/55eb7026/tur/soundcraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/55eb7026/tur/soundcraft/craft-system-paths.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/55eb7026/tur/soundcraft/no-posix-shm.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/79190c14/tur/soundcraft/0001-point-system-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/79190c14/tur/soundcraft/craft-system-paths.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/79190c14/tur/soundcraft/no-posix-shm.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/55eb7026/tur/soundcraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/55eb7026/tur/soundcraft/craft-system-paths.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/55eb7026/tur/soundcraft/no-posix-shm.vendor.diff"
     ],
     "auto_updated": true
   },
