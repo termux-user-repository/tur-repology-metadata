@@ -10087,15 +10087,15 @@
   },
   {
     "name": "rumdl",
-    "version": "0.4.4",
+    "version": "0.4.5",
     "description": "Markdown Linter and Formatter written in Rust",
     "homepage": "https://github.com/rvben/rumdl",
     "depends": [],
-    "srcurl": "https://github.com/rvben/rumdl/archive/refs/tags/v0.4.4.tar.gz",
+    "srcurl": "https://github.com/rvben/rumdl/archive/refs/tags/v0.4.5.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/3855a28b/tur/rumdl",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/3855a28b/tur/rumdl/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/3855a28b/tur/rumdl/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/b2266d18/tur/rumdl",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/b2266d18/tur/rumdl/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/b2266d18/tur/rumdl/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -10366,7 +10366,7 @@
   },
   {
     "name": "serein",
-    "version": "1.0.0-nightly.20261227.147",
+    "version": "1.0.0-nightly.20261229.149",
     "description": "Lightweight native Discord client written in Rust",
     "homepage": "https://github.com/ViceVerse-cz/Serein",
     "category": "Communication",
@@ -10392,24 +10392,24 @@
       "vulkan-loader-generic",
       "webkitgtk-6.0"
     ],
-    "srcurl": "https://github.com/ViceVerse-cz/Serein/archive/refs/tags/v1.0.0-nightly.20261227.147.tar.gz",
+    "srcurl": "https://github.com/ViceVerse-cz/Serein/archive/refs/tags/v1.0.0-nightly.20261229.149.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/7d2ecdf5/tur/serein",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/7d2ecdf5/tur/serein/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/7d2ecdf5/tur/serein/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/6ef57397/tur/serein",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/6ef57397/tur/serein/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/6ef57397/tur/serein/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/7d2ecdf5/tur/serein/0001-fix-hardcoded-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/7d2ecdf5/tur/serein/0002-package-manager-update-hint.patch",
-      "https://github.com/termux-user-repository/tur/blob/7d2ecdf5/tur/serein/0003-renameat2-syscall.patch",
-      "https://github.com/termux-user-repository/tur/blob/7d2ecdf5/tur/serein/wayland-cursor.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/7d2ecdf5/tur/serein/x11rb-protocol.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/6ef57397/tur/serein/0001-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/6ef57397/tur/serein/0002-package-manager-update-hint.patch",
+      "https://github.com/termux-user-repository/tur/blob/6ef57397/tur/serein/0003-renameat2-syscall.patch",
+      "https://github.com/termux-user-repository/tur/blob/6ef57397/tur/serein/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/6ef57397/tur/serein/x11rb-protocol.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/7d2ecdf5/tur/serein/0001-fix-hardcoded-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/7d2ecdf5/tur/serein/0002-package-manager-update-hint.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/7d2ecdf5/tur/serein/0003-renameat2-syscall.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/7d2ecdf5/tur/serein/wayland-cursor.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/7d2ecdf5/tur/serein/x11rb-protocol.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6ef57397/tur/serein/0001-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6ef57397/tur/serein/0002-package-manager-update-hint.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6ef57397/tur/serein/0003-renameat2-syscall.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6ef57397/tur/serein/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/6ef57397/tur/serein/x11rb-protocol.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -10586,7 +10586,7 @@
   },
   {
     "name": "solidcraft",
-    "version": "0.76.0",
+    "version": "0.77.0",
     "description": "An open-source parametric 3D CAD application built in pure Rust",
     "homepage": "https://solidcraft.io",
     "category": "Science",
@@ -10600,18 +10600,18 @@
       "libxrandr",
       "vulkan-loader-generic"
     ],
-    "srcurl": "https://github.com/tangency-labs/solidcraft/archive/refs/tags/v0.76.0.tar.gz",
+    "srcurl": "https://github.com/tangency-labs/solidcraft/archive/refs/tags/v0.77.0.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/55eb7026/tur/solidcraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/55eb7026/tur/solidcraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/55eb7026/tur/solidcraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/d3a373e2/tur/solidcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/d3a373e2/tur/solidcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/d3a373e2/tur/solidcraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/55eb7026/tur/solidcraft/0001-point-system-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/55eb7026/tur/solidcraft/no-posix-shm.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/d3a373e2/tur/solidcraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/d3a373e2/tur/solidcraft/no-posix-shm.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/55eb7026/tur/solidcraft/0001-point-system-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/55eb7026/tur/solidcraft/no-posix-shm.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d3a373e2/tur/solidcraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/d3a373e2/tur/solidcraft/no-posix-shm.vendor.diff"
     ],
     "auto_updated": true
   },
