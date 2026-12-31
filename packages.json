@@ -1944,29 +1944,29 @@
   },
   {
     "name": "croft",
-    "version": "0.2.314",
+    "version": "0.2.351",
     "description": "VSCode-style TUI written in Rust",
     "homepage": "https://croft.software",
     "category": "Development",
     "depends": [],
-    "srcurl": "https://github.com/vitali87/croft/archive/refs/tags/v0.2.314.tar.gz",
+    "srcurl": "https://github.com/vitali87/croft/archive/refs/tags/v0.2.351.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/e58887bf/tur/croft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/e58887bf/tur/croft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/e58887bf/tur/croft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/10a1ceb1/tur/croft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/10a1ceb1/tur/croft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/10a1ceb1/tur/croft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/e58887bf/tur/croft/0001-android-clipboard.patch",
-      "https://github.com/termux-user-repository/tur/blob/e58887bf/tur/croft/0002-fix-hardcoded-paths.patch",
-      "https://github.com/termux-user-repository/tur/blob/e58887bf/tur/croft/0003-disable-update-check.patch",
-      "https://github.com/termux-user-repository/tur/blob/e58887bf/tur/croft/0004-fix-rlimit-32bit.patch",
-      "https://github.com/termux-user-repository/tur/blob/e58887bf/tur/croft/fontdb.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/10a1ceb1/tur/croft/0001-android-clipboard.patch",
+      "https://github.com/termux-user-repository/tur/blob/10a1ceb1/tur/croft/0002-fix-hardcoded-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/10a1ceb1/tur/croft/0003-disable-update-check.patch",
+      "https://github.com/termux-user-repository/tur/blob/10a1ceb1/tur/croft/0004-fix-rlimit-32bit.patch",
+      "https://github.com/termux-user-repository/tur/blob/10a1ceb1/tur/croft/fontdb.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e58887bf/tur/croft/0001-android-clipboard.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e58887bf/tur/croft/0002-fix-hardcoded-paths.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e58887bf/tur/croft/0003-disable-update-check.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e58887bf/tur/croft/0004-fix-rlimit-32bit.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/e58887bf/tur/croft/fontdb.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/10a1ceb1/tur/croft/0001-android-clipboard.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/10a1ceb1/tur/croft/0002-fix-hardcoded-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/10a1ceb1/tur/croft/0003-disable-update-check.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/10a1ceb1/tur/croft/0004-fix-rlimit-32bit.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/10a1ceb1/tur/croft/fontdb.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -2175,17 +2175,17 @@
   },
   {
     "name": "ddns-go",
-    "version": "7.0.3",
+    "version": "7.0.5",
     "description": "A simple, easy-to-use ddns service",
     "homepage": "https://github.com/jeessy2/ddns-go",
     "depends": [
       "libc++"
     ],
-    "srcurl": "https://github.com/jeessy2/ddns-go/archive/refs/tags/v7.0.3.tar.gz",
+    "srcurl": "https://github.com/jeessy2/ddns-go/archive/refs/tags/v7.0.5.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/0ca03711/tur/ddns-go",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/0ca03711/tur/ddns-go/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/0ca03711/tur/ddns-go/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c187ce1e/tur/ddns-go",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c187ce1e/tur/ddns-go/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c187ce1e/tur/ddns-go/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -6310,7 +6310,7 @@
   },
   {
     "name": "mistral-vibe",
-    "version": "3.2.9",
+    "version": "3.2.10",
     "description": "Minimal CLI coding agent by Mistral",
     "homepage": "https://github.com/mistralai/mistral-vibe",
     "depends": [
@@ -6319,26 +6319,26 @@
       "openssl",
       "python"
     ],
-    "srcurl": "https://files.pythonhosted.org/packages/source/m/mistral-vibe/mistral_vibe-3.2.9.tar.gz",
+    "srcurl": "https://files.pythonhosted.org/packages/source/m/mistral-vibe/mistral_vibe-3.2.10.tar.gz",
     "maintainer": "@IntinteDAO",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/d487f0ea/tur/mistral-vibe",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/d487f0ea/tur/mistral-vibe/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/d487f0ea/tur/mistral-vibe/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/dee22b68/tur/mistral-vibe",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/dee22b68/tur/mistral-vibe/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/dee22b68/tur/mistral-vibe/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/d487f0ea/tur/mistral-vibe/deno-core-android-errno_location.diff",
-      "https://github.com/termux-user-repository/tur/blob/d487f0ea/tur/mistral-vibe/rust-cc-allow-warnings.diff",
-      "https://github.com/termux-user-repository/tur/blob/d487f0ea/tur/mistral-vibe/rust-cc-do-not-concatenate-all-the-CFLAGS.diff",
-      "https://github.com/termux-user-repository/tur/blob/d487f0ea/tur/mistral-vibe/v8-patches/0001-unset-BINDGEN_EXTRA_CLANG_ARGS-in-v8_s-bindgen.patch",
-      "https://github.com/termux-user-repository/tur/blob/d487f0ea/tur/mistral-vibe/v8-patches/0002-install-sysroot.patch",
-      "https://github.com/termux-user-repository/tur/blob/d487f0ea/tur/mistral-vibe/v8-patches/0003-allow-custom-ndk.patch"
+      "https://github.com/termux-user-repository/tur/blob/dee22b68/tur/mistral-vibe/deno-core-android-errno_location.diff",
+      "https://github.com/termux-user-repository/tur/blob/dee22b68/tur/mistral-vibe/rust-cc-allow-warnings.diff",
+      "https://github.com/termux-user-repository/tur/blob/dee22b68/tur/mistral-vibe/rust-cc-do-not-concatenate-all-the-CFLAGS.diff",
+      "https://github.com/termux-user-repository/tur/blob/dee22b68/tur/mistral-vibe/v8-patches/0001-unset-BINDGEN_EXTRA_CLANG_ARGS-in-v8_s-bindgen.patch",
+      "https://github.com/termux-user-repository/tur/blob/dee22b68/tur/mistral-vibe/v8-patches/0002-install-sysroot.patch",
+      "https://github.com/termux-user-repository/tur/blob/dee22b68/tur/mistral-vibe/v8-patches/0003-allow-custom-ndk.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d487f0ea/tur/mistral-vibe/deno-core-android-errno_location.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d487f0ea/tur/mistral-vibe/rust-cc-allow-warnings.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d487f0ea/tur/mistral-vibe/rust-cc-do-not-concatenate-all-the-CFLAGS.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d487f0ea/tur/mistral-vibe/v8-patches/0001-unset-BINDGEN_EXTRA_CLANG_ARGS-in-v8_s-bindgen.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d487f0ea/tur/mistral-vibe/v8-patches/0002-install-sysroot.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d487f0ea/tur/mistral-vibe/v8-patches/0003-allow-custom-ndk.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/dee22b68/tur/mistral-vibe/deno-core-android-errno_location.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/dee22b68/tur/mistral-vibe/rust-cc-allow-warnings.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/dee22b68/tur/mistral-vibe/rust-cc-do-not-concatenate-all-the-CFLAGS.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/dee22b68/tur/mistral-vibe/v8-patches/0001-unset-BINDGEN_EXTRA_CLANG_ARGS-in-v8_s-bindgen.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/dee22b68/tur/mistral-vibe/v8-patches/0002-install-sysroot.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/dee22b68/tur/mistral-vibe/v8-patches/0003-allow-custom-ndk.patch"
     ],
     "auto_updated": true
   },
