@@ -3367,7 +3367,7 @@
   },
   {
     "name": "ffdec",
-    "version": "26.6.0",
+    "version": "26.7.0",
     "description": "JPEXS Free Flash Decompiler",
     "homepage": "https://github.com/jindrapetrik/jpexs-decompiler",
     "depends": [
@@ -3376,14 +3376,14 @@
     ],
     "srcurl": "git+https://github.com/jindrapetrik/jpexs-decompiler",
     "maintainer": "@CosmyBeyondStars",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/1e24ace6/tur/ffdec",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/1e24ace6/tur/ffdec/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/1e24ace6/tur/ffdec/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/b54f7ddc/tur/ffdec",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/b54f7ddc/tur/ffdec/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/b54f7ddc/tur/ffdec/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/1e24ace6/tur/ffdec/fix-paths.patch"
+      "https://github.com/termux-user-repository/tur/blob/b54f7ddc/tur/ffdec/fix-paths.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/1e24ace6/tur/ffdec/fix-paths.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/b54f7ddc/tur/ffdec/fix-paths.patch"
     ],
     "auto_updated": true
   },
@@ -6788,7 +6788,7 @@
   },
   {
     "name": "netron",
-    "version": "9.4.2",
+    "version": "9.4.3",
     "description": "Visualizer for neural network, deep learning and machine learning models",
     "homepage": "https://netron.app",
     "category": "Science",
@@ -6796,18 +6796,18 @@
       "electron43",
       "libx11"
     ],
-    "srcurl": "https://github.com/lutzroeder/netron/archive/refs/tags/v9.4.2.tar.gz",
+    "srcurl": "https://github.com/lutzroeder/netron/archive/refs/tags/v9.4.3.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/d5a781a6/tur/netron",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/d5a781a6/tur/netron/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/d5a781a6/tur/netron/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/1976bd57/tur/netron",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/1976bd57/tur/netron/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/1976bd57/tur/netron/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/d5a781a6/tur/netron/0001-disable-update-check.patch",
-      "https://github.com/termux-user-repository/tur/blob/d5a781a6/tur/netron/0002-drop-publish-config.patch"
+      "https://github.com/termux-user-repository/tur/blob/1976bd57/tur/netron/0001-disable-update-check.patch",
+      "https://github.com/termux-user-repository/tur/blob/1976bd57/tur/netron/0002-drop-publish-config.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d5a781a6/tur/netron/0001-disable-update-check.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/d5a781a6/tur/netron/0002-drop-publish-config.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/1976bd57/tur/netron/0001-disable-update-check.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/1976bd57/tur/netron/0002-drop-publish-config.patch"
     ],
     "auto_updated": true
   },
@@ -7362,7 +7362,7 @@
   },
   {
     "name": "notecraft",
-    "version": "0.0.45",
+    "version": "0.0.46",
     "description": "An open-source note-taking and organization app",
     "homepage": "https://github.com/AlienTechSoftware/notecraft",
     "category": "Office",
@@ -7376,20 +7376,20 @@
       "libxrandr",
       "vulkan-loader-generic"
     ],
-    "srcurl": "https://github.com/AlienTechSoftware/notecraft/archive/refs/tags/v0.0.45.tar.gz",
+    "srcurl": "https://github.com/AlienTechSoftware/notecraft/archive/refs/tags/v0.0.46.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/471412ee/tur/notecraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/471412ee/tur/notecraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/471412ee/tur/notecraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/cf59ed8e/tur/notecraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/cf59ed8e/tur/notecraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/cf59ed8e/tur/notecraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/471412ee/tur/notecraft/0001-point-system-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/471412ee/tur/notecraft/fontdb-termux-fonts.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/471412ee/tur/notecraft/no-posix-shm.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/cf59ed8e/tur/notecraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/cf59ed8e/tur/notecraft/fontdb-termux-fonts.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/cf59ed8e/tur/notecraft/no-posix-shm.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/471412ee/tur/notecraft/0001-point-system-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/471412ee/tur/notecraft/fontdb-termux-fonts.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/471412ee/tur/notecraft/no-posix-shm.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/cf59ed8e/tur/notecraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/cf59ed8e/tur/notecraft/fontdb-termux-fonts.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/cf59ed8e/tur/notecraft/no-posix-shm.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -10227,7 +10227,7 @@
   },
   {
     "name": "rustcord",
-    "version": "0.4.66",
+    "version": "0.4.67",
     "description": "Lightweight native Discord client written in Rust",
     "homepage": "https://github.com/VRonGitHub/RustCord",
     "category": "Communication",
@@ -10254,32 +10254,32 @@
       "pulseaudio",
       "webkit2gtk-4.1"
     ],
-    "srcurl": "https://github.com/VRonGitHub/RustCord/archive/refs/tags/v0.4.66.tar.gz",
+    "srcurl": "https://github.com/VRonGitHub/RustCord/archive/refs/tags/v0.4.67.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/c90e50cd/tur/rustcord",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/c90e50cd/tur/rustcord/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/c90e50cd/tur/rustcord/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/677a37e1/tur/rustcord",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/677a37e1/tur/rustcord/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/677a37e1/tur/rustcord/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/c90e50cd/tur/rustcord/0001-abstract-socket-trait.patch",
-      "https://github.com/termux-user-repository/tur/blob/c90e50cd/tur/rustcord/0002-libpulse-soname.patch",
-      "https://github.com/termux-user-repository/tur/blob/c90e50cd/tur/rustcord/0003-rpc-tmp-dir.patch",
-      "https://github.com/termux-user-repository/tur/blob/c90e50cd/tur/rustcord/glutin.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/c90e50cd/tur/rustcord/secret-service.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/c90e50cd/tur/rustcord/wayland-cursor.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/c90e50cd/tur/rustcord/webbrowser.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/c90e50cd/tur/rustcord/wry-build.vendor.diff",
-      "https://github.com/termux-user-repository/tur/blob/c90e50cd/tur/rustcord/x11rb-protocol.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/677a37e1/tur/rustcord/0001-abstract-socket-trait.patch",
+      "https://github.com/termux-user-repository/tur/blob/677a37e1/tur/rustcord/0002-libpulse-soname.patch",
+      "https://github.com/termux-user-repository/tur/blob/677a37e1/tur/rustcord/0003-rpc-tmp-dir.patch",
+      "https://github.com/termux-user-repository/tur/blob/677a37e1/tur/rustcord/glutin.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/677a37e1/tur/rustcord/secret-service.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/677a37e1/tur/rustcord/wayland-cursor.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/677a37e1/tur/rustcord/webbrowser.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/677a37e1/tur/rustcord/wry-build.vendor.diff",
+      "https://github.com/termux-user-repository/tur/blob/677a37e1/tur/rustcord/x11rb-protocol.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c90e50cd/tur/rustcord/0001-abstract-socket-trait.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c90e50cd/tur/rustcord/0002-libpulse-soname.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c90e50cd/tur/rustcord/0003-rpc-tmp-dir.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c90e50cd/tur/rustcord/glutin.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c90e50cd/tur/rustcord/secret-service.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c90e50cd/tur/rustcord/wayland-cursor.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c90e50cd/tur/rustcord/webbrowser.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c90e50cd/tur/rustcord/wry-build.vendor.diff",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/c90e50cd/tur/rustcord/x11rb-protocol.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/677a37e1/tur/rustcord/0001-abstract-socket-trait.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/677a37e1/tur/rustcord/0002-libpulse-soname.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/677a37e1/tur/rustcord/0003-rpc-tmp-dir.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/677a37e1/tur/rustcord/glutin.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/677a37e1/tur/rustcord/secret-service.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/677a37e1/tur/rustcord/wayland-cursor.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/677a37e1/tur/rustcord/webbrowser.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/677a37e1/tur/rustcord/wry-build.vendor.diff",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/677a37e1/tur/rustcord/x11rb-protocol.vendor.diff"
     ],
     "auto_updated": true
   },
