@@ -482,7 +482,7 @@
   },
   {
     "name": "archisteamfarm",
-    "version": "7.0.0.12",
+    "version": "7.0.1.10",
     "description": "C# application that allows you to farm steam cards using multiple steam accounts simultaneously",
     "homepage": "https://github.com/JustArchiNET/ArchiSteamFarm",
     "depends": [
@@ -492,14 +492,14 @@
     ],
     "srcurl": "git+https://github.com/JustArchiNET/ArchiSteamFarm",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/93bd5424/tur/archisteamfarm",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/93bd5424/tur/archisteamfarm/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/93bd5424/tur/archisteamfarm/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/580d7cb0/tur/archisteamfarm",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/580d7cb0/tur/archisteamfarm/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/580d7cb0/tur/archisteamfarm/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/93bd5424/tur/archisteamfarm/cc.sh.patch"
+      "https://github.com/termux-user-repository/tur/blob/580d7cb0/tur/archisteamfarm/cc.sh.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/93bd5424/tur/archisteamfarm/cc.sh.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/580d7cb0/tur/archisteamfarm/cc.sh.patch"
     ],
     "auto_updated": true
   },
@@ -1113,6 +1113,39 @@
     ],
     "package_patch_raw_urls": [
       "https://raw.githubusercontent.com/termux-user-repository/tur/5b4c0b70/tur/blockbench/0001-skip-electron-fuses-and-color-picker.patch"
+    ],
+    "auto_updated": true
+  },
+  {
+    "name": "blood",
+    "version": "0.0.30",
+    "description": "A general-purpose programming language that compiles to native code and WebAssembly",
+    "homepage": "https://blood-lang.org",
+    "category": "Development",
+    "depends": [
+      "clang",
+      "lld"
+    ],
+    "srcurl": "https://github.com/anomalyco/blood/archive/refs/tags/v0.0.30.tar.gz",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/601d6b18/tur/blood",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/601d6b18/tur/blood/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/601d6b18/tur/blood/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/601d6b18/tur/blood/0001-host-target-android.patch",
+      "https://github.com/termux-user-repository/tur/blob/601d6b18/tur/blood/0002-use-prefix-clang.patch",
+      "https://github.com/termux-user-repository/tur/blob/601d6b18/tur/blood/0003-fix-tmp-paths.patch",
+      "https://github.com/termux-user-repository/tur/blob/601d6b18/tur/blood/0004-fix-bionic-missing-symbols.patch",
+      "https://github.com/termux-user-repository/tur/blob/601d6b18/tur/blood/0005-fix-faccessat-and-hardlink.patch",
+      "https://github.com/termux-user-repository/tur/blob/601d6b18/tur/blood/0006-fix-cache-root-and-run-staging.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/601d6b18/tur/blood/0001-host-target-android.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/601d6b18/tur/blood/0002-use-prefix-clang.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/601d6b18/tur/blood/0003-fix-tmp-paths.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/601d6b18/tur/blood/0004-fix-bionic-missing-symbols.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/601d6b18/tur/blood/0005-fix-faccessat-and-hardlink.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/601d6b18/tur/blood/0006-fix-cache-root-and-run-staging.patch"
     ],
     "auto_updated": true
   },
@@ -2208,17 +2241,17 @@
   },
   {
     "name": "ddns-go",
-    "version": "7.0.8",
+    "version": "7.0.9",
     "description": "A simple, easy-to-use ddns service",
     "homepage": "https://github.com/jeessy2/ddns-go",
     "depends": [
       "libc++"
     ],
-    "srcurl": "https://github.com/jeessy2/ddns-go/archive/refs/tags/v7.0.8.tar.gz",
+    "srcurl": "https://github.com/jeessy2/ddns-go/archive/refs/tags/v7.0.9.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/ed24f9c8/tur/ddns-go",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/ed24f9c8/tur/ddns-go/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/ed24f9c8/tur/ddns-go/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/25769ece/tur/ddns-go",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/25769ece/tur/ddns-go/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/25769ece/tur/ddns-go/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
@@ -4711,6 +4744,32 @@
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
+  },
+  {
+    "name": "ibus-avro",
+    "version": "1.2+p20260125",
+    "description": "Avro Phonetic Bangla input method for IBus",
+    "homepage": "https://github.com/sarim/ibus-avro",
+    "category": "Utilities",
+    "depends": [
+      "gjs",
+      "glib",
+      "gtk3",
+      "ibus",
+      "libdbusmenu-gtk3"
+    ],
+    "srcurl": "git+https://github.com/sarim/ibus-avro",
+    "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/3219f435/tur/ibus-avro",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/3219f435/tur/ibus-avro/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/3219f435/tur/ibus-avro/build.sh",
+    "package_patch_urls": [
+      "https://github.com/termux-user-repository/tur/blob/3219f435/tur/ibus-avro/0001-fix-hardcoded-paths.patch"
+    ],
+    "package_patch_raw_urls": [
+      "https://raw.githubusercontent.com/termux-user-repository/tur/3219f435/tur/ibus-avro/0001-fix-hardcoded-paths.patch"
+    ],
+    "auto_updated": false
   },
   {
     "name": "icebreaker",
@@ -10692,7 +10751,7 @@
   },
   {
     "name": "solidcraft",
-    "version": "0.78.0",
+    "version": "0.79.0",
     "description": "An open-source parametric 3D CAD application built in pure Rust",
     "homepage": "https://solidcraft.io",
     "category": "Science",
@@ -10706,18 +10765,18 @@
       "libxrandr",
       "vulkan-loader-generic"
     ],
-    "srcurl": "https://github.com/tangency-labs/solidcraft/archive/refs/tags/v0.78.0.tar.gz",
+    "srcurl": "https://github.com/tangency-labs/solidcraft/archive/refs/tags/v0.79.0.tar.gz",
     "maintainer": "Gouranga Das Samrat <gouranga.das.khulna@gmail.com>",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/ed5552bb/tur/solidcraft",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/ed5552bb/tur/solidcraft/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/ed5552bb/tur/solidcraft/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/36dd2e73/tur/solidcraft",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/36dd2e73/tur/solidcraft/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/36dd2e73/tur/solidcraft/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/ed5552bb/tur/solidcraft/0001-point-system-paths-at-prefix.patch",
-      "https://github.com/termux-user-repository/tur/blob/ed5552bb/tur/solidcraft/no-posix-shm.vendor.diff"
+      "https://github.com/termux-user-repository/tur/blob/36dd2e73/tur/solidcraft/0001-point-system-paths-at-prefix.patch",
+      "https://github.com/termux-user-repository/tur/blob/36dd2e73/tur/solidcraft/no-posix-shm.vendor.diff"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/ed5552bb/tur/solidcraft/0001-point-system-paths-at-prefix.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/ed5552bb/tur/solidcraft/no-posix-shm.vendor.diff"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/36dd2e73/tur/solidcraft/0001-point-system-paths-at-prefix.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/36dd2e73/tur/solidcraft/no-posix-shm.vendor.diff"
     ],
     "auto_updated": true
   },
@@ -11618,14 +11677,14 @@
     ],
     "srcurl": "git+https://gitlab.freedesktop.org/virgl/virglrenderer",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/4361cbcc/tur/virglrenderer-mesa-zink",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/4361cbcc/tur/virglrenderer-mesa-zink/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/4361cbcc/tur/virglrenderer-mesa-zink/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/2f326864/tur/virglrenderer-mesa-zink",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/2f326864/tur/virglrenderer-mesa-zink/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/2f326864/tur/virglrenderer-mesa-zink/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/4361cbcc/tur/virglrenderer-mesa-zink/vtest-vtest_protocol.h.patch"
+      "https://github.com/termux-user-repository/tur/blob/2f326864/tur/virglrenderer-mesa-zink/vtest-vtest_protocol.h.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/4361cbcc/tur/virglrenderer-mesa-zink/vtest-vtest_protocol.h.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/2f326864/tur/virglrenderer-mesa-zink/vtest-vtest_protocol.h.patch"
     ],
     "auto_updated": false
   },
@@ -13235,7 +13294,7 @@
     "auto_updated": false
   },
   {
-    "name": "libgpr",
+    "name": "libgnatprj",
     "version": "25.0.0",
     "description": "Ada library to handle GPRbuild project files",
     "homepage": "https://github.com/AdaCore/gprbuild",
@@ -13244,18 +13303,20 @@
     ],
     "srcurl": "https://github.com/AdaCore/gprbuild/archive/refs/tags/v25.0.0.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/7532b152/tur-on-device/libgpr",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/7532b152/tur-on-device/libgpr/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/7532b152/tur-on-device/libgpr/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/ef28b3fe/tur-on-device/libgnatprj",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/ef28b3fe/tur-on-device/libgnatprj/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/ef28b3fe/tur-on-device/libgnatprj/build.sh",
     "package_patch_urls": [
-      "https://github.com/termux-user-repository/tur/blob/7532b152/tur-on-device/libgpr/0001-fix-lib-dir.patch",
-      "https://github.com/termux-user-repository/tur/blob/7532b152/tur-on-device/libgpr/0002-do-not-use-versioned-gnat-libs.patch",
-      "https://github.com/termux-user-repository/tur/blob/7532b152/tur-on-device/libgpr/0003-do-not-use-which.patch"
+      "https://github.com/termux-user-repository/tur/blob/ef28b3fe/tur-on-device/libgnatprj/0001-fix-lib-dir.patch",
+      "https://github.com/termux-user-repository/tur/blob/ef28b3fe/tur-on-device/libgnatprj/0002-do-not-use-versioned-gnat-libs.patch",
+      "https://github.com/termux-user-repository/tur/blob/ef28b3fe/tur-on-device/libgnatprj/0003-do-not-use-which.patch",
+      "https://github.com/termux-user-repository/tur/blob/ef28b3fe/tur-on-device/libgnatprj/0004-rename-libgpr-to-libgnatprj.patch"
     ],
     "package_patch_raw_urls": [
-      "https://raw.githubusercontent.com/termux-user-repository/tur/7532b152/tur-on-device/libgpr/0001-fix-lib-dir.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/7532b152/tur-on-device/libgpr/0002-do-not-use-versioned-gnat-libs.patch",
-      "https://raw.githubusercontent.com/termux-user-repository/tur/7532b152/tur-on-device/libgpr/0003-do-not-use-which.patch"
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ef28b3fe/tur-on-device/libgnatprj/0001-fix-lib-dir.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ef28b3fe/tur-on-device/libgnatprj/0002-do-not-use-versioned-gnat-libs.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ef28b3fe/tur-on-device/libgnatprj/0003-do-not-use-which.patch",
+      "https://raw.githubusercontent.com/termux-user-repository/tur/ef28b3fe/tur-on-device/libgnatprj/0004-rename-libgpr-to-libgnatprj.patch"
     ],
     "auto_updated": true
   },
