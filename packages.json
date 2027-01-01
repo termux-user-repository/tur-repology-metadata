@@ -2241,17 +2241,17 @@
   },
   {
     "name": "ddns-go",
-    "version": "7.0.9",
+    "version": "7.0.10",
     "description": "A simple, easy-to-use ddns service",
     "homepage": "https://github.com/jeessy2/ddns-go",
     "depends": [
       "libc++"
     ],
-    "srcurl": "https://github.com/jeessy2/ddns-go/archive/refs/tags/v7.0.9.tar.gz",
+    "srcurl": "https://github.com/jeessy2/ddns-go/archive/refs/tags/v7.0.10.tar.gz",
     "maintainer": "@termux-user-repository",
-    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/25769ece/tur/ddns-go",
-    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/25769ece/tur/ddns-go/build.sh",
-    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/25769ece/tur/ddns-go/build.sh",
+    "package_sources_url": "https://github.com/termux-user-repository/tur/tree/44b6541f/tur/ddns-go",
+    "package_recipe_url": "https://github.com/termux-user-repository/tur/blob/44b6541f/tur/ddns-go/build.sh",
+    "package_recipe_url_raw": "https://raw.githubusercontent.com/termux-user-repository/tur/44b6541f/tur/ddns-go/build.sh",
     "package_patch_urls": [],
     "package_patch_raw_urls": [],
     "auto_updated": true
